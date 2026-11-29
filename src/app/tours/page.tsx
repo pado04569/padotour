@@ -539,6 +539,8 @@ function ToursWithQuery() {
 
 // 처음 내려주는 HTML에 "조건 없는 전체 목록"을 담는다 — 비어 있으면 검색로봇이 상품 링크를 못 본다 (검색 노출 개선 2026-11-27).
 // 조건이 붙은 주소(?country= 등)는 전체 목록이 잠깐 비치지 않게 숨긴다(예전처럼 빈 화면 → 걸러진 목록).
+// 숨길 때 자리를 아예 없애면(display:none) 맨 아래 사업자 정보가 화면 위로 올라왔다가 목록이 뜨면서 밀려 내려간다
+// (PC 화면 밀림 0.776 '나쁨', 2026-11-29 측정). 그래서 보이지만 않게 하고 화면 한 장 높이의 자리는 남겨 둔다.
 export default function ToursPage() {
   return (
     <Suspense
@@ -547,7 +549,7 @@ export default function ToursPage() {
           <div id="tours-fallback">
             <ToursContent searchParams={new URLSearchParams()} />
           </div>
-          <script dangerouslySetInnerHTML={{ __html: "if(location.search)document.getElementById('tours-fallback').style.display='none'" }} />
+          <script dangerouslySetInnerHTML={{ __html: "if(location.search){var f=document.getElementById('tours-fallback');f.style.visibility='hidden';f.style.height='100vh';f.style.overflow='hidden'}" }} />
         </>
       }
     >
