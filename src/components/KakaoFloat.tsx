@@ -89,6 +89,9 @@ export default function KakaoFloat() {
   }, [mobile, pathname]);
 
   const hidden = mobile && (ctaVisible || scrollHidden);
+  // 상품 상세는 아래 고정 바 위(196px)에 뜬다. 예전에는 화면이 뜬 뒤 InquiryDock 이 옮겨서
+  // 버튼이 로드 약 1초 뒤 한 번 위로 올라갔다(휴대폰 밀림 0.014). 처음 그릴 때부터 그 자리에 둔다 (사장님 2026-11-29).
+  const onTourDetail = /^\/tours\/[^/]+/.test(pathname || "");
 
   return (
     <a
@@ -100,7 +103,7 @@ export default function KakaoFloat() {
       title="카카오톡 채널로 문의하기"
       aria-hidden={hidden || undefined}
       tabIndex={hidden ? -1 : undefined}
-      className={`fixed bottom-4 right-4 md:bottom-6 md:right-6 z-40 w-14 h-14 md:w-[60px] md:h-[60px] rounded-[18px] bg-[#011C41] shadow-lg flex flex-col items-center justify-center gap-0.5 transition-[opacity,translate,scale] duration-200 hover:scale-105 active:scale-95 ${
+      className={`fixed bottom-4 right-4 md:bottom-6 md:right-6 z-40 w-14 h-14 md:w-[60px] md:h-[60px] rounded-[18px] bg-[#011C41] shadow-lg flex flex-col items-center justify-center gap-0.5 transition-[opacity,translate,scale] duration-200 hover:scale-105 active:scale-95 ${onTourDetail ? "max-lg:bottom-[196px]! " : ""}${
         hidden ? "opacity-0 translate-y-3 pointer-events-none" : "opacity-100 translate-y-0"
       }`}
     >
