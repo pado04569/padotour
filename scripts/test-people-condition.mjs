@@ -31,6 +31,8 @@ eq("2인 (추가요금 없이 2인 출발 확정) → 경고 없음", P("2인 (�
 }
 eq("4인부터 출발 확정 (2인 플레이 추가) → 최소 4 유지", sum(P("4인부터 출발 확정 (2인 플레이 1인 1일 30,000원 추가)")).min, 4);
 eq("24명 (선착순 한정) → 정원은 최소 인원 아님", sum(P("24명 (선착순 한정)")), { min: null, basis: null, room: null, air: null, cap: 24, extra: "none" });
+eq("4명 이상 출발 → 최소 4명 (정원 아님)", { min: P("4명 이상 출발").minDeparture, cap: P("4명 이상 출발").capacity }, { min: 4, cap: null });
+eq("2명부터 출발 → 최소 2명", P("2명부터 출발").minDeparture, 2);
 
 // ChatGPT 지적 상품
 for (const v of ["4인 이상 (4베드룸 독채 풀빌라)", "4인부터 출발 확정", "4인 (홀수 인원은 싱글카트 추가)", "4인 이상"]) eq(`4인 출발 상품 ${v}`, [P(v).minDeparture, peopleAllowed(P(v), 2), peopleAllowed(P(v), 3), peopleAllowed(P(v), 4)], [4, false, false, true]);

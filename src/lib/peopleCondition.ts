@@ -159,11 +159,11 @@ export function parsePeopleCondition(input: unknown): PeopleCondition {
   if (/^항공/.test(head)) {
     // 항공 운임 기준 — 최소 출발 인원으로 읽지 않는다
     c.airfareBasis = num(head.match(/(\d+)\s*인/)?.[1]) || null;
-  } else if (/^\d+\s*명/.test(head)) {
+  } else if (/^\d+\s*명(?!\s*(?:이상|부터|출발))/.test(head)) {
     c.capacity = num(head.match(/^(\d+)/)?.[1]) || null; // "24명 (선착순)" 모집 정원
   } else if ((m = head.match(/^(\d+)\s*인\s*1실/))) {
     c.roomBasis = num(m[1]); // 객실 기준
-  } else if ((m = head.match(/^(\d+)\s*인/))) {
+  } else if ((m = head.match(/^(\d+)\s*(?:인|명(?=\s*(?:이상|부터|출발)))/))) { // "4명 이상 출발"·"2명부터" 도 최소 출발 인원 (11/29)
     const n = num(m[1]);
     if (/^\d+\s*인\s*(?:출발\s*|셀프\s*플레이\s*)?기준/.test(head)) {
       c.priceBasis = n; // "4인 기준 요금" — 요금 기준일 뿐 최소 출발 인원은 아래 덩어리가 정한다

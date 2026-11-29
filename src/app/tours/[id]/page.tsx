@@ -50,6 +50,7 @@ import { STANDARD_CANCEL_POLICY, CANCEL_POLICY_NOTE, isCancelLadderLine } from "
 import { flightInfo, departureSummary } from "@/lib/tripFacts";
 import { tourFaqs } from "@/lib/tourFaq";
 import { stayText } from "@/lib/stay";
+import { holesChip } from "@/lib/holesChip";
 import { parsePeopleCondition, roomBasisText, withLocalCosts, withPeopleSurcharge } from "@/lib/peopleCondition";
 import { IconChevron } from "@/components/icons/Chevron";
 import { regionGuides } from "@/lib/regionGuides";
@@ -109,11 +110,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
 
   // ── 상단 좌우 배치용 (사장님 작업지시 2026-10-25) — 전부 기존 등록 정보에서만 뽑는다
   // 칩은 짧게 — "54홀 (18홀 × 3회)" 같은 부연은 뺀다 (사장님 지시 10/25)
-  const holesRaw0 = tour.holes ?? `${tour.roundsIncluded * 18}`;
-  const holesNum = String(holesRaw0).match(/총\s*(\d+)\s*홀/)?.[1] ?? String(holesRaw0).match(/(\d+)\s*홀/)?.[1];
-  // 원문이 "최대"면 "총"이라 하지 않는다. "하루 최대 36홀"은 하루 기준임을 살린다 (11/27)
-  const holesCap = holesNum ? String(holesRaw0).match(new RegExp(`(하루\\s*)?최대\\s*${holesNum}\\s*홀`)) : null;
-  const holesShortTop = holesNum ? `${holesCap ? (holesCap[1] ? "하루 최대" : "최대") : "총"} ${holesNum}홀` : `${String(holesRaw0).split("\n")[0]}`;
+  const holesShortTop = holesChip(tour.holes, tour.roundsIncluded); // 합계라고 확실할 때만 '총' (lib/holesChip.ts, 11/29)
   const depLabel = tour.departure === "both" ? "인천·부산 출발" : tour.departure === "busan" ? "부산 출발" : "인천 출발";
   const galleryImages = tour.images && tour.images.length > 0 ? tour.images : tour.image ? [tour.image] : [];
   // 인원 조건 해석은 lib/peopleCondition.ts 한 곳 — 칩·문의 기본값·인원 선택 제한·?people= 검증이 같은 결과를 쓴다 (챗GPT 감사 10/27)
