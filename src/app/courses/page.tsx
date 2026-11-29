@@ -49,7 +49,9 @@ export default async function CoursesPage({
           <p className="text-emerald-50 text-sm md:text-base">국가와 지역을 골라 목록이나 지도로 둘러보세요.</p>
         </div>
       </section>
+      {/* key — 첫 화면의 나라·지역 링크로 주소가 바뀌면 화면도 새 선택으로 다시 그린다 (2026-11-29 지역 버튼 무반응 수정) */}
       <CourseMapExplorer
+        key={`${view === "map" ? "map" : "list"}|${currentGroup?.key ?? ""}|${region ?? ""}`}
         mode={view === "map" ? "map" : "list"}
         groups={explorerGroups}
         courses={explorerCourses}
