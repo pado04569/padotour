@@ -145205,7 +145205,7 @@
     "roundsIncluded": 3,
     "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
     "minPeople": "4인부터 출발",
-    "period": "2026년 12월 1일 ~ 2027년 1월 31일 (17회 출발)",
+    "period": "2026년 12월 1일 ~ 2027년 1월 31일 (15회 출발)",
     "hotel": "램브란트 스타일 나하 또는 동급 (3성급, 2인 1실)",
     "hotelDesc": "나하 시내 중심가에 있는 3성급 호텔로, 국제거리 등 번화가가 가까워 라운딩 후 식사와 산책을 자유롭게 하실 수 있습니다. 객실은 약 21㎡ 트윈룸이며 조식이 포함됩니다.",
     "golfCourse": "슈레이CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
@@ -145299,16 +145299,8 @@
         "price": 1799000
       },
       {
-        "date": "2027-01-03",
-        "price": 1749000
-      },
-      {
         "date": "2027-01-06",
         "price": 1679000
-      },
-      {
-        "date": "2027-01-08",
-        "price": 1779000
       },
       {
         "date": "2027-01-10",
@@ -145323,60 +145315,12 @@
         "price": 1579000
       },
       {
-        "date": "2027-01-19",
-        "price": 1579000
-      },
-      {
         "date": "2027-01-24",
         "price": 1629000
       },
       {
-        "date": "2027-01-27",
-        "price": 1599000
-      },
-      {
-        "date": "2027-01-29",
-        "price": 1729000
-      },
-      {
         "date": "2027-01-31",
         "price": 1599000
-      },
-      {
-        "date": "2027-02-02",
-        "price": 1499000
-      },
-      {
-        "date": "2027-02-03",
-        "price": 1549000
-      },
-      {
-        "date": "2027-02-09",
-        "price": 1679000
-      },
-      {
-        "date": "2027-02-10",
-        "price": 1699000
-      },
-      {
-        "date": "2027-02-15",
-        "price": 1559000
-      },
-      {
-        "date": "2027-02-16",
-        "price": 1559000
-      },
-      {
-        "date": "2027-03-07",
-        "price": 1509000
-      },
-      {
-        "date": "2027-03-09",
-        "price": 1429000
-      },
-      {
-        "date": "2027-03-16",
-        "price": 1399000
       }
     ],
     "price": "1,399,000원~",
@@ -172447,5 +172391,993 @@
     "price": "1,480,000원~",
     "priceUpdatedDate": "2026-11-30",
     "displayTitle": "치앙마이 쿤탄 골프텔 대한항공 3박5일"
+  },
+  {
+    "id": "china-xiamen-nantaiwu-cheonju-2color-jan-incheon-4n5d",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "샤먼",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[인천출발] 중국 샤먼 골프여행 남태무·천주CC 2색 4박5일 54홀 시내 관광 이스타항공 직항 IHG 화이호텔 1,299,000원부터",
+    "displayTitle": "남태무·천주CC 2색 4박5일 IHG 화이호텔 1월 골프여행",
+    "subtitle": "첫날 샤먼 시내 관광 · 남태무CC 36홀 + 천주CC 18홀 · IHG 화이호텔 5성 4박 · 이스타항공 직항 · 2027년 1월 토·일 출발 10개 날짜",
+    "nights": 4,
+    "days": 5,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "18홀 x 3회 (총 54홀)\n남태무CC 36홀 · 천주CC 18홀",
+    "minPeople": "2인 1실 기준 1인 요금 (출발 인원은 예약 때 확인)",
+    "period": "2027년 1월 2·3·9·10·16·17·23·24·30·31일 출발 (토·일요일)",
+    "hotel": "IHG 화이호텔 또는 동급 (5성급, 2인 1실)",
+    "hotelDesc": "샤먼 하이창구 바닷가의 IHG 화이호텔(HUALUXE Xiamen Haicang Harbour View) 5성급에 4박 모두 2인 1실로 묵습니다. 일정상 호텔 조식과 석식이 포함됩니다.",
+    "golfCourse": "남태무CC · 천주CC",
+    "golfCourseDesc": "샤먼 남태무CC에서 18홀씩 두 번(36홀), 이웃 도시 천주(취안저우)의 천주CC에서 18홀을 라운딩해 4박5일 동안 총 54홀을 칩니다. 첫날은 골프 대신 샤먼 시내 관광을 합니다.",
+    "productSummary": "인천에서 이스타항공 직항으로 샤먼에 가서 첫날 남보타사·중산로·증춰안 야시장을 둘러보고, 다음 날부터 남태무CC 36홀과 천주CC 18홀을 하루 18홀씩 라운딩하는 4박5일 54홀 2색 상품입니다.\nIHG 화이호텔 2인 1실과 조식·석식, 그린피가 포함되고, 2027년 1월 토·일요일 10개 날짜 모두 1,299,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 샤먼 · 시내 관광",
+        "desc": "인천국제공항 출발(이스타항공 ZE891, 09:30) → 샤먼 국제공항 도착(12:05) → 남보타사 · 중산로 · 증춰안 야시장 관광 → 석식 후 호텔 체크인 및 휴식 [숙소: IHG 화이호텔 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "남태무CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 남태무CC 18홀 라운드 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "천주CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 천주CC 18홀 라운드 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "남태무CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 남태무CC 18홀 라운드 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "샤먼 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 샤먼 국제공항 출발(ZE892, 12:55) → 인천국제공항 도착(17:10) 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "2027년 1월 토·일 출발 1,299,000원",
+      "첫날 샤먼 시내 관광 · 4박5일 54홀",
+      "남태무CC 36홀 + 천주CC 18홀 · 하루 18홀씩",
+      "IHG 화이호텔 5성 4박 · 조식·석식 포함"
+    ],
+    "includes": [
+      "이스타항공 인천↔샤먼 왕복 항공권",
+      "IHG 화이호텔 또는 동급 4박 (2인 1실)",
+      "남태무CC 18홀 2회 + 천주CC 18홀 1회 그린피",
+      "샤먼 시내 관광 (남보타사 · 중산로 · 증춰안 야시장)",
+      "일정상 조식 · 석식",
+      "여행자보험"
+    ],
+    "excludes": [
+      "미팅·샌딩비 (1인 400위안)",
+      "카트비+캐디피 (18홀 1인 400위안, 54홀 1,200위안)",
+      "캐디팁 (18홀 1인 150위안)",
+      "라운드일 중식 (1인 100위안)"
+    ],
+    "cancelPolicy": [
+      "성수기·명절·주말에는 현지 사정에 따라 4인 1카트 또는 4인 1캐디로 진행될 수 있습니다.",
+      "예약 가능 여부 확인 후 최종 확정됩니다.",
+      "상기 일정은 항공편, 골프장 및 현지 사정에 따라 변경될 수 있습니다.",
+      "라운딩 순서(남태무 2회·천주 1회)는 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-02",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1299000
+      }
+    ],
+    "image": "/images/china-xiamen-2color-huayi-incheon/course-1.jpg",
+    "images": [
+      "/images/china-xiamen-2color-huayi-incheon/course-1.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-1.jpg",
+      "/images/china-xiamen-landin-3color/hotel-6.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-2.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-2.jpg",
+      "/images/china-xiamen-landin-3color/hotel-1.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-4.jpg",
+      "/images/china-xiamen-landin-3color/hotel-2.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-3.jpg",
+      "/images/china-xiamen-landin-3color/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/china-xiamen-2color-huayi-incheon/course-1.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-1.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-2.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-2.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-4.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-3.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-6.jpg",
+      "/images/courses-1106b/quanzhou-gc/course-4.jpg",
+      "/images/china-xiamen-2color-huayi-incheon/course-7.jpg"
+    ],
+    "hotelImages": [
+      "/images/china-xiamen-landin-3color/hotel-6.jpg",
+      "/images/china-xiamen-landin-3color/hotel-1.jpg",
+      "/images/china-xiamen-landin-3color/hotel-2.jpg",
+      "/images/china-xiamen-landin-3color/hotel-3.jpg",
+      "/images/china-xiamen-landin-3color/hotel-4.jpg",
+      "/images/china-xiamen-landin-3color/hotel-5.jpg"
+    ],
+    "seoIntro": "인천 출발 중국 샤먼 골프여행으로, 이스타항공 직항과 IHG 화이호텔 4박, 첫날 시내 관광과 남태무CC·천주CC 2색 54홀을 묶은 2027년 1월 4박5일 골프패키지입니다.",
+    "seoKeywords": [
+      "샤먼골프",
+      "하문골프",
+      "샤먼골프여행",
+      "남태무CC",
+      "천주CC",
+      "IHG 화이호텔",
+      "인천출발"
+    ],
+    "price": "1,299,000원~"
+  },
+  {
+    "id": "japan-okinawa-androoms-shurei-ginoza-3color-busan-lj",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[부산출발] 일본 오키나와 골프여행 슈레이·기노자·오션캐슬 3색 3박4일 54홀 앤드룸스 나하 포트 진에어 직항 1,529,000원부터",
+    "displayTitle": "오키나와 슈레이·기노자·오션캐슬 3색 앤드룸스 나하 포트",
+    "subtitle": "진에어 김해-나하 직항 · 슈레이CC · 기노자CC · 오션캐슬CC 3색 54홀 · 호텔 앤드룸스 나하 포트 또는 동급 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1/5, 1/19, 1/29, 2/22, 2/23 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1/5, 1/19, 1/29, 2/22, 2/23 출발 (5회)",
+    "hotel": "호텔 앤드룸스 나하 포트 또는 동급 (3성급, 2인 1실)",
+    "hotelDesc": "나하 시내 니시 지역(나하 크루즈 터미널 근처)에 있는 호텔 앤드룸스 나하 포트(hotel androoms Naha Port)에 3박 모두 2인 1실로 묵습니다. 옥상 수영장과 사우나가 있고, 국제거리까지 걸어서 15분 안팎입니다. 조식이 포함됩니다.",
+    "golfCourse": "슈레이CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "슈레이CC · 기노자CC · 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다.",
+    "productSummary": "진에어 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 앤드룸스 나하 포트에 3박하며 슈레이CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 진에어 LJ705 08:05 출발 → 나하 국제공항 10:05 도착 → 일본인 기사 미팅 → 슈레이CC 18홀 셀프 라운드(카트) → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 호텔 앤드룸스 나하 포트 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 기노자CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 오션캐슬CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 진에어 LJ706 11:05 출발 → 김해국제공항 13:05 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "진에어 김해-나하 직항, 골프 수하물 20kg",
+      "슈레이CC·기노자CC·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "앤드룸스 나하 포트 3박 · 조식",
+      "1~2월 지정일 출발",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (진에어, TAX 포함, 골프 수하물 20kg)",
+      "호텔 앤드룸스 나하 포트 또는 동급 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "12월 23일 발권 기준 요금으로, 이후 발권 시 항공 요금이 달라질 수 있습니다.",
+      "4성급 휴잇트 리조트 나하로 바꾸면 1인 추가 요금: 1/5 +160,000원 · 1/19 불가 · 1/29 +200,000원 · 2/22 +150,000원 · 2/23 +150,000원.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "우천 시 골프장 공식 클로즈가 아닌 손님 판단으로 홀 아웃하면 환불되지 않습니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-05",
+        "price": 1529000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1529000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1779000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1679000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1679000
+      }
+    ],
+    "price": "1,529,000원~",
+    "image": "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+    "images": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-2.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-3.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-4.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 진에어 직항으로 가서 앤드룸스 나하 포트에 묵으며 슈레이CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "슈레이CC",
+      "기노자CC",
+      "앤드룸스 나하 포트",
+      "부산출발"
+    ],
+    "peopleSurcharge": {
+      "2": "출발 불가",
+      "3": "1인 +8,000엔"
+    }
+  },
+  {
+    "id": "japan-okinawa-androoms-shurei-ginoza-3color-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[부산출발] 일본 오키나와 골프여행 슈레이·기노자·오션캐슬 3색 3박4일 54홀 앤드룸스 나하 포트 이스타항공 직항 1,549,000원부터",
+    "displayTitle": "오키나와 슈레이·기노자·오션캐슬 3색 앤드룸스 나하 포트",
+    "subtitle": "이스타항공 김해-나하 직항 · 슈레이CC · 기노자CC · 오션캐슬CC 3색 54홀 · 호텔 앤드룸스 나하 포트 또는 동급 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1/20, 1/27 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1/20, 1/27 출발 (2회)",
+    "hotel": "호텔 앤드룸스 나하 포트 또는 동급 (3성급, 2인 1실)",
+    "hotelDesc": "나하 시내 니시 지역(나하 크루즈 터미널 근처)에 있는 호텔 앤드룸스 나하 포트(hotel androoms Naha Port)에 3박 모두 2인 1실로 묵습니다. 옥상 수영장과 사우나가 있고, 국제거리까지 걸어서 15분 안팎입니다. 조식이 포함됩니다.",
+    "golfCourse": "슈레이CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "슈레이CC · 기노자CC · 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다. 출발일별 라운드 순서: 1/20 출발: 기노자CC → 슈레이CC → 오션캐슬CC / 1/27 출발: 슈레이CC → 기노자CC → 오션캐슬CC.",
+    "productSummary": "이스타항공 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 앤드룸스 나하 포트에 3박하며 슈레이CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 이스타항공 ZE963 08:30 출발 → 나하 국제공항 10:30 도착 → 일본인 기사 미팅 → 첫째 골프장 18홀 셀프 라운드(카트) → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 호텔 앤드룸스 나하 포트 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 둘째 골프장 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 셋째 골프장 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 이스타항공 ZE964 11:30 출발 → 김해국제공항 13:30 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "이스타항공 김해-나하 직항, 골프 수하물 20kg",
+      "슈레이CC·기노자CC·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "앤드룸스 나하 포트 3박 · 조식",
+      "1월 지정일 출발",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, TAX 포함, 골프 수하물 20kg)",
+      "호텔 앤드룸스 나하 포트 또는 동급 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "12월 23일 발권 기준 요금으로, 이후 발권 시 항공 요금이 달라질 수 있습니다.",
+      "4성급 휴잇트 리조트 나하로 바꾸면 1인 추가 요금: 1/20 불가 · 1/27 +190,000원.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "우천 시 골프장 공식 클로즈가 아닌 손님 판단으로 홀 아웃하면 환불되지 않습니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-20",
+        "price": 1679000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1549000
+      }
+    ],
+    "price": "1,549,000원~",
+    "image": "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+    "images": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-1.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-2.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-3.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-4.jpg",
+      "/images/japan-okinawa-androoms-shurei-ginoza-3color-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 이스타항공 직항으로 가서 앤드룸스 나하 포트에 묵으며 슈레이CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "슈레이CC",
+      "기노자CC",
+      "앤드룸스 나하 포트",
+      "부산출발"
+    ],
+    "peopleSurcharge": {
+      "2": "출발 불가",
+      "3": "1인 +8,000엔"
+    }
+  },
+  {
+    "id": "japan-okinawa-aquacitta-chura-3color-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[부산출발] 일본 오키나와 골프여행 츄라오차드·기노자·오션캐슬 3색 3박4일 54홀 아쿠아칫타 나하 이스타항공 직항 1,779,000원부터",
+    "displayTitle": "오키나와 츄라오차드·기노자·오션캐슬 3색 아쿠아칫타 나하",
+    "subtitle": "이스타항공 김해-나하 직항 · 츄라오차드GC · 기노자CC · 오션캐슬CC 3색 54홀 · 호텔 아쿠아칫타 나하 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1/17 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1/17 출발 (1회)",
+    "hotel": "호텔 아쿠아칫타 나하 (4성급, 2인 1실)",
+    "hotelDesc": "나하 도마리항 바로 앞 마에지마에 있는 4성급 호텔 아쿠아칫타 나하(Hotel AQUA CITTA Naha)에 3박 모두 2인 1실로 묵습니다. 옥상에 바닥이 투명한 루프톱 수영장이 있고, 국제거리와 나하 시내 이동이 편합니다. 조식이 포함됩니다.",
+    "golfCourse": "츄라오차드GC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "츄라오차드GC · 기노자CC · 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다.",
+    "productSummary": "이스타항공 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 아쿠아칫타 나하에 3박하며 츄라오차드GC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 이스타항공 ZE963 08:30 출발 → 나하 국제공항 10:30 도착 → 일본인 기사 미팅 → 츄라오차드GC 18홀 셀프 라운드(카트) → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 호텔 아쿠아칫타 나하]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 기노자CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 오션캐슬CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 이스타항공 ZE964 11:30 출발 → 김해국제공항 13:30 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "이스타항공 김해-나하 직항, 골프 수하물 20kg",
+      "츄라오차드GC·기노자CC·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "아쿠아칫타 나하 3박 · 조식",
+      "4성급 아쿠아칫타 나하 숙박",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, TAX 포함, 골프 수하물 20kg)",
+      "호텔 아쿠아칫타 나하 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "12월 23일 발권 기준 요금으로, 이후 발권 시 항공 요금이 달라질 수 있습니다.",
+      "이 날짜는 4성급 휴잇트 리조트 나하로 바꿀 수 없습니다.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "우천 시 골프장 공식 클로즈가 아닌 손님 판단으로 홀 아웃하면 환불되지 않습니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-17",
+        "price": 1779000
+      }
+    ],
+    "price": "1,779,000원~",
+    "image": "/images/okinawa-torifito-3color/chura-1.jpg",
+    "images": [
+      "/images/okinawa-torifito-3color/chura-1.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-3.jpg",
+      "/images/okinawa-torifito-3color/chura-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-1.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-2.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-3.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-4.jpg",
+      "/images/japan-okinawa-aquacitta-chura-3color-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-torifito-3color/chura-1.jpg",
+      "/images/okinawa-torifito-3color/chura-2.jpg",
+      "/images/okinawa-torifito-3color/chura-3.jpg",
+      "/images/okinawa-torifito-3color/chura-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 이스타항공 직항으로 가서 아쿠아칫타 나하에 묵으며 츄라오차드GC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "츄라오차드GC",
+      "기노자CC",
+      "아쿠아칫타 나하",
+      "부산출발"
+    ],
+    "peopleSurcharge": {
+      "2": "출발 불가",
+      "3": "1인 +8,000엔"
+    }
+  },
+  {
+    "id": "japan-okinawa-rembrandt-okinawacc-3color-busan-lj",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[부산출발] 일본 오키나와 골프여행 오키나와·기노자·오션캐슬 3색 3박4일 54홀 램브란트 나하 진에어 직항 1,649,000원부터",
+    "displayTitle": "오키나와 오키나와·기노자·오션캐슬 3색 램브란트 나하",
+    "subtitle": "진에어 김해-나하 직항 · 오키나와CC · 기노자CC · 오션캐슬CC 3색 54홀 · 램브란트 스타일 나하 또는 동급 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1/4 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1/4 출발 (1회)",
+    "hotel": "램브란트 스타일 나하 또는 동급 (3성급, 2인 1실)",
+    "hotelDesc": "나하 시내 중심가에 있는 3성급 호텔로, 국제거리 등 번화가가 가까워 라운딩 후 식사와 산책을 자유롭게 하실 수 있습니다. 3박 모두 2인 1실이며 조식이 포함됩니다.",
+    "golfCourse": "오키나와CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "오키나와CC · 기노자CC · 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다.",
+    "productSummary": "진에어 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 램브란트 나하에 3박하며 오키나와CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 진에어 LJ705 08:05 출발 → 나하 국제공항 10:05 도착 → 일본인 기사 미팅 → 오키나와CC 18홀 셀프 라운드(카트) → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 램브란트 스타일 나하 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 기노자CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 오션캐슬CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 진에어 LJ706 11:05 출발 → 김해국제공항 13:05 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "진에어 김해-나하 직항, 골프 수하물 20kg",
+      "오키나와CC·기노자CC·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "램브란트 나하 3박 · 조식",
+      "오키나와CC 포함 지정일",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (진에어, TAX 포함, 골프 수하물 20kg)",
+      "램브란트 스타일 나하 또는 동급 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "12월 23일 발권 기준 요금으로, 이후 발권 시 항공 요금이 달라질 수 있습니다.",
+      "4성급 휴잇트 리조트 나하로 바꾸면 1인 추가 요금: 1/4 +160,000원.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "우천 시 골프장 공식 클로즈가 아닌 손님 판단으로 홀 아웃하면 환불되지 않습니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-04",
+        "price": 1649000
+      }
+    ],
+    "price": "1,649,000원~",
+    "image": "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+    "images": [
+      "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-2.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-3.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 진에어 직항으로 가서 램브란트 나하에 묵으며 오키나와CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "오키나와CC",
+      "기노자CC",
+      "램브란트 나하",
+      "부산출발"
+    ],
+    "peopleSurcharge": {
+      "2": "출발 불가",
+      "3": "1인 +8,000엔"
+    }
+  },
+  {
+    "id": "japan-okinawa-rembrandt-okinawacc-3color-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-11-30",
+    "title": "[부산출발] 일본 오키나와 골프여행 오키나와·기노자·오션캐슬 3색 3박4일 54홀 램브란트 나하 이스타항공 직항 1,749,000원부터",
+    "displayTitle": "오키나와 오키나와·기노자·오션캐슬 3색 램브란트 나하",
+    "subtitle": "이스타항공 김해-나하 직항 · 오키나와CC · 기노자CC · 오션캐슬CC 3색 54홀 · 램브란트 스타일 나하 또는 동급 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1/3, 1/13 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1/3, 1/13 출발 (2회)",
+    "hotel": "램브란트 스타일 나하 또는 동급 (3성급, 2인 1실)",
+    "hotelDesc": "나하 시내 중심가에 있는 3성급 호텔로, 국제거리 등 번화가가 가까워 라운딩 후 식사와 산책을 자유롭게 하실 수 있습니다. 3박 모두 2인 1실이며 조식이 포함됩니다.",
+    "golfCourse": "오키나와CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "오키나와CC · 기노자CC · 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다.",
+    "productSummary": "이스타항공 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 램브란트 나하에 3박하며 오키나와CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 이스타항공 ZE963 08:30 출발 → 나하 국제공항 10:30 도착 → 일본인 기사 미팅 → 오키나와CC 18홀 셀프 라운드(카트) → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 램브란트 스타일 나하 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 기노자CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 오션캐슬CC 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 이스타항공 ZE964 11:30 출발 → 김해국제공항 13:30 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "이스타항공 김해-나하 직항, 골프 수하물 20kg",
+      "오키나와CC·기노자CC·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "램브란트 나하 3박 · 조식",
+      "오키나와CC 포함 지정일",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, TAX 포함, 골프 수하물 20kg)",
+      "램브란트 스타일 나하 또는 동급 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "12월 23일 발권 기준 요금으로, 이후 발권 시 항공 요금이 달라질 수 있습니다.",
+      "4성급 휴잇트 리조트 나하로 바꾸면 1인 추가 요금: 1/3 +160,000원 · 1/13 +150,000원.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "우천 시 골프장 공식 클로즈가 아닌 손님 판단으로 홀 아웃하면 환불되지 않습니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-03",
+        "price": 1749000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1779000
+      }
+    ],
+    "price": "1,749,000원~",
+    "image": "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+    "images": [
+      "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-hewitt-3color/okinawacc-1.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-2.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-3.jpg",
+      "/images/okinawa-hewitt-3color/okinawacc-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 이스타항공 직항으로 가서 램브란트 나하에 묵으며 오키나와CC · 기노자CC · 오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "오키나와CC",
+      "기노자CC",
+      "램브란트 나하",
+      "부산출발"
+    ],
+    "peopleSurcharge": {
+      "2": "출발 불가",
+      "3": "1인 +8,000엔"
+    }
+  },
+  {
+    "id": "japan-okinawa-shurei-ginoza-3color-busan-lj",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "title": "[부산출발] 일본 오키나와 골프여행 슈레이·기노자·오션캐슬 3색 3박4일 54홀 램브란트 나하 호텔 진에어 직항 1,399,000원부터",
+    "subtitle": "진에어 김해-나하 직항 · 슈레이CC·기노자CC·오션캐슬CC 3색 54홀 · 나하 시내 램브란트 스타일 호텔 · 그린피·카트비·락커피·송영 택시 포함 · 2027년 1~3월 지정일 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (하루 18홀 × 3회, 1일차 도착 당일 라운드)",
+    "minPeople": "4인부터 출발",
+    "period": "2027년 1월 8일, 2월 2·3·9·10·15·16일, 3월 7·9·16일 출발 (10회)",
+    "hotel": "램브란트 스타일 나하 또는 동급 (3성급, 2인 1실)",
+    "hotelDesc": "나하 시내 중심가에 있는 3성급 호텔로, 국제거리 등 번화가가 가까워 라운딩 후 식사와 산책을 자유롭게 하실 수 있습니다. 조식이 포함됩니다.",
+    "golfCourse": "슈레이CC · 기노자CC · 오션캐슬CC (18홀 × 3회)",
+    "golfCourseDesc": "오키나와 남부 바다가 내려다보이는 슈레이CC, 북부 기노자의 기노자CC, 동해안의 오션캐슬CC 세 곳을 하루 한 곳씩 라운딩합니다. 노캐디 셀프 플레이로 카트를 직접 몰며, 18홀을 쉬지 않고 이어 도는 스루 플레이로 진행합니다. 라운드 순서는 슈레이CC → 기노자CC → 오션캐슬CC입니다.",
+    "productSummary": "진에어 직항으로 오전에 나하에 도착해 그날 바로 첫 라운드를 하고, 나하 시내 램브란트 스타일 호텔에 3박하며 슈레이·기노자·오션캐슬CC에서 54홀을 라운딩하는 상품입니다. 그린피·카트비·락커피와 공항·골프장 송영 택시가 포함됩니다. 노쇼핑·노옵션 상품이며 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 오키나와 · 18홀",
+        "desc": "김해국제공항 진에어 LJ705 08:05 출발 → 나하 국제공항 10:05 도착 → 일본인 기사 미팅 → 슈레이·기노자·오션캐슬CC 중 18홀 셀프 라운드 → 호텔 체크인 후 휴식 [중식·석식 불포함 / 호텔: 램브란트 스타일 나하 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 슈레이·기노자·오션캐슬CC 중 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 스루 라운드",
+        "desc": "호텔 조식 후 송영 택시로 골프장 이동 → 남은 골프장 18홀 스루 라운드(카트+셀프) → 택시로 호텔 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 택시로 공항 이동 → 나하 국제공항 진에어 LJ706 11:05 출발 → 김해국제공항 13:05 도착 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "진에어 김해-나하 직항, 골프 수하물 20kg",
+      "슈레이·기노자·오션캐슬CC 3색 54홀",
+      "도착 당일부터 라운드",
+      "나하 시내 램브란트 스타일 호텔 3박 · 조식",
+      "노쇼핑·노옵션 · 4인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 (진에어, TAX 포함, 골프 수하물 20kg)",
+      "램브란트 스타일 나하 또는 동급 3박 (2인 1실), 조식",
+      "그린피 + 카트비 + 락커피 (18홀 × 3회, 셀프 플레이)",
+      "공항·호텔·골프장 송영 택시",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "싱글차지 별도(예약 때 확인)",
+      "3인 출발 시 1인 8,000엔 추가 (2인 출발 불가)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일은 2027년 1~3월 지정일만 운영하며, 출발일별 요금은 아래 달력 기준입니다.",
+      "4인부터 출발하며 3인은 1인 8,000엔 추가, 2인은 출발할 수 없습니다.",
+      "가이드 없이 일본인 송영 기사가 미팅보드로 안내하는 상품입니다.",
+      "Visit Japan Web(입국 QR) 사전 등록을 권장하며, 미등록 시 종이 입국신고서·세관신고서로 수속할 수 있습니다.",
+      "금 또는 금 제품을 가지고 입국하면 휴대품·별송품 신고서에 반드시 신고해야 합니다.",
+      "지상 취소 수수료(항공 제외): 21일 전까지 20% · 7일 전까지 30% · 3일 전까지 50% · 1일 전 100%."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-08",
+        "price": 1779000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1499000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1549000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1679000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1699000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1559000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1559000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1509000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1429000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1399000
+      }
+    ],
+    "price": "1,399,000원~",
+    "image": "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+    "images": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/okinawa-shurei-ginoza-busan/hotel-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-4.jpg",
+      "/images/okinawa-shurei-ginoza-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/okinawa-shurei-ginoza-busan/shurei-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-1.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-2.jpg",
+      "/images/okinawa-shurei-ginoza-busan/shurei-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-3.jpg",
+      "/images/okinawa-shurei-ginoza-busan/ginoza-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-3.jpg"
+    ],
+    "badge": "부산출발 신규",
+    "departure": "busan",
+    "priceUpdatedDate": "2026-11-30",
+    "seoIntro": "부산 출발 일본 오키나와 골프여행 3박4일 상품으로, 진에어 직항으로 가서 나하 시내 램브란트 스타일 호텔에 묵으며 슈레이·기노자·오션캐슬CC에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "일본골프",
+      "슈레이CC",
+      "오션캐슬CC",
+      "부산출발"
+    ],
+    "displayTitle": "오키나와 슈레이·기노자·오션캐슬 3색 진에어"
   }
 ]
