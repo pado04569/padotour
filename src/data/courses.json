@@ -13871,5 +13871,159 @@
       "thailand-pattaya-mikegarden-3color-busan",
       "thailand-pattaya-mikegarden-3color-vz-incheon"
     ]
+  },
+  {
+    "slug": "country-club-of-the-pacific",
+    "name": "CCP (컨트리클럽 오브 더 퍼시픽)",
+    "nameEn": "Country Club of the Pacific",
+    "aliases": [
+      "CCP",
+      "컨트리클럽 오브 더 퍼시픽",
+      "컨트리클럽오브더퍼시픽",
+      "괌CCP"
+    ],
+    "region": "괌",
+    "country": "괌",
+    "countryCode": "other",
+    "summary": "1973년 문을 연 괌 요나의 18홀 파72, 거의 모든 홀에서 태평양이 보이는 오션뷰 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 약 6,800야드 (챔피언 티 기준)"
+      },
+      {
+        "label": "개장",
+        "value": "1973년"
+      },
+      {
+        "label": "소재지",
+        "value": "괌 요나 (215 CCP Lane)"
+      }
+    ],
+    "description": "CCP(컨트리클럽 오브 더 퍼시픽)는 괌 동남부 요나의 바닷가 언덕에 1973년 문을 연 18홀 파72 골프장입니다. 챔피언 티 기준 약 6,800야드로, 거의 모든 홀에서 태평양 바다가 내려다보여 괌에서 손꼽히는 인기 코스입니다.\n\n해안을 따라 이어지는 홀은 바닷바람의 영향을 받아 같은 홀도 날마다 공략이 달라지고, 페어웨이 옆 연못과 꽃장식이 더해져 사진 찍기 좋은 홀이 많습니다.\n\n여행의파도 괌 골프여행에서는 부산 출발 힐튼 리조트 + CCP 상품과 인천 출발 레오팔레스 + CCP 2색 상품으로 CCP를 라운딩합니다.",
+    "images": [
+      "/images/guam-hilton-ccp-busan/course-1.jpg",
+      "/images/guam-hilton-ccp-busan/course-2.jpg",
+      "/images/guam-hilton-ccp-busan/course-3.jpg",
+      "/images/guam-hilton-ccp-busan/course-4.jpg"
+    ],
+    "hashtags": [
+      "괌골프",
+      "괌골프여행",
+      "CCP골프장",
+      "괌CCP",
+      "오션뷰골프",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "guam-hilton-ccp-busan",
+      "guam-leopalace-ccp-2color-incheon"
+    ]
+  },
+  {
+    "slug": "leopalace-resort-cc",
+    "name": "레오팔레스CC",
+    "nameEn": "LeoPalace Resort Country Club",
+    "aliases": [
+      "레오팔레스",
+      "레오팔레스 리조트",
+      "LeoPalace",
+      "레오팔레스골프"
+    ],
+    "region": "괌",
+    "country": "괌",
+    "countryCode": "other",
+    "summary": "잭 니클라우스·아놀드 파머가 설계한 괌 요나의 리조트 골프장(현재 27홀 운영), 리조트 안이라 걸어서 라운딩",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "총 36홀(아놀드 파머·잭 니클라우스 설계), 현재 27홀 운영"
+      },
+      {
+        "label": "설계",
+        "value": "아놀드 파머 · 잭 니클라우스"
+      },
+      {
+        "label": "개장",
+        "value": "1993년(니클라우스 코스)"
+      },
+      {
+        "label": "소재지",
+        "value": "괌 요나 (221 Lake View Drive)"
+      }
+    ],
+    "description": "레오팔레스CC는 괌 중부 요나의 산자락에 자리한 레오팔레스 리조트 안의 골프장입니다. 아놀드 파머와 잭 니클라우스가 설계한 총 36홀 규모(니클라우스 코스 1993년 개장)로, 현재는 27홀을 운영하며, 정글과 언덕 지형을 그대로 살린 레이아웃이 특징입니다.\n\n골프장이 리조트 안에 있어 객실에서 클럽하우스까지 걸어서 이동하고, 리조트에 묵으면 매일 무제한으로 라운딩할 수 있는 상품이 많습니다. 오후 라운드는 오후 5시까지 진행됩니다.\n\n여행의파도 괌 골프여행은 대한항공 인천-괌 직항으로 출발해 레오팔레스 리조트 프리미어룸에 머물며, 무제한 라운딩 상품과 CCP를 함께 도는 2색 상품을 함께 운영합니다.",
+    "images": [
+      "/images/guam-leopalace-incheon/course-1.jpg",
+      "/images/guam-leopalace-incheon/course-2.jpg",
+      "/images/guam-leopalace-incheon/course-3.jpg",
+      "/images/guam-leopalace-incheon/hotel-1.jpg"
+    ],
+    "hashtags": [
+      "괌골프",
+      "괌골프여행",
+      "레오팔레스",
+      "레오팔레스골프",
+      "괌무제한골프",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "guam-leopalace-unlimited-incheon",
+      "guam-leopalace-ccp-2color-incheon"
+    ]
+  },
+  {
+    "slug": "saujana-golf-country-club",
+    "name": "사우자나CC",
+    "nameEn": "Saujana Golf & Country Club",
+    "region": "쿠알라룸푸르",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "summary": "쿠알라룸푸르 서쪽 사우자나 리조트 안의 36홀, 붕가라야·팜 두 코스",
+    "specs": [
+      {
+        "label": "홀 구성",
+        "value": "36홀 (18홀 × 2개 코스)"
+      },
+      {
+        "label": "코스",
+        "value": "붕가라야 파72 · 팜 파72"
+      },
+      {
+        "label": "설계",
+        "value": "로널드 프림 (Ronald Fream)"
+      },
+      {
+        "label": "개장",
+        "value": "1986년"
+      },
+      {
+        "label": "소재지",
+        "value": "말레이시아 셀랑고르 사우자나"
+      }
+    ],
+    "description": "사우자나CC는 쿠알라룸푸르 서쪽 셀랑고르 사우자나 리조트 안에 있는 36홀 골프장입니다. 로널드 프림이 설계했고 1986년 문을 열었습니다.\n\n붕가라야코스와 팜코스, 18홀짜리 코스 두 개가 있습니다. 붕가라야는 페어웨이가 좁아 정확한 샷이 필요해 '크로커다일'이라는 별명이 붙었고, 더 길게 뻗은 팜코스는 '코브라'라고 불리며 프로 대회가 열리는 챔피언십 코스입니다.\n\n야자수와 열대 숲, 호수 사이로 홀이 이어지고, 골프장 옆에 5성급 더 사우자나 호텔이 있어 골프텔처럼 머물며 라운딩하기 좋습니다.",
+    "images": [
+      "/images/kualalumpur-saujana-busan/course-1.jpg",
+      "/images/kualalumpur-saujana-busan/course-2.jpg",
+      "/images/kualalumpur-saujana-busan/course-3.jpg",
+      "/images/kualalumpur-saujana-busan/course-4.jpg",
+      "/images/kualalumpur-saujana-busan/course-5.jpg"
+    ],
+    "hashtags": [
+      "사우자나CC",
+      "사우자나골프장",
+      "쿠알라룸푸르골프장",
+      "쿠알라룸푸르골프여행",
+      "말레이시아골프여행"
+    ],
+    "relatedTourIds": [
+      "malaysia-kualalumpur-saujana-busan",
+      "malaysia-kualalumpur-saujana-busan-4n5d"
+    ]
   }
 ]
