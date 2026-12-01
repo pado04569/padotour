@@ -14143,5 +14143,56 @@
       "japan-okinawa-androoms-shurei-ginoza-3color-busan",
       "japan-okinawa-androoms-shurei-ginoza-3color-busan-lj"
     ]
+  },
+  {
+    "slug": "sun-resort-cc",
+    "name": "썬리조트CC",
+    "nameEn": "Sun Resort Country Club (サンリゾートカントリークラブ)",
+    "region": "오사카",
+    "country": "일본",
+    "countryCode": "japan",
+    "summary": "18홀 파72, 1994년 개장한 와카야마의 평탄한 구릉 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 / 6,732야드"
+      },
+      {
+        "label": "개장",
+        "value": "1994년"
+      },
+      {
+        "label": "설계",
+        "value": "고바야시 미쓰아키"
+      },
+      {
+        "label": "소재지",
+        "value": "일본 와카야마현 가이소군 기미노초"
+      }
+    ],
+    "description": "썬리조트CC는 1994년 문을 연 18홀 파72 회원제 골프장으로, 고바야시 미쓰아키가 설계했습니다. 전장은 6,732야드입니다.\n\n산이 많은 와카야마에서는 드물게 거의 평탄한 구릉 코스라 티잉 구역에서 그린까지 잘 보이는 홀이 많고, 큰 연못 3개가 전략적으로 배치되어 있습니다. 겨울에도 푸른 양잔디 페어웨이를 쓰는 것도 특징입니다.\n\n여행의파도 오사카 명문 2색 상품에서는 간사이공항 근처 호텔에서 차로 약 45분 거리이며, 체류일 주중에는 18홀에 서비스 9홀이 더해집니다.",
+    "images": [
+      "/images/osaka-sunresort-hatago-incheon/course-6.jpg",
+      "/images/osaka-sunresort-hatago-incheon/course-1.jpg",
+      "/images/osaka-sunresort-hatago-incheon/course-3.jpg",
+      "/images/osaka-sunresort-hatago-incheon/course-4.jpg",
+      "/images/osaka-sunresort-hatago-incheon/course-2.jpg",
+      "/images/osaka-sunresort-hatago-incheon/course-5.jpg"
+    ],
+    "hashtags": [
+      "썬리조트CC",
+      "선리조트CC",
+      "오사카골프장",
+      "와카야마골프",
+      "오사카골프여행",
+      "일본골프여행"
+    ],
+    "relatedTourIds": [
+      "japan-osaka-sunresort-hatago-incheon"
+    ]
   }
 ]
