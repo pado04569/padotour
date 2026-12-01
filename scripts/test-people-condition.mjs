@@ -1,6 +1,6 @@
 // 인원 조건 해석 회귀 테스트 — node scripts/test-people-condition.mjs (빌드 전 검사에는 넣지 않는다)
 import { readFileSync } from "node:fs";
-import { parsePeopleCondition as P, peopleAllowed, selectionNotes, shortPeopleNotice, peopleOptionsFor, localPeopleLines, withLocalCosts, LOCAL_TAIL } from "../src/lib/peopleCondition.ts";
+import { parsePeopleCondition as P, peopleAllowed, selectionNotes, shortPeopleNotice, peopleOptionsFor, localPeopleLines, withLocalCosts, LOCAL_TAIL, LOCAL_TAIL_MIN3 } from "../src/lib/peopleCondition.ts";
 
 let fail = 0;
 const eq = (name, got, want) => {
@@ -33,6 +33,12 @@ eq("4인부터 출발 확정 (2인 플레이 추가) → 최소 4 유지", sum(P
 eq("24명 (선착순 한정) → 정원은 최소 인원 아님", sum(P("24명 (선착순 한정)")), { min: null, basis: null, room: null, air: null, cap: 24, extra: "none" });
 eq("4명 이상 출발 → 최소 4명 (정원 아님)", { min: P("4명 이상 출발").minDeparture, cap: P("4명 이상 출발").capacity }, { min: 4, cap: null });
 eq("2명부터 출발 → 최소 2명", P("2명부터 출발").minDeparture, 2);
+
+eq("최소 3인 + 4인 기준 샌딩비 → '2~3인' 꼬리 금지", withLocalCosts(P("3인부터 출발"), ["공항 미팅·샌딩 차량비 (4인 기준 1인 $50)"]).chip, `3인 출발 가능${LOCAL_TAIL_MIN3}`);
+{
+  const c = P("4인 (3인은 1인 8,000엔 추가 · 2인 출발 불가)");
+  eq("오키나와 3인 추가요금 → 3명 선택 가능·2명 불가", [c.minDeparture, c.priceBasis, peopleAllowed(c, 2), peopleAllowed(c, 3), selectionNotes(c, 3)], [3, 4, false, true, ["3인은 1인 8,000엔 추가"]]);
+}
 
 // ChatGPT 지적 상품
 for (const v of ["4인 이상 (4베드룸 독채 풀빌라)", "4인부터 출발 확정", "4인 (홀수 인원은 싱글카트 추가)", "4인 이상"]) eq(`4인 출발 상품 ${v}`, [P(v).minDeparture, peopleAllowed(P(v), 2), peopleAllowed(P(v), 3), peopleAllowed(P(v), 4)], [4, false, false, true]);

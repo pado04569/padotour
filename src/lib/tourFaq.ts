@@ -111,8 +111,8 @@ export function tourFaqs(tour: Tour): Faq[] {
     const rounds = typeof tour.roundsIncluded === "number" ? `${tour.roundsIncluded}라운드` : "";
     const holesRaw = tour.holes != null ? String(tour.holes).split("\n")[0].trim() : rounds ? `${tour.roundsIncluded * 18}` : "";
     const holes = /^\d+$/.test(holesRaw) ? `${holesRaw}홀` : holesRaw;
-    // "18홀 x 3회"처럼 횟수가 이미 들어 있거나 "최대 72홀"처럼 홀수가 정해지지 않았으면 "3라운드"를 붙이지 않는다
-    let play = rounds && !/라운|회|최대/.test(holes) ? `${rounds} ${holes}` : holes || rounds;
+    // "18홀 x 3회"처럼 횟수가 이미 들어 있거나 "최대 72홀"·"무제한"처럼 홀수가 정해지지 않았으면 "3라운드"를 붙이지 않는다
+    let play = rounds && !/라운|회|최대|무제한/.test(holes) ? `${rounds} ${holes}` : holes || rounds;
     // 일정·홀수를 고르는 상품(holePriceTiers)은 선택지 전체로 답한다 — 한 가지만 쓰면 AI가 "이 상품은 3박5일 54홀"로 단정한다 (2026-10-09)
     if (tierChoices.length > 1) play = `${tierChoices.join(" / ")} 중에서 고르실 수 있습니다`;
     faqs.push({

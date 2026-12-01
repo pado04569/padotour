@@ -60,6 +60,8 @@ const empty = (): PeopleCondition => ({
 /** 칩 꼬리 — 현지에서 내는 비용이 인원별로 다를 때 (상품 요금에 더해지는 '추가비용 별도'와 구분, 2026-11-07 작업지시서) */
 export const LOCAL_TAIL = " · 2~3인은 현지비용 추가"; // 사장님 B안 선택 2026-11-08 (Codex A 6.5 / B 8)
 
+export const LOCAL_TAIL_MIN3 = " · 인원별 현지비용 확인";
+
 const MONEY_RE = /\$\s*\d|\d[\d,]*\s*(?:원|위안|바트|불|달러|엔|링깃|페소|만\s*원)|[¥€£]\s*\d|RM\s*\d|HKD\s*\d/;
 const LOCAL_NONE_RE = /추가\s*(?:요금|비용)?\s*없|인원\s*(?:상관없이|무관)/;
 /** 객실·캐디·카트 배정 기준("2인 1실"·"2인 1캐디"·"1인 1카트")은 출발 인원이 아니다 */
@@ -93,7 +95,8 @@ export function withLocalCosts(c: PeopleCondition, excludes: readonly string[] |
   const localLines = localPeopleLines(excludes, c.minDeparture);
   if (!localLines.length) return c;
   const next: PeopleCondition = { ...c, localLines };
-  if (next.minDeparture && next.extra === "none") next.chip = `${next.minDeparture}인 출발 가능${LOCAL_TAIL}`;
+  // 3인 이상 출발 상품에 "2~3인은"을 붙이면 출발 못 하는 2인이 가능한 것처럼 보였다 (2026-12-01)
+  if (next.minDeparture && next.extra === "none") next.chip = `${next.minDeparture}인 출발 가능${next.minDeparture >= 3 ? LOCAL_TAIL_MIN3 : LOCAL_TAIL}`;
   return next;
 }
 

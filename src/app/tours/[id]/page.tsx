@@ -51,6 +51,7 @@ import { flightInfo, departureSummary } from "@/lib/tripFacts";
 import { tourFaqs } from "@/lib/tourFaq";
 import { stayText } from "@/lib/stay";
 import { holesChip } from "@/lib/holesChip";
+import { monthRangeForDateList } from "@/lib/periodChip";
 import { parsePeopleCondition, roomBasisText, withLocalCosts, withPeopleSurcharge } from "@/lib/peopleCondition";
 import { IconChevron } from "@/components/icons/Chevron";
 import { regionGuides } from "@/lib/regionGuides";
@@ -130,7 +131,11 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
   // 출발 기간 칩 — 괄호 부연·"매일/지정 출발" 꼬리를 떼고 기간만 (사장님 지시 10/25)
   // 시작 달이 지났으면 남은 출발일(없으면 이번 달) 기준으로 당긴다 — "2026년 7월 ~ 12월"이 10월에도 남아 있었다 (가상 고객 체험 10/25, tours.json 은 그대로)
   const periodChip = (() => {
-    const p = (tour.period ?? "연중 출발").replace(/\([^)]*\)/g, "").trim().replace(/\s*(매일|지정일?)\s*출발$/, "").trim().replace(/(\d+월)\s*\d+일/g, "$1").trim();
+    const bare = (tour.period ?? "연중 출발").replace(/\([^)]*\)/g, "").trim().replace(/\s*(매일|지정일?)\s*출발$/, "").trim();
+    // 날짜를 늘어놓은 글은 '일'만 지우면 "1월·12일·14일"·"12월 · 12월"로 깨진다 → 남은 출발일의 달 범위로 (2026-12-01)
+    const listText = monthRangeForDateList(bare, tour.departurePrices);
+    if (listText) return listText;
+    const p = bare.replace(/(\d+월)\s*\d+일/g, "$1").trim();
     const m = p.match(/^(\d{4})년\s*(\d{1,2})월/);
     if (!m) return p;
     const nowYm = new Date(new Date().getTime() + 9 * 3600 * 1000).toISOString().slice(0, 7);
