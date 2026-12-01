@@ -397,12 +397,13 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
                 { icon: <IconFlag className="w-4 h-4" />, text: String(tour.roundsIncluded).includes("무제한") ? "무제한 라운드" : holesShortTop },
                 // 본문 핵심 정보 4칸을 없애고 칩으로 합쳤다 (사장님 확정 '나', 2026-10-25)
                 ...(minPeopleChip ? [{ icon: <IconUsers className="w-4 h-4" />, text: minPeopleChip, href: peopleChipHref }] : []),
-                { icon: <IconCalendarDays className="w-4 h-4" />, text: periodChip || "연중 출발" },
+                // 출발 기간 칩을 누르면 출발일 달력으로 간다 — 휴대폰에서 눌러도 반응이 없었다 (클래리티 12/1 코타 보르네오 4회)
+                { icon: <IconCalendarDays className="w-4 h-4" />, text: periodChip || "연중 출발", href: "#departure", label: "출발일별 요금 달력 보기" },
               ].map((c) => (
                 <li key={c.text} className="inline-flex items-center gap-1.5 min-h-9 px-3 rounded-lg bg-slate-50 border border-slate-200 text-[13px] font-bold text-slate-700">
                   {/* 인원 칩은 불포함 내역의 해당 원문 줄로 바로 간다 (2인 안내 보강 2026-11-07) */}
                   {"href" in c && c.href ? (
-                    <a href={c.href} className="inline-flex items-center gap-1.5 underline decoration-dotted underline-offset-4" aria-label={`${c.text} — 불포함 내역의 인원 조건 보기`}>
+                    <a href={c.href} className="inline-flex items-center gap-1.5 underline decoration-dotted underline-offset-4" aria-label={`${c.text} — ${"label" in c && c.label ? c.label : "불포함 내역의 인원 조건 보기"}`}>
                       <span className="text-brand-blue">{c.icon}</span>{c.text}
                     </a>
                   ) : (
