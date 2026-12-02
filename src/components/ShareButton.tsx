@@ -8,7 +8,7 @@ import { IconCheck, IconLink } from "@/components/icons/MenuIcons";
  * 상품 공유 버튼
  *
  * 모바일: 휴대폰 기본 공유 시트를 띄운다(카카오톡·문자·메일 전부 여기서 고를 수 있다).
- * PC: 공유 시트가 없으므로 주소를 클립보드에 복사한다.
+ * PC: 주소를 클립보드에 복사하고 "주소 복사됨"을 보여 준다 (윈도우 공유창은 띄우지 않는다, 2026-12-02).
  *
  * 고객이 "이 상품 괜찮다"고 지인에게 보내는 경로 — 유입을 만드는 버튼이라 클릭을 기록한다.
  */
@@ -34,7 +34,10 @@ export default function ShareButton({
     const url = typeof window !== "undefined" ? (keepQuery ? window.location.href.split("#")[0] : window.location.href.split("?")[0]) : "";
 
     // 휴대폰 기본 공유 시트 (지원되는 기기에서만)
-    if (typeof navigator !== "undefined" && navigator.share) {
+    // PC 엣지·크롬에도 navigator.share 가 있어 윈도우 공유창이 떴다 — 손님이 공유하기를 두 번 누르고 글자를 끌어 복사했다 (클래리티 12/1 하이난 IBL)
+    // 손가락으로 쓰는 기기(휴대폰·태블릿)에서만 공유 시트를 띄우고, PC 는 바로 주소를 복사한다.
+    const isTouchDevice = typeof window !== "undefined" && window.matchMedia?.("(pointer: coarse)").matches;
+    if (isTouchDevice && typeof navigator !== "undefined" && navigator.share) {
       try {
         await navigator.share({ title, text: title, url });
         track("share", { method: "native", item_id: itemId, item_name: title });
