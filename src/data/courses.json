@@ -532,7 +532,10 @@
     "relatedTourIds": [
       "malaysia-kota",
       "malaysia-kota-busan-3n5d",
-      "malaysia-kota-busan-4n6d"
+      "malaysia-kota-busan-4n6d",
+      "malaysia-kota-nexus-karambunai-27h-incheon",
+      "malaysia-kota-nexus-karambunai-busan",
+      "malaysia-kota-nexus-karambunai-busan-4n6d"
     ]
   },
   {
@@ -14193,6 +14196,213 @@
     ],
     "relatedTourIds": [
       "japan-osaka-sunresort-hatago-incheon"
+    ]
+  },
+  {
+    "slug": "forest-hills-gcc-antipolo",
+    "name": "포레스트힐CC",
+    "nameEn": "Forest Hills Golf & Country Club (Antipolo)",
+    "region": "마닐라",
+    "country": "필리핀",
+    "countryCode": "philippines",
+    "aliases": [
+      "포레스트CC",
+      "포레스트 C.C",
+      "포레스트힐스CC",
+      "포레스트힐스"
+    ],
+    "summary": "안티폴로 산자락의 36홀 골프장, 니클라우스 코스와 아놀드 파머 코스 2개",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "36홀 (니클라우스 코스 18홀 · 파머 코스 18홀)"
+      },
+      {
+        "label": "설계",
+        "value": "니클라우스 코스: 잭 니클라우스 측 설계 / 파머 코스: 아놀드 파머 측 설계"
+      },
+      {
+        "label": "개장",
+        "value": "니클라우스 코스 1997년, 파머 코스 18홀 완성 2013년 (자료 기준)"
+      },
+      {
+        "label": "소재지",
+        "value": "필리핀 리살주 안티폴로"
+      }
+    ],
+    "description": "포레스트힐CC는 마닐라 동쪽 리살주 안티폴로 산자락에 있는 36홀 골프장으로, 니클라우스 코스와 아놀드 파머 코스 두 개의 18홀로 이루어져 있습니다. 니클라우스 코스가 먼저 문을 열었고, 파머 코스는 앞 9홀을 먼저 운영하다 18홀을 모두 갖췄습니다.\n\n산을 따라 놓인 코스라 오르내림이 있고 숲에 둘러싸여 있어, 마닐라 시내보다 한결 조용한 분위기에서 라운딩할 수 있습니다. 필리핀 프로 대회가 열린 적도 있는 코스입니다.\n\n여행의파도 마닐라 골프여행에서는 퀘존시티에 묵으며 가까운 썬밸리CC와 함께 도는 3색 일정, 썬밸리CC 휴장일 대체 라운드로 만나실 수 있습니다.",
+    "images": [],
+    "hashtags": [
+      "포레스트힐CC",
+      "마닐라골프장",
+      "마닐라골프여행",
+      "안티폴로골프",
+      "필리핀골프여행",
+      "부산출발골프"
+    ],
+    "relatedTourIds": [
+      "philippines-manila-quezon-luxent-3color-busan",
+      "philippines-manila-quezon-luxent-3color-busan-4n6d",
+      "philippines-manila-sunvalley"
+    ]
+  },
+  {
+    "slug": "mong-cai-international-golf-club",
+    "name": "몽카이국제CC",
+    "nameEn": "Mong Cai International Golf Club",
+    "aliases": [
+      "몽카이국제 CC",
+      "몽카이 골프클럽",
+      "몽카이CC",
+      "몽카이 국제골프클럽"
+    ],
+    "region": "하롱·하이퐁",
+    "country": "베트남",
+    "countryCode": "vietnam",
+    "summary": "베트남 최북단 국경 도시 몽카이 해안가의 18홀 파72 링크스 스타일 코스, 바닷바람과 아일랜드 파3가 명물",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 7,204야드 (6,587m)"
+      },
+      {
+        "label": "개장",
+        "value": "2008년"
+      },
+      {
+        "label": "소재지",
+        "value": "베트남 꽝닌성 몽카이시"
+      }
+    ],
+    "description": "몽카이국제CC는 중국과 맞닿은 베트남 최북단 해안 도시 몽카이에 있는 18홀 파72, 전장 7,204야드 코스입니다. 넓은 바닷가 부지에 스코틀랜드 해변 링크스 스타일로 만들어져 매 홀 바닷바람이 변수가 됩니다.\n\n코스 곳곳의 크고 작은 벙커와 깊은 러프가 정확한 샷을 요구하고, 물 위에 떠 있는 파3 아일랜드 홀이 대표 홀로 꼽힙니다. 클럽하우스에는 레스토랑과 연습장, 프로숍이 있습니다.\n\n여행의파도 몽카이 골프여행은 하이퐁 공항에서 차로 약 2시간 이동해, 골프장에서 약 15분 거리의 몽카이 시내 5성급 호텔에 머물며 같은 코스를 여러 번 라운딩하는 일정입니다.",
+    "images": [
+      "/images/vietnam-mongcai-lilai-incheon/course-1.jpg",
+      "/images/vietnam-mongcai-lilai-incheon/course-3.jpg",
+      "/images/vietnam-mongcai-lilai-incheon/course-4.jpg",
+      "/images/vietnam-mongcai-lilai-incheon/course-5.jpg",
+      "/images/vietnam-mongcai-lilai-incheon/course-6.jpg",
+      "/images/vietnam-mongcai-lilai-incheon/course-7.jpg"
+    ],
+    "hashtags": [
+      "몽카이골프",
+      "몽카이국제CC",
+      "베트남골프여행",
+      "하이퐁골프",
+      "하롱베이골프",
+      "겨울골프",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "vietnam-mongcai-lilai-incheon"
+    ]
+  },
+  {
+    "slug": "royal-creek-golf-club",
+    "name": "로얄크릭CC",
+    "nameEn": "Royal Creek Golf Club & Resort",
+    "region": "우돈타니",
+    "country": "태국",
+    "countryCode": "thailand",
+    "summary": "2019년 문을 연 우돈타니 첫 국제규격 18홀 파72 챔피언십 코스, 골프장 옆 신축 골프텔",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 7,226야드 (블랙 티)"
+      },
+      {
+        "label": "개장",
+        "value": "2019년"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 우돈타니주 (우돈타니 국제공항에서 차로 약 20분)"
+      }
+    ],
+    "description": "로얄크릭CC(Royal Creek Golf Club & Resort)는 2019년 문을 연 태국 동북부 우돈타니의 18홀 파72 챔피언십 코스입니다. 블랙 티 기준 전장은 7,226야드이며, 우돈타니 국제공항에서 차로 약 20분 거리에 있습니다.\n\n코스 곳곳에 연못과 개울이 흐르고 페어웨이가 좁은 편이라 중상급 골퍼도 공략하는 재미가 있습니다. 2인 1카트·2인 1캐디로 운영되며 카트 페어웨이 진입이 가능하고, 드라이빙레인지와 벙커·숏게임 연습장을 갖추고 있습니다. 골프장 바로 옆에는 2024년 새로 지은 골프텔이 있어 걸어서 클럽하우스로 이동합니다.\n\n여행의파도 우돈타니 골프여행은 부산에서 라오스 비엔티안으로 들어가 국경을 넘어 로얄크릭CC에서 하루 36홀씩 라운딩하는 일정으로 진행됩니다.",
+    "images": [
+      "/images/thailand-udonthani-royalcreek-busan/course-1.jpg",
+      "/images/thailand-udonthani-royalcreek-busan/course-2.jpg",
+      "/images/thailand-udonthani-royalcreek-busan/course-3.jpg",
+      "/images/thailand-udonthani-royalcreek-busan/course-4.jpg",
+      "/images/thailand-udonthani-royalcreek-busan/course-5.jpg"
+    ],
+    "hashtags": [
+      "로얄크릭CC",
+      "우돈타니골프장",
+      "우돈타니골프여행",
+      "태국골프여행",
+      "라오스골프여행",
+      "부산출발골프",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-udonthani-royalcreek-busan"
+    ]
+  },
+  {
+    "slug": "sabah-golf-cc",
+    "name": "사바CC",
+    "nameEn": "Sabah Golf & Country Club",
+    "aliases": [
+      "사바 골프&컨트리클럽",
+      "사바골프클럽",
+      "사바"
+    ],
+    "region": "코타키나발루",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "summary": "1976년 문을 연 로버트 뮤어 그레이브스 설계 파72 18홀, 코타키나발루 시내 부킷 파당의 회원제 골프장",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 / 약 6,335m (블랙 티)"
+      },
+      {
+        "label": "개장",
+        "value": "1976년"
+      },
+      {
+        "label": "설계",
+        "value": "로버트 뮤어 그레이브스 (Robert Muir Graves)"
+      },
+      {
+        "label": "위치",
+        "value": "코타키나발루 부킷 파당 (공항에서 차로 약 15분)"
+      },
+      {
+        "label": "소재지",
+        "value": "말레이시아 사바주 코타키나발루"
+      }
+    ],
+    "description": "사바CC는 1976년 문을 연 18홀 파72 골프장으로, 로버트 뮤어 그레이브스가 설계했습니다. 코타키나발루 시내 부킷 파당에 있어 공항에서 차로 약 15분이면 닿습니다.\n\n언덕 지형을 따라 열대 나무와 호수, 개울이 이어지고 멀리 산이 보이는 코스입니다. 넉넉한 페어웨이와 까다로운 홀이 섞여 있어 동남아에서 어려운 코스 중 하나로 꼽히기도 합니다.\n\n회원제 골프장이라 날짜에 따라 라운딩이 어려울 수 있고, 라운딩할 때는 캐디가 꼭 함께합니다. 여행의파도 부산 출발 코타키나발루 시내 다색 골프 상품에서 가람부나이CC·수트라하버CC와 함께 배정되는 골프장입니다.",
+    "images": [
+      "/images/malaysia-kota-city-multi-meridien-busan/sabah-1.jpg",
+      "/images/malaysia-kota-city-multi-meridien-busan/sabah-2.jpg",
+      "/images/malaysia-kota-city-multi-meridien-busan/sabah-3.jpg"
+    ],
+    "hashtags": [
+      "사바CC",
+      "코타키나발루골프장",
+      "코타키나발루골프여행",
+      "말레이시아골프",
+      "해외골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "malaysia-kota-city-multi-meridien-busan",
+      "malaysia-kota-city-multi-meridien-busan-4n6d"
     ]
   }
 ]
