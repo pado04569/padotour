@@ -134629,22 +134629,22 @@
     "region": "다카마쓰",
     "departure": "busan",
     "badge": "부산출발 신규",
-    "title": "[부산출발] 일본 다카마쓰 골프여행 그란디 나루토 36홀 리조트 3박4일 54홀 에어부산 직항 1,449,000원부터",
+    "title": "[부산출발] 일본 다카마쓰 골프여행 그란디 나루토 36홀 리조트 3박4일 72홀 에어부산 직항 1,449,000원부터",
     "displayTitle": "그란디 나루토 골프&리조트 골프여행 3박4일",
     "subtitle": "JLPGA 대회 코스 그란디 나루토 GC 36 · 코스 옆 그란디 나루토 더 롯지 · 조식·석식·스파 포함 · 에어부산 직항",
     "nights": 3,
     "days": 4,
     "courses": 1,
     "roundsIncluded": "3",
-    "holes": "3박4일 54홀",
+    "holes": "3박4일 72홀 (18홀 x 3일 + 평일 9홀 서비스 2회)",
     "minPeople": "2인부터 출발 (4인 기준, 2·3인은 송영 추가요금)",
     "period": "2026년 12월 ~ 2027년 3월 (월 출발, 12/28~1/2와 설 연휴 제외)",
     "holePriceTiers": [
       {
         "label": "3박4일",
-        "holes": 54,
-        "pattern": "월 출발 · 54홀",
-        "price": 1599000,
+        "holes": 72,
+        "pattern": "월 출발 · 72홀 (평일 9홀 서비스 포함)",
+        "price": 1449000,
         "nights": 3,
         "days": 4
       }
@@ -134654,7 +134654,7 @@
     "hotelDesc": "골프장 안에 있는 숙소로, 지하 1층에서 바로 코스로 나갈 수 있습니다. 앞으로는 세토내해와 섬들이, 뒤로는 36홀 코스가 펼쳐지고 대욕장과 레스토랑을 갖췄습니다. 조식은 뷔페, 석식은 가이세키 정식·이탈리안 정식·중식 중 현지 식당 상황에 맞춰 예약해 드립니다.",
     "golfCourse": "그란디 나루토 골프클럽 36",
     "golfCourseDesc": "그란디 나루토 골프클럽 36은 도쿠시마현 나루토시의 EAST·WEST 36홀 코스로, 2025년 JLPGA 투어 리조트트러스트 레이디스가 열렸습니다. 세토내해의 경관을 살린 넓은 레이아웃에 연못과 녹색 숲이 어우러지고, 숙소에서 걸어서 코스로 나갑니다.",
-    "productSummary": "에어부산 직항으로 다카마쓰에 내려 나루토의 그란디 나루토 골프&리조트에 묵으며 36홀 코스를 라운딩하는 상품입니다.\n월 출발 3박4일 54홀 상품이며 조식·석식과 스파가 포함됩니다.",
+    "productSummary": "에어부산 직항으로 다카마쓰에 내려 나루토의 그란디 나루토 골프&리조트에 묵으며 36홀 코스를 라운딩하는 상품입니다.\n월 출발 3박4일 72홀(평일 9홀 무료 서비스 포함) 상품이며 조식·석식과 스파가 포함됩니다.",
     "schedule": [
       {
         "day": "1일차",
@@ -134663,20 +134663,20 @@
       },
       {
         "day": "체류일",
-        "label": "그란디 나루토 18홀",
-        "desc": "리조트 조식 후 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드 → 리조트 휴식, 아로마 하우스 스파 → 석식 후 자유시간 [조식 뷔페 / 중식 불포함 / 석식 호텔식]\n※ 2~3일차가 체류일입니다."
+        "label": "그란디 나루토 18홀 + 9홀 서비스",
+        "desc": "리조트 조식 후 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 + 9홀(평일 무료 서비스) 라운드 → 리조트 휴식, 아로마 하우스 스파 → 석식 후 자유시간 [조식 뷔페 / 중식 불포함 / 석식 호텔식]\n※ 2~3일차가 체류일입니다."
       },
       {
         "day": "마지막 날",
         "label": "18홀 → 부산",
-        "desc": "호텔 조식 후 체크아웃 → 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드(스루 플레이로 귀국 항공 시간에 맞춰 진행) → 리조트 휴식 → 송영차량으로 다카마쓰 공항 이동(15:30 출발) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 뷔페 / 중식 불포함]"
+        "desc": "호텔 조식 후 체크아웃 → 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드 → 리조트 휴식 → 송영차량으로 다카마쓰 공항 이동(15:00 출발) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 뷔페 / 중식 불포함]"
       }
     ],
     "highlights": [
       "2025년 JLPGA 대회 코스 36홀",
+      "평일 9홀 무료 서비스로 3박4일 72홀",
       "코스 바로 옆 그란디 나루토 더 롯지 숙박",
       "조식·석식·스파·송영 포함",
-      "3박4일 1,599,000원부터",
       "에어부산 김해-다카마쓰 직항 · 월 출발"
     ],
     "includes": [
@@ -134691,12 +134691,13 @@
     "excludes": [
       "라운드 시 중식",
       "싱글룸 1인 1박 5만원",
-      "2인 출발 송영비 1인 4만원 · 3인 출발 1인 2만원",
-      "2인 라운드 전동카트 추가요금 1일 1인 주중 3.5만원 · 주말 4.5만원",
-      "9홀 추가 주중 5.5만원 · 주말 7.5만원 (사전 예약)"
+      "2인 출발 송영비 1인 10만원 · 3인 출발 1인 4만원",
+      "2인 라운드 전동카트 추가요금 1일 1인 주중 3.5만원 · 주말 4.5만원"
     ],
     "cancelPolicy": [
       "1/11, 2/22, 3/22 출발은 일본 휴일로 1인 10만원이 더해진 요금입니다.",
+      "평일 9홀은 무료 서비스이며 라운드하지 않아도 환불되지 않습니다.",
+      "3월 출발 요금은 이전 요금표 기준이며, 새 요금표(판매기간 2/28까지)가 나오면 바뀔 수 있습니다.",
       "연말연시 12/28~1/2 출발과, 여행 기간이 설 연휴(2/6~2/9)에 걸치는 출발은 별도 문의입니다.",
       "에어부산 무료 위탁수하물 15KG + 5KG 추가 제공",
       "석식은 현지 식당 상황에 따라 장소가 변경될 수 있고, 예약 시점 현지 호텔·골프장 상황에 따라 요금이 변경될 수 있습니다.",
@@ -134793,8 +134794,8 @@
       "/images/japan-takamatsu-grandee-naruto-busan/course-5.jpg",
       "/images/japan-takamatsu-grandee-naruto-busan/course-6.jpg"
     ],
-    "priceUpdatedDate": "2026-11-06",
-    "seoIntro": "부산 출발 다카마쓰 골프여행으로, JLPGA 대회가 열린 그란디 나루토 36홀 코스와 코스 옆 리조트를 묶은 에어부산 직항 3박4일 골프패키지입니다.",
+    "priceUpdatedDate": "2026-12-03",
+    "seoIntro": "부산 출발 다카마쓰 골프여행으로, JLPGA 대회가 열린 그란디 나루토 36홀 코스와 코스 옆 리조트를 묶은 에어부산 직항 3박4일 72홀 골프패키지입니다.",
     "seoKeywords": [
       "다카마쓰골프",
       "다카마쓰골프여행",
@@ -134811,22 +134812,22 @@
     "region": "다카마쓰",
     "departure": "busan",
     "badge": "부산출발 신규",
-    "title": "[부산출발] 일본 다카마쓰 골프여행 그란디 나루토 36홀 리조트 4박5일 72홀 에어부산 직항 1,799,000원부터",
+    "title": "[부산출발] 일본 다카마쓰 골프여행 그란디 나루토 36홀 리조트 4박5일 81홀 에어부산 직항 1,799,000원부터",
     "displayTitle": "그란디 나루토 골프&리조트 골프여행 4박5일",
     "subtitle": "JLPGA 대회 코스 그란디 나루토 GC 36 · 코스 옆 그란디 나루토 더 롯지 · 조식·석식·스파 포함 · 에어부산 직항",
     "nights": 4,
     "days": 5,
     "courses": 1,
     "roundsIncluded": "4",
-    "holes": "4박5일 72홀",
+    "holes": "4박5일 81홀 (18홀 x 4일 + 평일 9홀 서비스 1회)",
     "minPeople": "2인부터 출발 (4인 기준, 2·3인은 송영 추가요금)",
     "period": "2026년 12월 ~ 2027년 3월 (목 출발, 12/28~1/2와 설 연휴 제외)",
     "holePriceTiers": [
       {
         "label": "4박5일",
-        "holes": 72,
-        "pattern": "목 출발 · 72홀",
-        "price": 1999000,
+        "holes": 81,
+        "pattern": "목 출발 · 81홀 (평일 9홀 서비스 포함)",
+        "price": 1799000,
         "nights": 4,
         "days": 5
       }
@@ -134836,7 +134837,7 @@
     "hotelDesc": "골프장 안에 있는 숙소로, 지하 1층에서 바로 코스로 나갈 수 있습니다. 앞으로는 세토내해와 섬들이, 뒤로는 36홀 코스가 펼쳐지고 대욕장과 레스토랑을 갖췄습니다. 조식은 뷔페, 석식은 가이세키 정식·이탈리안 정식·중식 중 현지 식당 상황에 맞춰 예약해 드립니다.",
     "golfCourse": "그란디 나루토 골프클럽 36",
     "golfCourseDesc": "그란디 나루토 골프클럽 36은 도쿠시마현 나루토시의 EAST·WEST 36홀 코스로, 2025년 JLPGA 투어 리조트트러스트 레이디스가 열렸습니다. 세토내해의 경관을 살린 넓은 레이아웃에 연못과 녹색 숲이 어우러지고, 숙소에서 걸어서 코스로 나갑니다.",
-    "productSummary": "에어부산 직항으로 다카마쓰에 내려 나루토의 그란디 나루토 골프&리조트에 묵으며 36홀 코스를 라운딩하는 상품입니다.\n목 출발 4박5일 72홀 상품이며 조식·석식과 스파가 포함됩니다.",
+    "productSummary": "에어부산 직항으로 다카마쓰에 내려 나루토의 그란디 나루토 골프&리조트에 묵으며 36홀 코스를 라운딩하는 상품입니다.\n목 출발 4박5일 81홀(평일 9홀 무료 서비스 포함) 상품이며 조식·석식과 스파가 포함됩니다.",
     "schedule": [
       {
         "day": "1일차",
@@ -134846,19 +134847,19 @@
       {
         "day": "체류일",
         "label": "그란디 나루토 18홀",
-        "desc": "리조트 조식 후 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드 → 리조트 휴식, 아로마 하우스 스파 → 석식 후 자유시간 [조식 뷔페 / 중식 불포함 / 석식 호텔식]\n※ 2~4일차가 체류일입니다."
+        "desc": "리조트 조식 후 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드 → 리조트 휴식, 아로마 하우스 스파 → 석식 후 자유시간 [조식 뷔페 / 중식 불포함 / 석식 호텔식]\n※ 2~4일차가 체류일이며, 평일인 2일차(금)에는 9홀 무료 서비스가 더해집니다."
       },
       {
         "day": "마지막 날",
         "label": "18홀 → 부산",
-        "desc": "호텔 조식 후 체크아웃 → 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드(스루 플레이로 귀국 항공 시간에 맞춰 진행) → 리조트 휴식 → 송영차량으로 다카마쓰 공항 이동(15:30 출발) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 뷔페 / 중식 불포함]"
+        "desc": "호텔 조식 후 체크아웃 → 골프장으로 도보 이동 → 그란디 나루토 동코스 또는 서코스 18홀 라운드 → 리조트 휴식 → 송영차량으로 다카마쓰 공항 이동(15:00 출발) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 뷔페 / 중식 불포함]"
       }
     ],
     "highlights": [
       "2025년 JLPGA 대회 코스 36홀",
+      "평일 9홀 무료 서비스로 4박5일 81홀",
       "코스 바로 옆 그란디 나루토 더 롯지 숙박",
       "조식·석식·스파·송영 포함",
-      "4박5일 1,999,000원부터",
       "에어부산 김해-다카마쓰 직항 · 목 출발"
     ],
     "includes": [
@@ -134873,23 +134874,20 @@
     "excludes": [
       "라운드 시 중식",
       "싱글룸 1인 1박 5만원",
-      "2인 출발 송영비 1인 4만원 · 3인 출발 1인 2만원",
-      "2인 라운드 전동카트 추가요금 1일 1인 주중 3.5만원 · 주말 4.5만원",
-      "9홀 추가 주중 5.5만원 · 주말 7.5만원 (사전 예약)"
+      "2인 출발 송영비 1인 10만원 · 3인 출발 1인 4만원",
+      "2인 라운드 전동카트 추가요금 1일 1인 주중 3.5만원 · 주말 4.5만원"
     ],
     "cancelPolicy": [
       "3/18 출발은 일본 휴일로 1인 10만원이 더해진 요금입니다.",
-      "12/24 출발은 2,099,000원입니다.",
+      "12/24 출발은 1,999,000원입니다.",
+      "평일 9홀은 무료 서비스이며 라운드하지 않아도 환불되지 않습니다.",
+      "3월 출발 요금은 이전 요금표 기준이며, 새 요금표(판매기간 2/28까지)가 나오면 바뀔 수 있습니다.",
       "연말연시 12/28~1/2 출발과, 여행 기간이 설 연휴(2/6~2/9)에 걸치는 출발은 별도 문의입니다.",
       "에어부산 무료 위탁수하물 15KG + 5KG 추가 제공",
       "석식은 현지 식당 상황에 따라 장소가 변경될 수 있고, 예약 시점 현지 호텔·골프장 상황에 따라 요금이 변경될 수 있습니다.",
       "상기 일정은 항공 및 현지 사정에 의해 변동될 수 있습니다."
     ],
     "departurePrices": [
-      {
-        "date": "2026-12-03",
-        "price": 1799000
-      },
       {
         "date": "2026-12-10",
         "price": 1799000
@@ -134976,8 +134974,8 @@
       "/images/japan-takamatsu-grandee-naruto-busan/course-5.jpg",
       "/images/japan-takamatsu-grandee-naruto-busan/course-6.jpg"
     ],
-    "priceUpdatedDate": "2026-11-06",
-    "seoIntro": "부산 출발 다카마쓰 골프여행으로, JLPGA 대회가 열린 그란디 나루토 36홀 코스와 코스 옆 리조트를 묶은 에어부산 직항 4박5일 골프패키지입니다.",
+    "priceUpdatedDate": "2026-12-03",
+    "seoIntro": "부산 출발 다카마쓰 골프여행으로, JLPGA 대회가 열린 그란디 나루토 36홀 코스와 코스 옆 리조트를 묶은 에어부산 직항 4박5일 81홀 골프패키지입니다.",
     "seoKeywords": [
       "다카마쓰골프",
       "다카마쓰골프여행",
@@ -135246,7 +135244,7 @@
         "label": "3박4일",
         "holes": 54,
         "pattern": "월 출발 · 54홀",
-        "price": 1249000,
+        "price": 1199000,
         "nights": 3,
         "days": 4
       }
@@ -135271,14 +135269,14 @@
       {
         "day": "마지막 날",
         "label": "18홀 → 부산",
-        "desc": "호텔 조식 후 체크아웃 → 골프장 이동(약 15~30분) → 골드·로얄·그랜드·다카가와 니시 도쿠시마CC 중 1곳 18홀 라운드(스루 플레이로 귀국 항공 시간에 맞춰 진행) → 다카마쓰 공항 이동(15:30) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 호텔식 / 중식 불포함]"
+        "desc": "호텔 조식 후 체크아웃 → 골프장 이동(약 15~30분) → 골드·로얄·그랜드·다카가와 니시 도쿠시마CC 중 1곳 18홀 라운드 → 다카마쓰 공항 이동(15:30) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 호텔식 / 중식 불포함]"
       }
     ],
     "highlights": [
       "1200년 역사 시오노에 천연 온천 호텔",
       "다카마쓰 골프장 하루 1곳 3색 라운딩",
       "조식·가이세키 석식·온천 입욕·송영 포함",
-      "3박4일 1,249,000원부터",
+      "3박4일 1,199,000원부터",
       "에어부산 김해-다카마쓰 직항 · 월 출발"
     ],
     "includes": [
@@ -135298,6 +135296,7 @@
     ],
     "cancelPolicy": [
       "1/11, 2/22, 3/22 출발은 일본 휴일로 1인 7만원이 더해진 요금입니다.",
+      "3월 출발 요금은 이전 요금표 기준이며, 새 요금표(판매기간 2/28까지)가 나오면 바뀔 수 있습니다.",
       "연말연시(12/28~1/2) 출발은 별도 문의이고, 2월 1일~11일 출발은 호텔 보수 공사로 예약할 수 없습니다.",
       "객실은 화실 또는 양실로 랜덤 배정되며 선택할 수 없습니다.",
       "셀프 플레이 기준이고, 티오프 시간은 미정이며 현지 사정에 따라 동급의 다른 골프장으로 변경될 수 있습니다.",
@@ -135387,7 +135386,7 @@
       "/images/takamatsu-city-3color-incheon/course-6.jpg",
       "/images/takamatsu-city-3color-incheon/course-7.jpg"
     ],
-    "priceUpdatedDate": "2026-11-06",
+    "priceUpdatedDate": "2026-12-03",
     "seoIntro": "부산 출발 다카마쓰 골프여행으로, 시오노에 천연 온천의 신카바카와 호텔에 머물며 다카마쓰 골프장을 라운딩하는 에어부산 직항 3박4일 3색 골프패키지입니다.",
     "seoKeywords": [
       "다카마쓰골프",
@@ -135422,7 +135421,7 @@
         "label": "4박5일",
         "holes": 72,
         "pattern": "목 출발 · 72홀",
-        "price": 1599000,
+        "price": 1499000,
         "nights": 4,
         "days": 5
       }
@@ -135447,14 +135446,14 @@
       {
         "day": "마지막 날",
         "label": "18홀 → 부산",
-        "desc": "호텔 조식 후 체크아웃 → 골프장 이동(약 15~30분) → 골드·로얄·그랜드·다카가와 니시 도쿠시마CC 중 1곳 18홀 라운드(스루 플레이로 귀국 항공 시간에 맞춰 진행) → 다카마쓰 공항 이동(15:30) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 호텔식 / 중식 불포함]"
+        "desc": "호텔 조식 후 체크아웃 → 골프장 이동(약 15~30분) → 골드·로얄·그랜드·다카가와 니시 도쿠시마CC 중 1곳 18홀 라운드 → 다카마쓰 공항 이동(15:30) → 다카마쓰 공항 출발(BX9714, 18:20) → 김해국제공항 도착(19:30) [조식 호텔식 / 중식 불포함]"
       }
     ],
     "highlights": [
       "1200년 역사 시오노에 천연 온천 호텔",
       "다카마쓰 골프장 하루 1곳 3색 라운딩",
       "조식·가이세키 석식·온천 입욕·송영 포함",
-      "4박5일 1,599,000원부터",
+      "4박5일 1,499,000원부터",
       "에어부산 김해-다카마쓰 직항 · 목 출발"
     ],
     "includes": [
@@ -135475,6 +135474,7 @@
     "cancelPolicy": [
       "3/18 출발은 일본 휴일로 1인 7만원이 더해진 요금입니다.",
       "12/24 출발은 1,699,000원입니다.",
+      "3월 출발 요금은 이전 요금표 기준이며, 새 요금표(판매기간 2/28까지)가 나오면 바뀔 수 있습니다.",
       "연말연시(12/28~1/2) 출발은 별도 문의이고, 2월 1일~11일 출발은 호텔 보수 공사로 예약할 수 없습니다.",
       "객실은 화실 또는 양실로 랜덤 배정되며 선택할 수 없습니다.",
       "셀프 플레이 기준이고, 티오프 시간은 미정이며 현지 사정에 따라 동급의 다른 골프장으로 변경될 수 있습니다.",
@@ -135482,10 +135482,6 @@
       "예약 시점 현지 호텔 상황에 따라 요금이 변경될 수 있습니다."
     ],
     "departurePrices": [
-      {
-        "date": "2026-12-03",
-        "price": 1499000
-      },
       {
         "date": "2026-12-10",
         "price": 1499000
@@ -135564,7 +135560,7 @@
       "/images/takamatsu-city-3color-incheon/course-6.jpg",
       "/images/takamatsu-city-3color-incheon/course-7.jpg"
     ],
-    "priceUpdatedDate": "2026-11-06",
+    "priceUpdatedDate": "2026-12-03",
     "seoIntro": "부산 출발 다카마쓰 골프여행으로, 시오노에 천연 온천의 신카바카와 호텔에 머물며 다카마쓰 골프장을 라운딩하는 에어부산 직항 4박5일 3색 골프패키지입니다.",
     "seoKeywords": [
       "다카마쓰골프",
@@ -179243,5 +179239,2451 @@
     "displayTitle": "몽카이국제CC 리라이호텔 골프여행 3박5일",
     "price": "1,390,000원~",
     "priceUpdatedDate": "2026-12-02"
+  },
+  {
+    "id": "china-hainan-ibl-golftel-incheon-4n6d",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "하이난",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 중국 하이난 해구 골프여행 일피랑CC 골프텔 매일 27홀 4박6일 108홀 트리니티항공 899,000원부터",
+    "subtitle": "트리니티항공 인천-해구 직항 · 골프장 안 일피랑 골프텔(2인 1실) · 일피랑CC 매일 27홀 총 108홀 · 그린피·캐디피·카트비·전 일정 식사 포함 · 일요일 출발 · 2인부터",
+    "nights": 4,
+    "days": 6,
+    "courses": 1,
+    "roundsIncluded": 4,
+    "holes": "108홀 (매일 27홀 x 4일)\n일피랑CC(아이비엘CC)",
+    "minPeople": "2인부터 예약 가능",
+    "period": "2026년 12월 27일 ~ 2027년 2월 28일 지정 일요일 출발 (출발일별 요금)",
+    "hotel": "일피랑 골프텔 또는 동급 (골프장 안 숙소, 2인 1실)",
+    "hotelDesc": "일피랑CC(아이비엘CC) 골프장 안에 있는 일피랑 골프텔 또는 동급 숙소에 2인 1실로 묵습니다. 골프장까지 걸어서 이동하고(도보 약 5분), 해구 공항에서 차로 약 40분 거리입니다. 조식·중식·석식 모두 클럽식으로 포함됩니다.",
+    "golfCourse": "일피랑CC(아이비엘CC)",
+    "golfCourseDesc": "하이난 해구 충산구 훙치진에 있는 18홀 파72 골프장으로 2006년에 문을 열었습니다. 야자수가 늘어선 페어웨이와 연못·벙커가 어우러진 코스이며, 카트 페어웨이 진입이 가능하고 5~6인 라운딩도 할 수 있습니다. 숙소에서 걸어서 이동해 매일 27홀을 라운딩합니다.",
+    "productSummary": "트리니티항공 직항으로 해구에 가서 일피랑CC 안 골프텔에 묵으며 매일 27홀씩 총 108홀을 라운딩하는 4박6일 상품입니다.\n그린피·캐디피·카트비와 전 일정 식사가 포함되고, 일요일에 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 해구",
+        "desc": "인천국제공항 출발(트리니티항공 TW623, 21:30) → 해구 공항 도착(다음 날 01:30) → 가이드 미팅 후 숙소 이동(약 40분) → 체크인 및 휴식 [숙소: 일피랑 골프텔 또는 동급]"
+      },
+      {
+        "day": "2~4일차",
+        "label": "일피랑CC 27홀",
+        "desc": "조식 후 골프장으로 걸어서 이동 → 일피랑CC 27홀 라운딩 → 숙소 휴식 [조식·중식·석식 클럽식]"
+      },
+      {
+        "day": "5일차",
+        "label": "일피랑CC 27홀 → 공항",
+        "desc": "조식 후 골프장 이동 → 일피랑CC 27홀 라운딩 → 석식 후 공항 이동 [조식·중식·석식 클럽식]"
+      },
+      {
+        "day": "6일차",
+        "label": "해구 → 인천",
+        "desc": "해구 공항 출발(TW624, 02:30) → 인천국제공항 도착(07:30) 후 해산"
+      }
+    ],
+    "highlights": [
+      "트리니티항공 인천-해구 직항 · 위탁 수하물 20kg",
+      "일피랑CC 매일 27홀, 총 108홀",
+      "골프장 안 골프텔 숙박 · 골프장까지 걸어서 이동",
+      "그린피·캐디피·카트비·전 일정 식사 포함",
+      "카트 페어웨이 진입 가능 · 5~6인 라운딩 가능",
+      "일요일 출발 899,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공, TAX·유류세 포함, 위탁 수하물 20kg)",
+      "일피랑 골프텔 또는 동급 (골프장 안 숙소, 2인 1실)",
+      "전 일정 식사 (조식·중식·석식 클럽식)",
+      "그린피·캐디피·카트비 (108홀)",
+      "전 일정 상주 직원 안내",
+      "여행자보험"
+    ],
+    "excludes": [
+      "공항 미팅·샌딩 1인 350위안",
+      "캐디팁 1인 18홀 100위안 / 27홀 150위안",
+      "싱글룸 1인 1박 30,000원 (춘절 기간은 별도 문의)",
+      "싱글카트 18홀 100위안",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일마다 요금이 다르니 달력에서 날짜별 요금을 확인해 주세요.",
+      "예약금 1인 500,000원 입금이 확인되면 예약이 확정됩니다.",
+      "항공 좌석이 먼저 마감되면 출발일이 조기 마감될 수 있습니다.",
+      "전세기 운항 항공편이라 항공편명과 출·도착 시간은 바뀔 수 있습니다.",
+      "여권은 출발일 기준 만료일이 6개월 이상 남아 있어야 합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-27",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1299000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1199000
+      }
+    ],
+    "image": "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+    "images": [
+      "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-5.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/china-hainan-ibl-golftel-incheon/hotel-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-5.jpg"
+    ],
+    "seoIntro": "인천 출발 하이난 해구 골프여행 4박6일 상품으로, 트리니티항공 직항을 타고 일피랑CC 안 골프텔에 머물며 매일 27홀씩 108홀을 라운딩합니다. 그린피·캐디피·카트비와 식사가 모두 포함됩니다.",
+    "seoKeywords": [
+      "하이난골프",
+      "하이난골프여행",
+      "해구골프",
+      "일피랑CC",
+      "아이비엘CC",
+      "인천출발"
+    ],
+    "price": "899,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "하이난 일피랑CC 골프텔 매일 27홀 4박6일"
+  },
+  {
+    "id": "china-hainan-ibl-golftel-incheon",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "하이난",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 중국 하이난 해구 골프여행 일피랑CC 골프텔 매일 27홀 3박5일 81홀 트리니티항공 1,099,000원부터",
+    "subtitle": "트리니티항공 인천-해구 직항 · 골프장 안 일피랑 골프텔(2인 1실) · 일피랑CC 매일 27홀 총 81홀 · 그린피·캐디피·카트비·전 일정 식사 포함 · 목요일 출발 · 2인부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "81홀 (매일 27홀 x 3일)\n일피랑CC(아이비엘CC)",
+    "minPeople": "2인부터 예약 가능",
+    "period": "2026년 12월 24일 ~ 2027년 2월 25일 매주 목요일 출발 (출발일별 요금)",
+    "hotel": "일피랑 골프텔 또는 동급 (골프장 안 숙소, 2인 1실)",
+    "hotelDesc": "일피랑CC(아이비엘CC) 골프장 안에 있는 일피랑 골프텔 또는 동급 숙소에 2인 1실로 묵습니다. 골프장까지 걸어서 이동하고(도보 약 5분), 해구 공항에서 차로 약 40분 거리입니다. 조식·중식·석식 모두 클럽식으로 포함됩니다.",
+    "golfCourse": "일피랑CC(아이비엘CC)",
+    "golfCourseDesc": "하이난 해구 충산구 훙치진에 있는 18홀 파72 골프장으로 2006년에 문을 열었습니다. 야자수가 늘어선 페어웨이와 연못·벙커가 어우러진 코스이며, 카트 페어웨이 진입이 가능하고 5~6인 라운딩도 할 수 있습니다. 숙소에서 걸어서 이동해 매일 27홀을 라운딩합니다.",
+    "productSummary": "트리니티항공 직항으로 해구에 가서 일피랑CC 안 골프텔에 묵으며 매일 27홀씩 총 81홀을 라운딩하는 3박5일 상품입니다.\n그린피·캐디피·카트비와 전 일정 식사가 포함되고, 목요일에 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 해구",
+        "desc": "인천국제공항 출발(트리니티항공 TW623, 21:30) → 해구 공항 도착(다음 날 01:30) → 가이드 미팅 후 숙소 이동(약 40분) → 체크인 및 휴식 [숙소: 일피랑 골프텔 또는 동급]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "일피랑CC 27홀",
+        "desc": "조식 후 골프장으로 걸어서 이동 → 일피랑CC 27홀 라운딩 → 숙소 휴식 [조식·중식·석식 클럽식]"
+      },
+      {
+        "day": "4일차",
+        "label": "일피랑CC 27홀 → 공항",
+        "desc": "조식 후 골프장 이동 → 일피랑CC 27홀 라운딩 → 석식 후 공항 이동 [조식·중식·석식 클럽식]"
+      },
+      {
+        "day": "5일차",
+        "label": "해구 → 인천",
+        "desc": "해구 공항 출발(TW624, 02:30) → 인천국제공항 도착(07:30) 후 해산"
+      }
+    ],
+    "highlights": [
+      "트리니티항공 인천-해구 직항 · 위탁 수하물 20kg",
+      "일피랑CC 매일 27홀, 총 81홀",
+      "골프장 안 골프텔 숙박 · 골프장까지 걸어서 이동",
+      "그린피·캐디피·카트비·전 일정 식사 포함",
+      "카트 페어웨이 진입 가능 · 5~6인 라운딩 가능",
+      "목요일 출발 1,099,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공, TAX·유류세 포함, 위탁 수하물 20kg)",
+      "일피랑 골프텔 또는 동급 (골프장 안 숙소, 2인 1실)",
+      "전 일정 식사 (조식·중식·석식 클럽식)",
+      "그린피·캐디피·카트비 (81홀)",
+      "전 일정 상주 직원 안내",
+      "여행자보험"
+    ],
+    "excludes": [
+      "공항 미팅·샌딩 1인 350위안",
+      "캐디팁 1인 18홀 100위안 / 27홀 150위안",
+      "싱글룸 1인 1박 30,000원 (춘절 기간은 별도 문의)",
+      "싱글카트 18홀 100위안",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일마다 요금이 다르니 달력에서 날짜별 요금을 확인해 주세요.",
+      "예약금 1인 500,000원 입금이 확인되면 예약이 확정됩니다.",
+      "항공 좌석이 먼저 마감되면 출발일이 조기 마감될 수 있습니다.",
+      "전세기 운항 항공편이라 항공편명과 출·도착 시간은 바뀔 수 있습니다.",
+      "여권은 출발일 기준 만료일이 6개월 이상 남아 있어야 합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-24",
+        "price": 1199000
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1099000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1099000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1099000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1099000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1199000
+      }
+    ],
+    "image": "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+    "images": [
+      "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/china-hainan-ibl-golftel-incheon/course-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-5.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/china-hainan-ibl-golftel-incheon/hotel-1.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-2.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-3.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-4.jpg",
+      "/images/china-hainan-ibl-golftel-incheon/hotel-5.jpg"
+    ],
+    "seoIntro": "인천 출발 하이난 해구 골프여행 3박5일 상품으로, 트리니티항공 직항을 타고 일피랑CC 안 골프텔에 머물며 매일 27홀씩 81홀을 라운딩합니다. 그린피·캐디피·카트비와 식사가 모두 포함됩니다.",
+    "seoKeywords": [
+      "하이난골프",
+      "하이난골프여행",
+      "해구골프",
+      "일피랑CC",
+      "아이비엘CC",
+      "인천출발"
+    ],
+    "price": "1,099,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "하이난 일피랑CC 골프텔 매일 27홀 3박5일"
+  },
+  {
+    "id": "japan-ibaraki-mana-rockhill-2color-ze-incheon",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "도쿄",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 일본 도쿄 이바라키 골프여행 록힐GC·마나CC 2색 마나리조트 3박4일 72홀 이스타항공 1,199,000원부터",
+    "subtitle": "이스타항공 인천-나리타 오후 출발 · 마나CC 클럽하우스 마나리조트 호텔 3박 · 마나CC·록힐GC 2색 72홀 · 호텔 조식·클럽 중식 3회 · 호텔 석식 2회 · 2027년 1월 20일 ~ 3월 14일 지정일 8회 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "72홀 (마나 27 · 록힐 27 · 마나 18)\n마나CC · 록힐GC",
+    "minPeople": "2인부터 (2인 플레이 1인 1일 30,000원 추가, 출발 15일 전까지 신청)",
+    "period": "2027년 1월 20일 ~ 3월 14일 지정일 8회 출발",
+    "hotel": "마나리조트 호텔 (마나 컨트리클럽 클럽하우스, 4성급, 2인 1실)",
+    "hotelDesc": "마나CC 클럽하우스 안에 있는 리조트 호텔로, 아침을 먹고 걸어서 골프장에 나갑니다. 4성급 수준의 넓은 객실을 쓰고, 저녁은 카이세키 정식 수준의 호텔식이 나옵니다. 1인 1실은 1박 50,000원이 추가됩니다.",
+    "golfCourse": "마나CC · 록힐GC (2색, 72홀)",
+    "golfCourseDesc": "마나CC는 이바라키 히타치오미야의 18홀 파72(6,837야드) 구릉 코스로, 떡갈나무·벚나무 숲에 둘러싸여 있고 아웃코스는 평탄, 인코스는 길고 도그레그·연못이 많습니다. 록힐GC는 일본 남자 PGA 프로테스트가 열리는 36홀 명문으로, 연못이 많은 레이크 코스와 전장이 길고 페어웨이가 넓은 락 코스가 있습니다. 마나 27홀, 록힐 27홀, 마지막 날 마나 18홀을 라운딩합니다.",
+    "productSummary": "이스타항공으로 오후에 인천을 출발해 나리타에 내려, 마나CC 안 마나리조트 호텔에 3박하며 마나CC와 록힐GC를 72홀 라운딩하는 상품입니다.\n호텔 조식·클럽 중식 3회와 호텔 석식 2회가 포함되고, 2027년 1월 20일 ~ 3월 14일 지정일 8회 출발, 1,199,000원부터입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 나리타 · 이온몰",
+        "desc": "인천국제공항 출발(이스타항공 ZE603 15:20) → 도쿄 나리타공항 도착(17:45) → 한국인 직원 미팅 후 호텔로 이동(약 80분) → 도중에 이온몰(쇼핑센터·마트)에 잠시 들러 저녁거리 개별 구매 → 호텔 체크인 후 휴식 [석식 불포함, 숙소: 마나리조트 호텔 2인 1실]"
+      },
+      {
+        "day": "2일차",
+        "label": "마나CC 또는 록힐GC 27홀",
+        "desc": "호텔 조식 후 걸어서 골프장 이동(약 10분) → 마나CC 18홀 + 9홀 서비스 (또는 록힐GC) → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "3일차",
+        "label": "록힐GC 또는 마나CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 록힐GC 18홀 + 9홀 서비스 (또는 마나CC) → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]\n※ 2·3일차에 마나 27홀과 록힐 27홀을 하루씩 라운딩합니다."
+      },
+      {
+        "day": "4일차",
+        "label": "마나CC 18홀 → 인천",
+        "desc": "호텔 조식 후 걸어서 골프장 이동 → 마나CC 18홀 → 14:00 공항행 버스 탑승(14:30 출발, 약 90분) → 도쿄 나리타공항 출발(이스타항공 ZE608 20:00) → 인천국제공항 도착(22:40) 후 해산 [조식 호텔식 / 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "이스타항공 인천-나리타 오후 출발 · 나리타 IN-OUT",
+      "마나CC 클럽하우스 마나리조트 호텔 · 걸어서 라운드",
+      "마나CC·록힐GC 2색 72홀",
+      "카이세키 정식 수준 호텔 석식 2회",
+      "2027년 1~3월 지정일 8회 · 1,199,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, 유류할증료·세금 포함, 위탁수하물 15kg)",
+      "마나리조트 호텔 3박 (2인 1실)",
+      "호텔 조식·클럽 중식 3회 · 호텔 석식 2회",
+      "그린피 + 전동카트 (72홀)",
+      "한국인 직원 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "차량비 1인 10,000엔 (현지 지불)",
+      "첫날 석식 (도착이 늦어 이온몰에서 개별 구매)",
+      "1인 1실 1박 50,000원",
+      "2인 플레이 1인 1일 30,000원 (출발 15일 전까지 신청)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "1/24·2/23·3/7·3/14 출발 1,199,000원, 1/20·1/27·3/3 출발 1,249,000원, 2/27 출발(3·1절 연휴) 1,299,000원입니다(1인, 인천 출발).",
+      "항공은 이스타항공 기준이며 에어부산·진에어·제주항공·에어서울·티웨이 등으로 바뀔 수 있습니다. 실시간 항공 즉시 발권 조건이라 발권 후 취소하면 수수료가 생깁니다.",
+      "2인 플레이는 당일 신청이 안 되고 출발 15일 전까지 신청하며 1인 1일 30,000원이 추가됩니다. 3인 플레이는 추가 요금이 없습니다.",
+      "현지 사정으로 라운드를 못 하면 그린피는 환불되지만, 날씨 등 천재지변으로 못 하면 환불되지 않습니다. 천재지변·기상악화·항공사 사정 등으로 생긴 일정 변경과 추가 비용은 고객 부담입니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-20",
+        "price": 1249000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1299000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1199000
+      }
+    ],
+    "image": "/images/tokyo-mana-tsuchiura-incheon/course-1.jpg",
+    "images": [
+      "/images/tokyo-mana-tsuchiura-incheon/course-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/ibaraki-rockhill-cheongju/course-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg",
+      "/images/ibaraki-rockhill-cheongju/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tokyo-mana-tsuchiura-incheon/course-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-3.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-4.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-5.jpg",
+      "/images/ibaraki-rockhill-cheongju/course-1.jpg",
+      "/images/ibaraki-rockhill-cheongju/course-2.jpg",
+      "/images/ibaraki-rockhill-cheongju/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-4.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-5.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-6.jpg"
+    ],
+    "seoIntro": "인천 출발 일본 도쿄 이바라키 골프여행 3박4일 상품으로, 이스타항공으로 나리타에 가서 마나CC 안 마나리조트 호텔에 숙박하며 마나CC·록힐GC 2색 72홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "도쿄골프",
+      "이바라키골프",
+      "마나CC",
+      "록힐GC",
+      "일본골프여행",
+      "인천출발"
+    ],
+    "price": "1,199,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "마나리조트 마나CC·록힐 2색 72홀 3박4일"
+  },
+  {
+    "id": "japan-takamatsu-secondstage-3color-3n4d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "다카마쓰",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 다카마쓰 골프여행 세컨드스테이지 온천호텔 3색 3박4일 최대 72홀 에어부산 직항 1,180,000원부터",
+    "subtitle": "에어부산 김해-다카마쓰 직항 · 시오노에 온천 호텔 세컨드스테이지 · 그랜드·골드·로얄CC 등 3색 · 조식·가이세키 석식·송영 포함",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "3박4일 최대 72홀 (평일 27홀 x 2일 + 마지막 날 18홀)\n다카마쓰 그랜드CC · 다카마쓰 골드CC · 로얄 다카마쓰CC · 썬라이즈CC 중 배정",
+    "minPeople": "2인부터 출발 (4인 기준 요금, 2인·3인은 추가요금)",
+    "peopleSurcharge": {
+      "2": "1인 1박 2만원 추가",
+      "3": "1인 1박 1만원 추가"
+    },
+    "period": "2026년 12월 ~ 2027년 2월 (월 출발, 12/7 제외)",
+    "hotel": "호텔 세컨드스테이지 또는 동급 (시오노에 온천, 2인 1실 트윈, 양실 또는 화실)",
+    "hotelDesc": "다카마쓰 남쪽 시오노에 온천 마을에 있는 온천 호텔로, 다카마쓰 공항에서 차로 약 20분 거리입니다. 원천을 그대로 쓰는 대욕장과 노천탕이 있어 라운딩 후 온천욕으로 피로를 풀 수 있습니다. 객실은 양실 또는 화실(다다미)로 2인 1실 트윈 배정이며, 조식은 호텔 뷔페, 석식은 매일 차림이 바뀌는 가이세키 정식이며 3박 기준 석식 1회는 모듬회가 함께 나옵니다.",
+    "golfCourse": "다카마쓰 그랜드CC · 다카마쓰 골드CC · 로얄 다카마쓰CC (썬라이즈CC 포함 4곳 중 배정)",
+    "golfCourseDesc": "호텔에서 차로 30~40분 거리의 골프장 네 곳 중 3곳을 라운딩합니다. 다카마쓰 그랜드CC는 가니와·히카미 두 코스로 된 36홀 골프장으로 업다운은 작지만 적당한 언듈레이션이 있어 정확한 샷이 필요합니다. 다카마쓰 골드CC(18홀)는 아일랜드 그린의 18번 홀이 유명하고, 로얄 다카마쓰CC(18홀)는 넓은 페어웨이의 아웃코스와 연못·계곡을 넘기는 인코스가 대비되는 코스입니다. 골프비용(카트비·락카비 포함)이 들어 있습니다.",
+    "productSummary": "에어부산 오후 4시 출발편으로 다카마쓰에 가서 시오노에 온천 호텔 세컨드스테이지에 3박하며 다카마쓰 3색 골프를 즐기는 상품입니다. 평일에는 하루 27홀, 주말에는 18홀을 라운딩해 3박4일 최대 72홀입니다.\n조식 뷔페와 매일 다른 가이세키 석식, 온천 입욕, 공항·호텔·골프장 송영이 포함되고 클럽 중식만 따로 냅니다. 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 다카마쓰",
+        "desc": "김해국제공항 출발(에어부산 16:00) → 다카마쓰 공항 도착(17:20) → 송영 기사 미팅 후 호텔 이동 → 체크인 후 온천욕 → 가이세키 석식 [석식 가이세키 / 호텔: 세컨드스테이지 또는 동급]"
+      },
+      {
+        "day": "체류일",
+        "label": "3색 골프 라운드",
+        "desc": "호텔 조식 후 골프장 이동(약 30~40분) → 다카마쓰 3색 골프장 중 1곳 라운드(평일 27홀 · 주말 18홀) → 호텔 복귀 후 온천욕 → 가이세키 석식 [조식 뷔페 / 중식 불포함 / 석식 가이세키]\n※ 2~3일차가 체류일입니다. 평일은 27홀, 토·일요일은 18홀 라운드입니다."
+      },
+      {
+        "day": "마지막 날",
+        "label": "18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 다카마쓰 3색 골프장 중 1곳 18홀 라운드 → 공항 이동 → 다카마쓰 공항 출발(에어부산 18:20) → 김해국제공항 도착 후 해산 [조식 뷔페]"
+      }
+    ],
+    "highlights": [
+      "에어부산 김해-다카마쓰 직항 · 약 1시간 20분 비행",
+      "시오노에 온천 호텔 3박 · 매일 다른 가이세키 석식",
+      "그랜드·골드·로얄CC 등 3색 · 평일 하루 27홀",
+      "공항·호텔·골프장 송영 포함 · 매주 월요일 출발 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산, 위탁 수하물 15kg · 기내 10kg)",
+      "호텔 세컨드스테이지 또는 동급 (2인 1실 트윈)",
+      "조식 뷔페 · 석식 가이세키 · 온천 입욕료",
+      "골프비용 (그린피 · 카트비 · 락카비)",
+      "공항-호텔-골프장 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "클럽 중식",
+      "2인 플레이 1인 1박 2만원 · 3인 플레이 1인 1박 1만원 추가",
+      "1인 1실 1박 4만원",
+      "개인 경비"
+    ],
+    "cancelPolicy": [
+      "요금은 왕복 위탁 수하물 15kg 포함 실시간 항공 기준 1인 요금이라 좌석 상황에 따라 바뀔 수 있습니다.",
+      "1/11·2/8·2/22 출발은 일본 연휴가 포함된 일정으로 1인 7만원이 반영된 금액입니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 변경될 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-14",
+        "price": 1220000
+      },
+      {
+        "date": "2026-12-21",
+        "price": 1190000
+      },
+      {
+        "date": "2026-12-28",
+        "price": 1260000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1200000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1300000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1200000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1200000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1180000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1310000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1260000
+      }
+    ],
+    "image": "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+    "images": [
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-2.jpg",
+      "/images/takamatsu-gold-cc/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-3.jpg",
+      "/images/royal-takamatsu-cc/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-4.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-4.jpg"
+    ],
+    "courseImages": [
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-4.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/course-1.jpg",
+      "/images/takamatsu-gold-cc/course-1.jpg",
+      "/images/royal-takamatsu-cc/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 다카마쓰 골프여행 3박4일 상품으로, 시오노에 온천 호텔 세컨드스테이지에 머물며 다카마쓰 그랜드·골드·로얄CC 등 3색 골프를 평일 하루 27홀까지 즐기는 에어부산 직항 온천 골프패키지입니다.",
+    "seoKeywords": [
+      "다카마쓰골프",
+      "다카마쓰골프여행",
+      "다카마쓰온천골프",
+      "다카마쓰그랜드CC",
+      "일본골프여행",
+      "에어부산",
+      "부산출발"
+    ],
+    "price": "1,180,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "세컨드스테이지 온천호텔 3색 골프여행 3박4일"
+  },
+  {
+    "id": "japan-takamatsu-secondstage-3color-4n5d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "다카마쓰",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 다카마쓰 골프여행 세컨드스테이지 온천호텔 3색 4박5일 최대 81홀 에어부산 직항 1,530,000원부터",
+    "subtitle": "에어부산 김해-다카마쓰 직항 · 시오노에 온천 호텔 세컨드스테이지 · 그랜드·골드·로얄CC 등 3색 · 조식·가이세키 석식·송영 포함",
+    "nights": 4,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 4,
+    "holes": "4박5일 최대 81홀 (금 27홀 + 토·일 18홀 + 마지막 날 18홀)\n다카마쓰 그랜드CC · 다카마쓰 골드CC · 로얄 다카마쓰CC · 썬라이즈CC 중 배정",
+    "minPeople": "2인부터 출발 (4인 기준 요금, 2인·3인은 추가요금)",
+    "peopleSurcharge": {
+      "2": "1인 1박 2만원 추가",
+      "3": "1인 1박 1만원 추가"
+    },
+    "period": "2026년 12월 ~ 2027년 2월 (목 출발)",
+    "hotel": "호텔 세컨드스테이지 또는 동급 (시오노에 온천, 2인 1실 트윈, 양실 또는 화실)",
+    "hotelDesc": "다카마쓰 남쪽 시오노에 온천 마을에 있는 온천 호텔로, 다카마쓰 공항에서 차로 약 20분 거리입니다. 원천을 그대로 쓰는 대욕장과 노천탕이 있어 라운딩 후 온천욕으로 피로를 풀 수 있습니다. 객실은 양실 또는 화실(다다미)로 2인 1실 트윈 배정이며, 조식은 호텔 뷔페, 석식은 매일 차림이 바뀌는 가이세키 정식이며 3박 기준 석식 1회는 모듬회가 함께 나옵니다.",
+    "golfCourse": "다카마쓰 그랜드CC · 다카마쓰 골드CC · 로얄 다카마쓰CC (썬라이즈CC 포함 4곳 중 배정)",
+    "golfCourseDesc": "호텔에서 차로 30~40분 거리의 골프장 네 곳 중 3곳을 라운딩합니다. 다카마쓰 그랜드CC는 가니와·히카미 두 코스로 된 36홀 골프장으로 업다운은 작지만 적당한 언듈레이션이 있어 정확한 샷이 필요합니다. 다카마쓰 골드CC(18홀)는 아일랜드 그린의 18번 홀이 유명하고, 로얄 다카마쓰CC(18홀)는 넓은 페어웨이의 아웃코스와 연못·계곡을 넘기는 인코스가 대비되는 코스입니다. 골프비용(카트비·락카비 포함)이 들어 있습니다.",
+    "productSummary": "에어부산 오후 4시 출발편으로 다카마쓰에 가서 시오노에 온천 호텔 세컨드스테이지에 4박하며 다카마쓰 3색 골프를 즐기는 상품입니다. 평일에는 하루 27홀, 주말에는 18홀을 라운딩해 4박5일 최대 81홀입니다.\n조식 뷔페와 매일 다른 가이세키 석식, 온천 입욕, 공항·호텔·골프장 송영이 포함되고 클럽 중식만 따로 냅니다. 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 다카마쓰",
+        "desc": "김해국제공항 출발(에어부산 16:00) → 다카마쓰 공항 도착(17:20) → 송영 기사 미팅 후 호텔 이동 → 체크인 후 온천욕 → 가이세키 석식 [석식 가이세키 / 호텔: 세컨드스테이지 또는 동급]"
+      },
+      {
+        "day": "체류일",
+        "label": "3색 골프 라운드",
+        "desc": "호텔 조식 후 골프장 이동(약 30~40분) → 다카마쓰 3색 골프장 중 1곳 라운드(평일 27홀 · 주말 18홀) → 호텔 복귀 후 온천욕 → 가이세키 석식 [조식 뷔페 / 중식 불포함 / 석식 가이세키]\n※ 2~4일차가 체류일입니다. 평일은 27홀, 토·일요일은 18홀 라운드입니다."
+      },
+      {
+        "day": "마지막 날",
+        "label": "18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 다카마쓰 3색 골프장 중 1곳 18홀 라운드 → 공항 이동 → 다카마쓰 공항 출발(에어부산 18:20) → 김해국제공항 도착 후 해산 [조식 뷔페]"
+      }
+    ],
+    "highlights": [
+      "에어부산 김해-다카마쓰 직항 · 약 1시간 20분 비행",
+      "시오노에 온천 호텔 4박 · 매일 다른 가이세키 석식",
+      "그랜드·골드·로얄CC 등 3색 · 평일 하루 27홀",
+      "공항·호텔·골프장 송영 포함 · 매주 목요일 출발 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산, 위탁 수하물 15kg · 기내 10kg)",
+      "호텔 세컨드스테이지 또는 동급 (2인 1실 트윈)",
+      "조식 뷔페 · 석식 가이세키 · 온천 입욕료",
+      "골프비용 (그린피 · 카트비 · 락카비)",
+      "공항-호텔-골프장 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "클럽 중식",
+      "2인 플레이 1인 1박 2만원 · 3인 플레이 1인 1박 1만원 추가",
+      "1인 1실 1박 4만원",
+      "개인 경비"
+    ],
+    "cancelPolicy": [
+      "요금은 왕복 위탁 수하물 15kg 포함 실시간 항공 기준 1인 요금이라 좌석 상황에 따라 바뀔 수 있습니다.",
+      "12/31·1/7·2/11 출발은 일본 연휴가 포함된 일정으로 1인 7만원이 반영된 금액입니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 변경될 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-10",
+        "price": 1590000
+      },
+      {
+        "date": "2026-12-17",
+        "price": 1590000
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1660000
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1650000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1700000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1600000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1560000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1530000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1720000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1560000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1730000
+      }
+    ],
+    "image": "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+    "images": [
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-2.jpg",
+      "/images/takamatsu-gold-cc/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-3.jpg",
+      "/images/royal-takamatsu-cc/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-4.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-4.jpg"
+    ],
+    "courseImages": [
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-3n4d-busan/course-4.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/course-1.jpg",
+      "/images/takamatsu-gold-cc/course-1.jpg",
+      "/images/royal-takamatsu-cc/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-1.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-2.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-3.jpg",
+      "/images/japan-takamatsu-secondstage-3color-incheon/hotel-4.jpg"
+    ],
+    "seoIntro": "부산 출발 일본 다카마쓰 골프여행 4박5일 상품으로, 시오노에 온천 호텔 세컨드스테이지에 머물며 다카마쓰 그랜드·골드·로얄CC 등 3색 골프를 평일 하루 27홀까지 즐기는 에어부산 직항 온천 골프패키지입니다.",
+    "seoKeywords": [
+      "다카마쓰골프",
+      "다카마쓰골프여행",
+      "다카마쓰온천골프",
+      "다카마쓰그랜드CC",
+      "일본골프여행",
+      "에어부산",
+      "부산출발"
+    ],
+    "price": "1,530,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "세컨드스테이지 온천호텔 3색 골프여행 4박5일"
+  },
+  {
+    "id": "malaysia-kota-rasaria-dalit-incheon",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "region": "코타키나발루",
+    "departure": "incheon",
+    "badge": "인천출발 1월 특가",
+    "title": "[인천출발] 말레이시아 코타키나발루 골프여행 샹그릴라 라사리아 달릿베이CC 매일 18홀 3박5일 54홀 제주항공 1월 특가 1,540,000원부터",
+    "subtitle": "제주항공 인천-코타키나발루 직항 · 샹그릴라 라사리아 리조트 가든윙 가든뷰(2인 1실) · 달릿베이CC 매일 18홀 총 54홀 · 그린피·카트비·호텔 써차지·관광세 포함 · 1월 매일 출발 · 2인 출발",
+    "nights": 3,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회) + 주중 9홀 1회 추가 라운딩",
+    "minPeople": "2인부터 출발 (2인 플레이 가능)",
+    "period": "2027년 1월 1일 ~ 1월 31일 매일 출발 (출발일별 요금)",
+    "hotel": "샹그릴라 라사리아 리조트 가든윙 가든뷰 (5성급, 2인 1실)",
+    "hotelDesc": "판타이 달릿 해변을 따라 400에이커 열대우림에 둘러싸인 5성급 샹그릴라 라사리아 리조트의 가든윙 가든뷰 객실(2인 1실)에서 3박합니다. 코타키나발루 국제공항에서 차로 약 40분이며, 약 3km 자연 해변과 수영장 3개, 레스토랑과 스파를 갖췄습니다. 리조트 조식 3회와 호텔 석식 2회가 포함되고, 달릿베이CC까지는 리조트 셔틀로 이동합니다.",
+    "golfCourse": "달릿베이CC (Dalit Bay Golf & Country Club)",
+    "golfCourseDesc": "샹그릴라 라사리아 리조트 안에 있는 18홀 챔피언십 코스로, 남중국해와 맹그로브 숲, 키나발루산을 배경으로 라운딩합니다. 노캐디 셀프 플레이(2인 1카트) 기준으로 매일 18홀 그린피와 카트비가 포함되고, 카트 페어웨이 진입이 가능합니다. 캐디는 미리 요청할 수 있습니다.",
+    "productSummary": "제주항공 직항으로 코타키나발루에 가서 5성급 샹그릴라 라사리아 리조트 가든윙에 3박하며, 리조트 안 달릿베이CC에서 매일 18홀씩 총 54홀을 라운딩하는 1월 특가 상품입니다.\n그린피·카트비·호텔 써차지·관광세와 조식 3회·석식 2회가 포함되고, 주중 9홀 추가 라운딩 1회가 제공되며 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 코타키나발루",
+        "desc": "인천국제공항 출발(제주항공 7C2605, 19:50) → 코타키나발루 국제공항 도착(00:30) → 가이드 미팅 → 리조트 이동(약 40분) 후 체크인 [숙소: 샹그릴라 라사리아 리조트 / 식사 불포함]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "달릿베이CC 18홀",
+        "desc": "호텔 조식 후 리조트 셔틀로 골프장 이동 → 달릿베이CC 18홀 라운딩 → 라운딩 후 자유 일정 [조식 호텔식 / 중식 불포함 / 석식 호텔식]"
+      },
+      {
+        "day": "4일차",
+        "label": "18홀 → 시내 → 공항",
+        "desc": "호텔 조식 후 골프장 이동(12:00 체크아웃) → 달릿베이CC 18홀 라운딩 → 시내 이동, 자유 일정 → 공항 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "코타키나발루 → 인천",
+        "desc": "코타키나발루 국제공항 출발(7C2606, 01:30) → 인천국제공항 도착(07:40)"
+      }
+    ],
+    "highlights": [
+      "제주항공 인천-코타키나발루 직항 (수하물 20kg, 블럭석 마감 시 15kg)",
+      "5성급 샹그릴라 라사리아 리조트 가든윙 가든뷰 3박",
+      "리조트 안 달릿베이CC 매일 18홀, 총 54홀",
+      "주중 9홀 추가 라운딩 1회 (토너먼트·주말 제외)",
+      "그린피·카트비·호텔 써차지·관광세 포함 · 조식 3회 + 석식 2회",
+      "2인 출발·2인 플레이 가능 · 카트 페어웨이 진입 가능"
+    ],
+    "includes": [
+      "왕복 항공료 (제주항공, 수하물 20kg / 블럭석 마감 시 15kg)",
+      "샹그릴라 라사리아 리조트 가든윙 가든뷰 (2인 1실)",
+      "호텔 써차지",
+      "18홀 그린피 3회 및 카트비 (2인 1카트)",
+      "주중 9홀 추가 라운딩 1회 (토너먼트·주말 제외)",
+      "골프장 보험",
+      "관광세 (1실 1박 10링깃)",
+      "일정표상 포함 식사 (조식 3회, 석식 2회)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디 (노캐디 셀프 플레이 상품, 캐디는 사전 요청 가능)",
+      "공항 미팅·샌딩비 및 핸들링 차지 1인 $50",
+      "일정표상 불포함 식사 (중식, 1일차·4일차 석식)",
+      "개인경비 및 매너팁"
+    ],
+    "cancelPolicy": [
+      "출발일마다 요금이 다르니 달력에서 날짜별 요금을 확인해 주세요. (1/4~1/31 매일 1,540,000원 / 1/1 1,750,000원, 1/2 1,680,000원, 1/3 1,610,000원)",
+      "성수기 컷오프는 출발 31일 전이며, 항공은 취소 시 별도 수수료가 부과됩니다.",
+      "항공 블럭 좌석이 먼저 마감될 수 있어 예약 시 좌석 확인 후 확정됩니다.",
+      "2인 라운딩이 가능하나 현지 사정에 따라 다른 팀과 조인될 수 있습니다.",
+      "골프 일정과 티오프 시간은 현지 사정에 따라 바뀔 수 있습니다.",
+      "여권은 출발일 기준 만료일이 6개월 이상 남아 있어야 합니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-01",
+        "price": 1750000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1680000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1610000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1540000
+      }
+    ],
+    "image": "/images/malaysia-kota-rasaria-busan/course-1.jpg",
+    "images": [
+      "/images/malaysia-kota-rasaria-busan/course-1.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-1.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-4.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-2.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-5.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-4.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-2.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/malaysia-kota-rasaria-busan/course-1.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-2.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-3.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-4.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-5.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-6.jpg",
+      "/images/malaysia-kota-rasaria-busan/course-7.jpg",
+      "/images/dalit-bay-cc/course-2.jpg",
+      "/images/dalit-bay-cc/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/malaysia-kota-rasaria-busan/hotel-1.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-2.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-3.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-4.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-5.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-6.jpg",
+      "/images/malaysia-kota-rasaria-busan/hotel-7.jpg"
+    ],
+    "seoIntro": "인천 출발 코타키나발루 골프여행으로, 제주항공 직항을 타고 5성급 샹그릴라 라사리아 리조트에 3박하며 리조트 안 달릿베이CC에서 매일 18홀씩 54홀을 라운딩하는 2027년 1월 특가 3박5일 상품입니다.",
+    "seoKeywords": [
+      "코타키나발루골프",
+      "코타키나발루골프여행",
+      "달릿베이CC",
+      "샹그릴라라사리아",
+      "인천출발",
+      "2인골프"
+    ],
+    "price": "1,540,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "샹그릴라 라사리아·달릿베이CC 골프여행 3박5일"
+  },
+  {
+    "id": "malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "region": "쿠알라룸푸르",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 말레이시아 쿠알라룸푸르 골프여행 KG사스CC·글렌메리CC 2색 아카펠라 호텔 3박5일 주중 하루 27홀 바틱에어 직항 1,190,000원부터",
+    "subtitle": "바틱에어 인천-쿠알라룸푸르 직항 · KG사스CC 주중 하루 27홀(주말·현지 공휴일 오후 18홀) + 글렌메리CC 18홀 1회 · 아카펠라 호텔(2인 1실) · 조식·석식 포함(1일차 석식 제외) · 캐디피 포함 · 2027년 1월 매일 출발",
+    "nights": 3,
+    "days": 5,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "KG사스CC 주중 하루 27홀 (주말·현지 공휴일 오후 18홀)\n글렌메리CC 18홀 1회 (주중 외부 라운드)",
+    "minPeople": "4인 기준 (2인 1카트·2인 1캐디, 주말은 4인 플레이만 가능해 조인으로 진행)",
+    "period": "2027년 1월 매일 출발",
+    "hotel": "아카펠라 스위트 호텔 샤알람 또는 동급 (2인 1실)",
+    "hotelDesc": "샤알람 13구역에 있는 스위트형 호텔로, KG사스CC와 가깝습니다. 거실이 딸린 객실과 트윈 객실, 야외 수영장이 있고 주변에 마트·현지 식당·편의점이 걸어갈 거리에 있습니다. 1인 1실은 1인 1박 50,000원이 추가됩니다.",
+    "golfCourse": "KG사스CC (27홀) · 글렌메리CC (36홀)",
+    "golfCourseDesc": "KG사스CC는 브리티시 오픈 5회 우승자 피터 톰슨이 설계해 1992년에 문을 연 27홀 골프장으로, 프레지던트·술탄·알람샤 세 개의 9홀 코스로 이뤄져 있습니다. 글렌메리CC는 맥스 웩슬러가 설계한 가든·밸리 두 코스(각 18홀 파72)의 36홀 골프장으로, 2014년 유라시아컵이 가든 코스에서 열렸습니다. 주중에는 KG사스CC 하루 27홀, 주말·현지 공휴일에는 오후 18홀을 라운딩하고, 주중 하루는 글렌메리CC에서 18홀을 라운딩합니다.",
+    "productSummary": "바틱에어로 아침에 인천을 출발해 쿠알라룸푸르에 내려, 골프장 가까운 샤알람 아카펠라 호텔에 3박하며 KG사스CC와 글렌메리CC를 라운딩하는 상품입니다.\n그린피·카트비·캐디피와 호텔 조식·석식(1일차 석식 제외)이 포함되고, 2027년 1월 매일 출발 1,190,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 쿠알라룸푸르",
+        "desc": "인천국제공항 출발(바틱에어 OD821 06:50) → 쿠알라룸푸르 국제공항 도착(12:30) → 숙소로 이동 → 호텔 체크인 및 휴식 [석식 불포함, 현지 추가 시 US$10] 호텔: 아카펠라 호텔 또는 동급"
+      },
+      {
+        "day": "2~3일차",
+        "label": "KG사스CC 27홀 · 글렌메리CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → KG사스CC 27홀 라운딩(주말·현지 공휴일은 오후 18홀) → 호텔 휴식 [조식 포함 / 중식 불포함 / 석식 포함]\n※ 2~4일차 중 주중 하루는 글렌메리CC 18홀 외부 라운드(1회)로 진행합니다."
+      },
+      {
+        "day": "4일차",
+        "label": "KG사스CC 27홀 → 공항",
+        "desc": "호텔 조식 후 골프장 이동 → KG사스CC 27홀 라운딩(주말·현지 공휴일은 오후 18홀) → 공항으로 이동 → 쿠알라룸푸르 국제공항 출발(바틱에어 OD820 22:00) [조식 포함 / 중식 불포함 / 석식 포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "인천 도착",
+        "desc": "인천국제공항 도착(05:50) 후 해산"
+      }
+    ],
+    "highlights": [
+      "바틱에어 인천-쿠알라룸푸르 직항 왕복",
+      "피터 톰슨 설계 27홀 KG사스CC 주중 하루 27홀",
+      "유라시아컵 개최지 글렌메리CC 18홀 1회 포함",
+      "그린피·카트비·캐디피 · 조식·석식 포함",
+      "2027년 1월 매일 출발 · 1,190,000원"
+    ],
+    "includes": [
+      "바틱에어 왕복 항공권 (공항세·유류할증료 포함)",
+      "아카펠라 호텔 또는 동급 3박 (2인 1실)",
+      "호텔 조식 · 석식 (1일차 석식 제외)",
+      "일정표상 그린피 + 카트비 + 캐디피",
+      "글렌메리CC 18홀 외부 라운드 1회 (주중)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "왕복 공항 픽업비 1인 US$50 (4인 기준)",
+      "캐디팁 1인 US$20 (18~27홀 기준, 2인 1캐디)",
+      "중식",
+      "1일차 석식 (현지 추가 시 US$10)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 매일 출발 1,190,000원입니다(1인).",
+      "주중은 하루 27홀, 주말과 현지 공휴일(1/1·1/22·2/8·2/24)은 오후 18홀 라운드입니다. 오전으로 바꾸면 40,000원, 주말·공휴일 9홀 추가는 1인 US$50(그린피·카트비·캐디피 포함)이 추가됩니다.",
+      "1인 1실은 1인 1박 50,000원, 싱글 카트는 1인 9홀당 70링깃이 추가됩니다. 2인 1카트·2인 1캐디 기준이며 주말은 4인 플레이만 가능해 조인으로 진행합니다.",
+      "현지 토너먼트가 열리면 오후 라운드 또는 하루 18홀로 제한될 수 있으며, 사전 통보 없이 현지에서 안내됩니다. 천재지변으로 라운딩을 못 해도 환불되지 않습니다.",
+      "특별약관 적용 상품이며 자세한 취소 규정은 예약금 인보이스에 안내해 드립니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-01",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1190000
+      }
+    ],
+    "image": "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-1.jpg",
+    "images": [
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-3.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-4.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-3.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-3.jpg"
+    ],
+    "courseImages": [
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-3.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-4.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon/course-5.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-3.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-1.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-2.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-3.jpg",
+      "/images/malaysia-kualalumpur-kgsaas-acappella-batik-incheon/hotel-4.jpg"
+    ],
+    "seoIntro": "인천 출발 말레이시아 쿠알라룸푸르 골프여행 3박5일 상품으로, 바틱에어 직항을 타고 샤알람 아카펠라 호텔에 머물며 KG사스CC 주중 하루 27홀과 글렌메리CC 18홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "쿠알라룸푸르골프",
+      "쿠알라룸푸르골프여행",
+      "말레이시아골프",
+      "KG사스CC",
+      "글렌메리CC",
+      "인천출발"
+    ],
+    "price": "1,190,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "쿠알라룸푸르 KG사스·글렌메리 2색 3박5일"
+  },
+  {
+    "id": "thailand-pattaya-premium-3color-incheon",
+    "country": "태국",
+    "countryCode": "thailand",
+    "region": "파타야",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 태국 파타야 골프여행 품격 3색 피닉스·파타야CC·방프라 3박5일 54홀 그랜드팔라죠 정5성 티웨이 1,270,000원부터",
+    "subtitle": "피닉스CC·파타야CC·방프라CC 3색 · 그랜드팔라죠호텔(정5성) · 호텔 씨푸드 1회 · 타이마사지 2시간 · 2인부터 · 티웨이 직항",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "18홀 x 3회 (총 54홀)\n피닉스CC · 파타야CC · 방프라CC",
+    "minPeople": 2,
+    "period": "2026년 12월 23일 ~ 2027년 2월 3일 (매일 출발, 출발일별 요금)",
+    "hotel": "그랜드팔라죠호텔 (정5성, 2인 1실)",
+    "hotelDesc": "파타야 시내 센트럴 마리나 백화점·터미널21·코리아타운 근처의 정5성 호텔입니다. 호텔 씨푸드 석식 1회가 포함되고, 싱글룸은 1박 3만5천원이 추가됩니다.",
+    "golfCourse": "피닉스CC · 파타야CC · 방프라CC",
+    "golfCourseDesc": "호텔에서 30분 거리의 피닉스CC와 파타야CC, 50분 거리의 방프라CC에서 하루 한 곳씩 18홀 라운드합니다. 전용 차량으로 이동합니다.",
+    "productSummary": "인천에서 티웨이 직항으로 방콕에 내려 파타야 그랜드팔라죠호텔(정5성)에 숙박하며 피닉스·파타야CC·방프라 3색 54홀을 라운딩하는 상품입니다.\n골프비용은 1,270,000원부터이며 타이마사지 2시간이 포함되고 2인부터 출발합니다. 노쇼핑·노옵션입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 방콕 → 파타야",
+        "desc": "인천국제공항 출발(티웨이항공 TW101 19:50) → 방콕 수완나품 국제공항 도착(다음 날 00:10, 현지시간) → 미팅 후 파타야 호텔로 이동 → 직원 미팅 후 체크인 및 휴식 [숙소: 그랜드팔라죠호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "피닉스CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 30분) → 피닉스CC 18홀 → 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 호텔 씨푸드]"
+      },
+      {
+        "day": "3일차",
+        "label": "파타야CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 30분) → 파타야CC 18홀 → 호텔 휴식 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "방프라CC 18홀 → 공항",
+        "desc": "호텔 조식 후 골프장 이동(약 50분) → 방프라CC 18홀 → 공항으로 이동 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "방콕 → 인천",
+        "desc": "방콕 수완나품 국제공항 출발(티웨이항공 TW102 01:30) → 인천국제공항 도착(09:00) 후 해산"
+      }
+    ],
+    "highlights": [
+      "티웨이 직항 · 골프비용 1,270,000원부터",
+      "피닉스·파타야CC·방프라 3색 54홀",
+      "그랜드팔라죠호텔 정5성 · 호텔 씨푸드 1회",
+      "타이마사지 2시간 포함 · 노쇼핑·노옵션"
+    ],
+    "includes": [
+      "왕복 항공권 (티웨이항공, 위탁수하물 20kg) · 유류할증료·TAX",
+      "그랜드팔라죠호텔 (2인 1실)",
+      "호텔 조식 · 호텔 씨푸드 1회",
+      "그린피 54홀",
+      "호텔-골프장 전용 차량",
+      "타이마사지 2시간 (팁 불포함)",
+      "한국인 직원 호텔 안내",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 400바트 + 전동카트 800바트 (18홀)",
+      "캐디팁 18홀 400바트",
+      "미팅·샌딩 1인 $60 (4인 기준)",
+      "중식 (전 일정) · 석식 2회",
+      "마사지 팁",
+      "싱글룸 1박 3만5천원"
+    ],
+    "cancelPolicy": [
+      "인천 출발 12월 23일~1월 26일 1,330,000원, 1월 27일~2월 3일 1,270,000원부터입니다. 수·목·금 출발은 2만원 추가입니다.",
+      "12월 25일~1월 1일 출발은 별도 문의입니다.",
+      "토·일·공휴일 라운드는 1회 1인 2만원이 추가됩니다. 태국 휴일: 12/7·10·31, 1/1.",
+      "부라파CC·람차방CC·시암CC로 골프장 변경이 가능합니다(요금은 문의).",
+      "항공 시간은 티웨이 겨울 시간표 기준이며 항공사 사정으로 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-23",
+        "price": 1350000
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1330000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1270000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1270000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1270000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1290000
+      }
+    ],
+    "closedDates": [
+      {
+        "date": "2026-12-25",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-26",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-27",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-28",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-29",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-30",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-31",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-01",
+        "status": "문의"
+      }
+    ],
+    "image": "/images/pattaya-premium-3color-daegu/course-2.jpg",
+    "images": [
+      "/images/pattaya-premium-3color-daegu/course-2.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-3.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/course-1.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/pattaya-premium-3color-daegu/course-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-2.jpg",
+      "/images/pattaya-premium-3color-daegu/course-3.jpg",
+      "/images/pattaya-premium-3color-daegu/course-4.jpg",
+      "/images/pattaya-premium-3color-daegu/course-5.jpg",
+      "/images/pattaya-premium-3color-daegu/course-6.jpg",
+      "/images/pattaya-premium-3color-daegu/course-7.jpg",
+      "/images/pattaya-premium-3color-daegu/course-8.jpg",
+      "/images/pattaya-premium-3color-daegu/course-9.jpg",
+      "/images/pattaya-premium-3color-daegu/course-10.jpg"
+    ],
+    "hotelImages": [
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-1.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-2.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-3.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-2.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-3.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-5.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-6.jpg"
+    ],
+    "seoIntro": "인천 출발 태국 파타야 골프여행으로, 티웨이 직항으로 가서 그랜드팔라죠호텔에 숙박하며 피닉스·파타야CC·방프라 3색 54홀을 라운딩하는 품격 골프패키지입니다.",
+    "seoKeywords": [
+      "파타야골프",
+      "파타야골프여행",
+      "피닉스CC",
+      "방프라CC",
+      "태국골프여행",
+      "인천출발"
+    ],
+    "price": "1,270,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "품격 3색 피닉스·파타야CC·방프라 골프여행"
+  },
+  {
+    "id": "thailand-pattaya-premium-3color-palazzo-busan",
+    "country": "태국",
+    "countryCode": "thailand",
+    "region": "파타야",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 태국 파타야 골프여행 품격 3색 피닉스·파타야CC·방프라 3박5일 54홀 그랜드팔라죠 정5성 에어부산 1,140,000원부터",
+    "subtitle": "피닉스CC·파타야CC·방프라CC 3색 · 그랜드팔라죠호텔(정5성) · 호텔 씨푸드 1회 · 타이마사지 2시간 · 2인부터 · 에어부산 직항",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "18홀 x 3회 (총 54홀)\n피닉스CC · 파타야CC · 방프라CC",
+    "minPeople": 2,
+    "period": "2026년 12월 23일 ~ 2027년 2월 16일 (매일 출발, 출발일별 요금)",
+    "hotel": "그랜드팔라죠호텔 (정5성, 2인 1실)",
+    "hotelDesc": "파타야 시내 센트럴 마리나 백화점·터미널21·코리아타운 근처의 정5성 호텔입니다. 호텔 씨푸드 석식 1회가 포함되고, 싱글룸은 1박 3만5천원이 추가됩니다.",
+    "golfCourse": "피닉스CC · 파타야CC · 방프라CC",
+    "golfCourseDesc": "호텔에서 30분 거리의 피닉스CC와 파타야CC, 50분 거리의 방프라CC에서 하루 한 곳씩 18홀 라운드합니다. 전용 차량으로 이동합니다.",
+    "productSummary": "부산에서 에어부산 직항으로 방콕에 내려 파타야 그랜드팔라죠호텔(정5성)에 숙박하며 피닉스·파타야CC·방프라 3색 54홀을 라운딩하는 상품입니다.\n골프비용은 1,140,000원부터이며 타이마사지 2시간이 포함되고 2인부터 출발합니다. 노쇼핑·노옵션입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 방콕 → 파타야",
+        "desc": "김해국제공항 출발(에어부산 BX725 18:00) → 방콕 수완나품 국제공항 도착(21:45, 현지시간) → 미팅 후 파타야 호텔로 이동 → 직원 미팅 후 체크인 및 휴식 [숙소: 그랜드팔라죠호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "피닉스CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 30분) → 피닉스CC 18홀 → 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 호텔 씨푸드]"
+      },
+      {
+        "day": "3일차",
+        "label": "파타야CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 30분) → 파타야CC 18홀 → 호텔 휴식 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "방프라CC 18홀 → 공항",
+        "desc": "호텔 조식 후 골프장 이동(약 50분) → 방프라CC 18홀 → 공항으로 이동 → 방콕 수완나품 국제공항 출발(에어부산 BX726 22:55) [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "부산 도착",
+        "desc": "김해국제공항 도착(06:20) 후 해산"
+      }
+    ],
+    "highlights": [
+      "에어부산 직항 · 골프비용 1,140,000원부터",
+      "피닉스·파타야CC·방프라 3색 54홀",
+      "그랜드팔라죠호텔 정5성 · 호텔 씨푸드 1회",
+      "타이마사지 2시간 포함 · 노쇼핑·노옵션"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산) · 유류할증료·TAX",
+      "그랜드팔라죠호텔 (2인 1실)",
+      "호텔 조식 · 호텔 씨푸드 1회",
+      "그린피 54홀",
+      "호텔-골프장 전용 차량",
+      "타이마사지 2시간 (팁 불포함)",
+      "한국인 직원 호텔 안내",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 400바트 + 전동카트 800바트 (18홀)",
+      "캐디팁 18홀 400바트",
+      "미팅·샌딩 1인 $60 (4인 기준)",
+      "중식 (전 일정) · 석식 2회",
+      "마사지 팁",
+      "싱글룸 1박 3만5천원"
+    ],
+    "cancelPolicy": [
+      "부산 출발 12월 23일~1월 22일 1,230,000원, 1월 23일~2월 3일 1,190,000원, 2월 10일~16일 1,140,000원부터입니다. 수·목·금 출발은 4만원 추가입니다.",
+      "12월 25일~1월 1일과 설 연휴(2월 5~9일) 출발은 별도 문의입니다.",
+      "토·일·공휴일 라운드는 1회 1인 2만원이 추가됩니다. 태국 휴일: 12/7·10·31, 1/1.",
+      "부라파CC·람차방CC·시암CC로 골프장 변경이 가능합니다(요금은 문의).",
+      "항공 시간은 에어부산 겨울 시간표 기준이며 항공사 사정으로 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-23",
+        "price": 1270000
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1270000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1230000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1180000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1180000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1180000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1140000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1140000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1140000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1140000
+      }
+    ],
+    "closedDates": [
+      {
+        "date": "2026-12-25",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-26",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-27",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-28",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-29",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-30",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-31",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-01",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-05",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-07",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-08",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-09",
+        "status": "문의"
+      }
+    ],
+    "image": "/images/pattaya-premium-3color-daegu/course-3.jpg",
+    "images": [
+      "/images/pattaya-premium-3color-daegu/course-3.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-2.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/course-1.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/pattaya-premium-3color-daegu/course-1.jpg",
+      "/images/pattaya-premium-3color-daegu/course-2.jpg",
+      "/images/pattaya-premium-3color-daegu/course-3.jpg",
+      "/images/pattaya-premium-3color-daegu/course-4.jpg",
+      "/images/pattaya-premium-3color-daegu/course-5.jpg",
+      "/images/pattaya-premium-3color-daegu/course-6.jpg",
+      "/images/pattaya-premium-3color-daegu/course-7.jpg",
+      "/images/pattaya-premium-3color-daegu/course-8.jpg",
+      "/images/pattaya-premium-3color-daegu/course-9.jpg",
+      "/images/pattaya-premium-3color-daegu/course-10.jpg"
+    ],
+    "hotelImages": [
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-1.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-2.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-3.jpg",
+      "/images/thailand-pattaya-premium-3color-incheon/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-1.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-2.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-3.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-4.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-5.jpg",
+      "/images/pattaya-premium-3color-daegu/hotel-6.jpg"
+    ],
+    "seoIntro": "부산 출발 태국 파타야 골프여행으로, 에어부산 직항으로 가서 그랜드팔라죠호텔에 숙박하며 피닉스·파타야CC·방프라 3색 54홀을 라운딩하는 품격 골프패키지입니다.",
+    "seoKeywords": [
+      "파타야골프",
+      "파타야골프여행",
+      "피닉스CC",
+      "방프라CC",
+      "태국골프여행",
+      "부산출발"
+    ],
+    "price": "1,140,000원~",
+    "priceUpdatedDate": "2026-12-03",
+    "displayTitle": "품격 3색 피닉스·파타야CC·방프라 골프여행"
+  },
+  {
+    "id": "vietnam-danang-free-3color-nhuminh-busan",
+    "country": "베트남",
+    "countryCode": "vietnam",
+    "region": "다낭",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "priceUpdatedDate": "2026-12-03",
+    "title": "[부산출발] 베트남 다낭 골프여행 자유 3색 뉴민플라자 3박5일 54홀 에어부산 직항 1,499,000원부터",
+    "subtitle": "에어부산 김해-다낭 직항 · 4성급 뉴민플라자 호텔 또는 동급 · BRG 다낭·몽고메리·바나힐·빈펄 남호이안 중 3곳 54홀 · 기사 포함 전용차량 · 노가이드",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)",
+    "minPeople": "2인 (4인 출발 기준 요금, 인원별 추가요금)",
+    "period": "2026년 12월 6일 ~ 2027년 3월 24일 (출발일별 요금)",
+    "hotel": "4성급 뉴민플라자 호텔 또는 동급 (2인 1실)",
+    "hotelDesc": "다낭의 4성급 뉴민플라자(Nhu Minh Plaza) 호텔 또는 같은 등급 호텔에 2인 1실로 3박하며 매일 조식이 포함됩니다. 5성급 무엉탄 럭셔리 다낭 또는 동급으로 업그레이드하면 1인 3박 기준 60,000원이 추가됩니다. 1인 1실은 뉴민플라자 3박 90,000원, 무엉탄 럭셔리 3박 150,000원이 추가됩니다.",
+    "golfCourse": "BRG 다낭 · 몽고메리 링크스 · 바나힐 · 빈펄 남호이안 중 3곳",
+    "golfCourseDesc": "BRG 다낭 골프리조트, 몽고메리 링크스, 바나힐 골프클럽, 빈펄 골프 남호이안 4곳 중 3곳에서 하루 18홀씩 총 54홀을 라운딩합니다. 그린피·캐디피·전동카트(2인 1카트)가 포함되어 있고, 골프장 배정과 순서는 현지 예약과 티타임 상황에 따라 정해집니다. 4인 1조 티오프가 원칙이며 2~3인은 다른 팀과 조인될 수 있습니다.",
+    "productSummary": "에어부산 김해-다낭 직항으로 떠나는 3박5일 자유 3색 골프 상품입니다. 뉴민플라자 호텔 또는 동급에 묵으며 다낭 인기 골프장 3곳에서 54홀을 라운딩하고, 가이드 없이 기사 포함 전용차량으로 라운드 후 맛집·마사지·쇼핑을 자유롭게 즐깁니다. 4인 출발 기준 요금이며 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 다낭",
+        "desc": "김해국제공항 저녁 출발(에어부산 BX775 또는 BX779) → 다낭 국제공항 밤 도착 → 전담 기사 미팅 후 호텔 이동 → 체크인 및 휴식 [호텔: 뉴민플라자 호텔 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "첫 번째 골프장 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 18홀 라운드 → 맛집·마사지·쇼핑 등 자유일정 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "두 번째 골프장 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 18홀 라운드 → 자유일정 후 호텔 휴식 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "세 번째 골프장 18홀 → 공항",
+        "desc": "호텔 조식 후 골프장 이동 → 18홀 라운드 → 자유시간 → 공항 이동 및 귀국 준비 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "다낭 → 부산",
+        "desc": "다낭 국제공항 새벽 출발(에어부산 BX776 또는 BX780) → 김해국제공항 아침 도착 후 해산"
+      }
+    ],
+    "highlights": [
+      "에어부산 김해-다낭 직항",
+      "BRG 다낭·몽고메리·바나힐·빈펄 남호이안 중 3곳 54홀",
+      "그린피·캐디피·전동카트 포함",
+      "가이드 없이 기사 포함 단독 전용차량 (1일 최대 12시간)",
+      "바나힐·호이안 방향 각 1회 왕복 차량 (라운드 일정 연계)"
+    ],
+    "includes": [
+      "왕복 항공권·유류할증료·TAX (에어부산)",
+      "4성급 뉴민플라자 호텔 또는 동급 3박 (2인 1실)",
+      "전 일정 호텔 조식",
+      "그린피·캐디피·전동카트 (18홀 x 3회, 2인 1카트)",
+      "기사 포함 단독 전용차량 (골프장 왕복·자유일정, 1일 최대 12시간)",
+      "바나힐·호이안 방향 각 1회 왕복 차량 (해당 방향 라운드 일정 연계 시)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 18홀 1인 $20 x 3회 = 총 $60",
+      "기사팁 4인 출발 1인 $10 / 2인 출발 1인 $20 / 3인 출발은 별도 확인",
+      "호텔 업그레이드 1인 60,000원 · 1인 1실 뉴민플라자 3박 90,000원 · 무엉탄 럭셔리 3박 150,000원",
+      "22시 이후 차량 이용 1회 $20 · 바나힐·호이안 별도 날짜 이동 및 계약 외 차량 추가비",
+      "중식·석식·음료, 마사지·쇼핑·관광지 입장료, 개인경비"
+    ],
+    "cancelPolicy": [
+      "4인 출발 기준 요금입니다. 2인 출발은 1인 100,000원, 3인 출발은 1인 30,000원(3인 1실 기준)이 추가됩니다.",
+      "표시 요금은 12월 2일 받은 요금표 기준이며 이후에는 항공 요금에 따라 달라질 수 있습니다.",
+      "4인 1조 티오프가 원칙이며 2~3인은 다른 팀과 조인될 수 있습니다. 골프장 배정과 순서는 티타임 상황에 따라 변경될 수 있습니다.",
+      "차량은 다낭 시내 기준 1일 최대 12시간 이용 가능하며 22시 이후에는 추가요금이 있습니다.",
+      "바나힐·호이안은 골프 일정과 연계한 차량 이동만 포함되고 관광 입장료는 별도입니다.",
+      "현지 사정 및 기상 악화 시에는 해당 골프장 규정이 적용됩니다.",
+      "항공은 출발일에 따라 에어부산 BX775/776 또는 BX779/780이 배정됩니다. 겨울 시간표 기준 BX775는 20:50 출발·23:50 도착, BX776은 00:45 출발, BX779는 21:55 출발·다음 날 01:00 도착, BX780은 02:00 출발·07:55 도착이며 항공사 사정으로 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-06",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-07",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-08",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-12",
+        "price": 1579000
+      },
+      {
+        "date": "2026-12-13",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-14",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-15",
+        "price": 1529000
+      },
+      {
+        "date": "2026-12-19",
+        "price": 1619000
+      },
+      {
+        "date": "2026-12-20",
+        "price": 1569000
+      },
+      {
+        "date": "2026-12-21",
+        "price": 1569000
+      },
+      {
+        "date": "2026-12-22",
+        "price": 1569000
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1659000
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1609000
+      },
+      {
+        "date": "2026-12-28",
+        "price": 1609000
+      },
+      {
+        "date": "2026-12-29",
+        "price": 1609000
+      },
+      {
+        "date": "2026-12-30",
+        "price": 1699000
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1729000
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1729000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1659000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1809000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1799000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1729000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1659000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1799000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1729000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1659000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1809000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1799000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1729000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1769000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1609000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1799000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1619000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1619000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1649000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1649000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1579000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1529000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1699000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1729000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1729000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1659000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1609000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1609000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1609000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1699000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1859000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1729000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1659000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1579000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1539000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1579000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1539000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1579000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1609000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1539000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-24",
+        "price": 1579000
+      }
+    ],
+    "seoIntro": "부산 출발 베트남 다낭 골프여행 3박5일 상품으로, 뉴민플라자 호텔(또는 동급)에 묵으며 BRG 다낭·몽고메리·바나힐·빈펄 중 3곳 54홀을 라운딩하고 전용차량으로 자유일정을 즐기는 에어부산 직항 골프패키지입니다.",
+    "seoKeywords": [
+      "다낭골프",
+      "다낭골프여행",
+      "다낭자유골프",
+      "뉴민플라자",
+      "몽고메리CC",
+      "바나힐CC",
+      "부산출발"
+    ],
+    "displayTitle": "다낭 자유 3색 뉴민플라자 골프여행",
+    "image": "/images/danang-muongthanh-busan/course-1.jpg",
+    "images": [
+      "/images/danang-muongthanh-busan/course-1.jpg",
+      "/images/danang-muongthanh-busan/course-2.jpg",
+      "/images/danang-nhuminh-plaza/hotel-1.jpg",
+      "/images/danang-muongthanh-busan/course-3.jpg",
+      "/images/danang-nhuminh-plaza/hotel-3.jpg",
+      "/images/danang-muongthanh-busan/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/danang-nhuminh-plaza/hotel-1.jpg",
+      "/images/danang-nhuminh-plaza/hotel-2.jpg",
+      "/images/danang-nhuminh-plaza/hotel-3.jpg",
+      "/images/danang-nhuminh-plaza/hotel-4.jpg",
+      "/images/danang-nhuminh-plaza/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/danang-muongthanh-busan/course-1.jpg",
+      "/images/danang-muongthanh-busan/course-2.jpg",
+      "/images/danang-muongthanh-busan/course-3.jpg",
+      "/images/danang-muongthanh-busan/course-4.jpg",
+      "/images/danang-muongthanh-busan/course-5.jpg",
+      "/images/danang-muongthanh-busan/course-6.jpg"
+    ],
+    "price": "1,499,000원~",
+    "closedDates": [
+      {
+        "date": "2026-12-09",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-10",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-11",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-16",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-17",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-18",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-23",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-24",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-25",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-13",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-27",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-04",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-05",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      }
+    ]
   }
 ]

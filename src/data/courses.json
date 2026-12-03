@@ -14404,5 +14404,59 @@
       "malaysia-kota-city-multi-meridien-busan",
       "malaysia-kota-city-multi-meridien-busan-4n6d"
     ]
+  },
+  {
+    "slug": "glenmarie-golf-country-club",
+    "name": "글렌메리CC",
+    "nameEn": "Glenmarie Golf & Country Club",
+    "region": "쿠알라룸푸르",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "aliases": [
+      "글렌메리",
+      "글랜메리CC",
+      "글랜메리",
+      "글렌마리CC",
+      "Glenmarie",
+      "GLENMARIE",
+      "Glenmarie Golf & Country Club"
+    ],
+    "summary": "셀랑고르주 샤알람의 36홀 골프장, 맥스 웩슬러 설계, 1994년 개장",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "36홀 (가든 코스 18홀 파72 · 밸리 코스 18홀 파72)"
+      },
+      {
+        "label": "전장",
+        "value": "가든 6,404m · 밸리 6,412m"
+      },
+      {
+        "label": "설계",
+        "value": "맥스 웩슬러 (Max Wexler), 밸리 코스는 2008~2009년 테드 파슬로 리디자인"
+      },
+      {
+        "label": "개장",
+        "value": "1994년 (1월 29일 공식 개장)"
+      },
+      {
+        "label": "소재지",
+        "value": "말레이시아 셀랑고르주 샤알람 U1 구역 (쿠알라룸푸르 시내에서 서쪽 약 18km)"
+      }
+    ],
+    "description": "글렌메리CC(Glenmarie Golf & Country Club)는 쿠알라룸푸르 시내에서 서쪽으로 약 18km 떨어진 셀랑고르주 샤알람에 있는 36홀 골프장입니다. 미국 설계가 맥스 웩슬러가 가든·밸리 두 코스를 설계했고 1994년에 공식 개장했습니다.\n\n두 코스 모두 18홀 파72이며, 가든 코스는 2014년 유럽과 아시아 대항전인 유라시아컵이 열린 코스입니다. 밸리 코스는 2008~2009년에 리디자인을 거쳤습니다.\n\n여행의파도 쿠알라룸푸르 골프여행에서는 샤알람 호텔에 머물며 외부 라운드로 이곳에서 라운딩합니다.",
+    "images": [],
+    "hashtags": [
+      "글렌메리CC",
+      "쿠알라룸푸르골프장",
+      "샤알람골프",
+      "말레이시아골프",
+      "쿠알라룸푸르골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon",
+      "malaysia-kualalumpur-grandmercure-4color-batik-incheon"
+    ]
   }
 ]
