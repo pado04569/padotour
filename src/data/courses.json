@@ -14613,5 +14613,52 @@
     "relatedTourIds": [
       "philippines-cebu-queensisland-golftel-busan"
     ]
+  },
+  {
+    "slug": "lopburi-13-golf-club",
+    "name": "롭부리13CC",
+    "nameEn": "Jompol Por Golf Course",
+    "aliases": [
+      "롭부리13",
+      "롭부리 13",
+      "롭부리13 G.C",
+      "Lopburi 13",
+      "Jompol Por",
+      "Jompol Por Golf Course",
+      "Lopburi Army Golf Club",
+      "Royal Thai Army Sports Center Military Circle 13th",
+      "สนามกอล์ฟจอมพลปอ ทบ. 13"
+    ],
+    "region": "롭부리",
+    "country": "태국",
+    "countryCode": "thailand",
+    "summary": "롭부리 시내에 있는 태국 육군 운영 18홀 골프장",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 롭부리주 므앙롭부리(롭부리 시내)"
+      }
+    ],
+    "description": "롭부리13CC는 방콕 북쪽 롭부리 시내에 있는 18홀 골프장으로, 태국 육군 체육시설로 운영됩니다. 영문으로는 Jompol Por Golf Course라고 불립니다.\n\n연습장과 퍼팅 그린, 클럽하우스·레스토랑을 갖추고 있습니다. 시내에 있어 숙소와 가깝고, 라운딩 뒤 시내 쇼핑몰·야시장·마사지를 다녀오기 좋습니다.\n\n여행의파도 롭부리 골프여행에서는 이곳에서 2일간 18홀씩 라운딩합니다.",
+    "images": [
+      "/images/thailand-lopburi-13-naraihill-busan/lopburi-3.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/lopburi-2.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/lopburi-1.jpg"
+    ],
+    "hashtags": [
+      "롭부리13CC",
+      "롭부리골프",
+      "태국골프여행",
+      "태국골프",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-lopburi-13-naraihill-busan",
+      "thailand-lopburi-13-naraihill-incheon"
+    ]
   }
 ]
