@@ -14458,5 +14458,160 @@
       "malaysia-kualalumpur-kgsaas-glenmarie-acappella-3n5d-incheon",
       "malaysia-kualalumpur-grandmercure-4color-batik-incheon"
     ]
+  },
+  {
+    "slug": "narai-hill-golf-resort",
+    "name": "나라이힐CC",
+    "nameEn": "Naraihill Golf Resort & Country Club",
+    "aliases": [
+      "나라이힐",
+      "나라이 힐",
+      "Narai Hill",
+      "Naraihill"
+    ],
+    "region": "롭부리",
+    "country": "태국",
+    "countryCode": "thailand",
+    "summary": "카오야이 인근 산자락의 27홀 골프 리조트, 2006년 개장한 파72 챔피언십 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "27홀 (A·B·C 코스 각 9홀)"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 27홀 조합별 A–B 7,206 / B–C 7,361 / C–A 7,477야드"
+      },
+      {
+        "label": "개장",
+        "value": "2006년"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 롭부리주 (카오야이 인근)"
+      }
+    ],
+    "description": "나라이힐CC는 태국 중부 롭부리주, 카오야이 국립공원 방향 산자락에 자리한 골프 리조트입니다. 9홀 코스 세 개를 묶은 27홀 규모이며, 18홀 기준 파72·블랙 티 27홀 조합에 따라 7,206~7,477야드의 긴 전장을 갖췄습니다.\n\n높낮이가 있는 지형에 호수와 큰 돌 조경이 어우러져 홀마다 풍경이 다르고, 그린 관리가 좋기로 알려져 있습니다. 골프장 안에 숙소가 있어 숙박과 라운딩을 함께 하는 손님도 많습니다.\n\n여행의파도 롭부리 골프여행에서는 롭부리 시내 리조트에서 차로 약 50분 이동해 하루 36홀을 라운딩하며, 이날 중식·석식은 한식뷔페로 제공됩니다.",
+    "images": [
+      "/images/thailand-lopburi-13-naraihill-busan/narai-3.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/narai-1.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/narai-2.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/narai-4.jpg",
+      "/images/thailand-lopburi-13-naraihill-busan/narai-5.jpg"
+    ],
+    "hashtags": [
+      "나라이힐CC",
+      "나라이힐골프",
+      "롭부리골프",
+      "카오야이골프",
+      "태국골프여행",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-lopburi-13-naraihill-busan",
+      "thailand-lopburi-13-naraihill-incheon"
+    ]
+  },
+  {
+    "slug": "pleasant-valley-golf-country-club",
+    "name": "프레젠트밸리CC",
+    "nameEn": "Pleasant Valley Golf & Country Club",
+    "aliases": [
+      "프레젠트밸리",
+      "프레젠트벨리",
+      "프레젠트 밸리",
+      "플레전트밸리",
+      "Pleasant Valley"
+    ],
+    "region": "파타야",
+    "country": "태국",
+    "countryCode": "thailand",
+    "summary": "골프 이스트 설계 18홀 파72, 2009년 개장한 촌부리 방프라 지역 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 7,002야드 (블랙 티)"
+      },
+      {
+        "label": "설계",
+        "value": "골프 이스트 (Golf East)"
+      },
+      {
+        "label": "개장",
+        "value": "2009년"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 촌부리주 방프라 (시라차 인근)"
+      }
+    ],
+    "description": "프레젠트밸리CC는 태국 촌부리주 방프라 지역, 시라차 근처에 있는 18홀 파72 골프장입니다. 골프 이스트가 설계해 2009년 문을 열었고, 블랙 티 기준 7,002야드입니다.\n\n파타야 시내에서 차로 약 50분 거리라 파타야·시라차 골프여행에서 자주 배정되는 코스입니다.\n\n여행의파도 파타야 골프여행에서는 방프라·그린우드·트레저힐·파타비아CC와 함께 배정 골프장 중 한 곳으로 라운딩합니다.",
+    "images": [],
+    "hashtags": [
+      "프레젠트밸리CC",
+      "파타야골프",
+      "시라차골프",
+      "태국골프여행",
+      "해외골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-pattaya-modus-beach-incheon",
+      "thailand-pattaya-modus-beach-busan"
+    ]
+  },
+  {
+    "slug": "queens-island-golf-resort-cebu",
+    "name": "퀸스아일랜드 골프 & 리조트",
+    "nameEn": "Queen's Island Golf & Resort",
+    "region": "세부",
+    "country": "필리핀",
+    "countryCode": "philippines",
+    "aliases": [
+      "퀸스아일랜드",
+      "퀸스아일랜드CC",
+      "퀸스아일랜드 골프텔"
+    ],
+    "summary": "세부 북부 메데인에 있는 파72 18홀 코스, 골프텔·클럽하우스가 한 부지에 있는 골프 리조트",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 전장 약 6,292~6,835야드"
+      },
+      {
+        "label": "코스 특징",
+        "value": "파스팔럼 잔디, 골프텔에서 걸어서 이동"
+      },
+      {
+        "label": "소재지",
+        "value": "필리핀 세부 북부 메데인(Medellin)"
+      }
+    ],
+    "description": "퀸스아일랜드 골프 & 리조트는 세부 북부 메데인에 있는 18홀 파72 코스입니다. 전장은 자료에 따라 약 6,292~6,835야드로 소개됩니다.\n\n페어웨이에 부드러운 파스팔럼 잔디를 깔았고, 골프장과 숙소·클럽하우스가 한 부지에 있어 객실에서 걸어서 티잉 그라운드로 나갈 수 있습니다.\n\n여행의파도 세부 퀸스아일랜드 골프텔 상품에서는 세부 막탄 국제공항에서 차로 약 2시간 30분 이동해 골프텔에 3박하며 하루 18홀씩 3회 라운딩합니다. 중식과 카트비가 포함되고 9홀·18홀 추가 라운딩도 신청할 수 있습니다.",
+    "images": [
+      "/images/philippines-cebu-queensisland-golftel-busan/course-1.jpg",
+      "/images/philippines-cebu-queensisland-golftel-busan/course-2.jpg",
+      "/images/philippines-cebu-queensisland-golftel-busan/course-3.jpg",
+      "/images/philippines-cebu-queensisland-golftel-busan/course-4.jpg"
+    ],
+    "hashtags": [
+      "퀸스아일랜드",
+      "세부골프장",
+      "세부골프여행",
+      "세부골프텔",
+      "메데인골프",
+      "필리핀골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "philippines-cebu-queensisland-golftel-busan"
+    ]
   }
 ]
