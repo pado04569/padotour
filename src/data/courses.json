@@ -14660,5 +14660,65 @@
       "thailand-lopburi-13-naraihill-busan",
       "thailand-lopburi-13-naraihill-incheon"
     ]
+  },
+  {
+    "slug": "choshi-cc",
+    "name": "죠시CC",
+    "nameEn": "Choshi Country Club (銚子カントリークラブ)",
+    "region": "도쿄",
+    "country": "일본",
+    "countryCode": "japan",
+    "aliases": [
+      "죠시",
+      "죠시 컨트리클럽",
+      "조시CC",
+      "초시CC",
+      "銚子",
+      "레인보우힐스CC"
+    ],
+    "summary": "치바현 죠시시의 18홀 파72 구릉 코스, 2026년 4월 리뉴얼",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 · 파72"
+      },
+      {
+        "label": "전장",
+        "value": "6,880야드"
+      },
+      {
+        "label": "설계",
+        "value": "이즈미 잇스케·이즈미 미치오"
+      },
+      {
+        "label": "개장",
+        "value": "1974년 (2026년 4월 리뉴얼 재개장)"
+      },
+      {
+        "label": "숙소",
+        "value": "호텔 발렌시아 (클럽하우스 연결, 2001년 개관)"
+      },
+      {
+        "label": "소재지",
+        "value": "일본 치바현 죠시시 모로모치초"
+      }
+    ],
+    "description": "죠시CC(옛 레인보우힐스CC)는 치바현 죠시시에 있는 18홀 파72(6,880야드) 골프장으로, 이즈미 잇스케·이즈미 미치오가 설계했습니다. 1974년 개장했고 2026년 4월 코스·클럽하우스를 리뉴얼해 다시 문을 열었습니다.\n\n소나무 숲과 완만한 구릉 위에 홀이 놓여 있고, 바다와 가까운 온화한 기후라 겨울에도 라운딩하기 좋습니다. 나리타공항에서 차로 약 1시간 거리입니다.\n\n여행의파도 부산출발 죠시 골프텔 상품에서는 클럽하우스와 이어진 골프텔(호텔 발렌시아 또는 동급)에 묵으며 매일 18홀씩 54홀을 셀프 플레이로 라운딩합니다. 중식(클럽식)이 포함되고 라운딩 뒤에는 광천수 대욕장을 이용할 수 있습니다.",
+    "images": [
+      "/images/japan-tokyo-choshi-golftel-busan/course-1.jpg",
+      "/images/japan-tokyo-choshi-golftel-busan/course-2.jpg",
+      "/images/japan-tokyo-choshi-golftel-busan/course-3.jpg",
+      "/images/japan-tokyo-choshi-golftel-busan/course-4.jpg",
+      "/images/japan-tokyo-choshi-golftel-busan/course-5.jpg"
+    ],
+    "hashtags": [
+      "죠시CC",
+      "치바골프",
+      "도쿄골프여행",
+      "나리타골프",
+      "일본골프여행",
+      "부산출발도쿄골프"
+    ],
+    "relatedTourIds": []
   }
 ]
