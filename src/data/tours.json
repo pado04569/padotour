@@ -88596,16 +88596,17 @@
       "/images/hanoi-phoenix-busan/course-3.jpg",
       "/images/hanoi-phoenix-busan/hotel-3.jpg"
     ],
-    "departurePrices": [
-      {
-        "date": "2026-12-27",
-        "price": 1190000
-      }
-    ],
+    "departurePrices": [],
     "price": "1,190,000원~",
     "period": "2026년 12월 27일 출발 (3박5일, 12월 31일 도착) 1회",
     "priceUpdatedDate": "2026-11-02",
-    "displayTitle": "하노이 피닉스 12/27 지정일 3박5일"
+    "displayTitle": "하노이 피닉스 12/27 지정일 3박5일",
+    "closedDates": [
+      {
+        "date": "2026-12-27",
+        "status": "마감"
+      }
+    ]
   },
   {
     "id": "vietnam-hanoi-bacninh-2color-incheon",

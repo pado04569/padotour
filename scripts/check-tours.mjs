@@ -16,7 +16,7 @@ import { readFileSync } from "node:fs";
 const fileArg = process.argv.slice(2).find((a) => a.endsWith(".json"));  // 시험용: 다른 tours.json 경로
 const tours = JSON.parse(readFileSync(fileArg || new URL("../src/data/tours.json", import.meta.url), "utf8"));
 const today = new Date().toISOString().slice(0, 10);
-const active = tours.filter((t) => !t.departurePrices?.length || t.departurePrices.some((d) => d.date >= today));
+const active = tours.filter((t) => (!t.departurePrices?.length && !(t.closedDates?.length && t.closedDates.every((c) => c.status === '마감'))) || (t.departurePrices ?? []).some((d) => d.date >= today));
 
 const DEP = { incheon: "인천", busan: "부산", cheongju: "청주", daegu: "대구" };
 const OTHER = { incheon: /(김해|부산)\s*(국제)?\s*(공항)?\s*(출발|직항)|부산출발|\[부산/, busan: /인천\s*(국제)?\s*(공항)?\s*(출발|직항)|인천출발|\[인천|인천-/ };

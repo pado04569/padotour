@@ -57,7 +57,8 @@ const allTours: Tour[] = toursData as Tour[];
 
 // 출발일이 모두 지난 상품(=예약 불가능한 상품)은 자동으로 목록에서 제외
 function isTourActive(tour: Tour): boolean {
-  if (!tour.departurePrices || tour.departurePrices.length === 0) return true;
+  // 출발일이 전부 마감(closedDates만 남음)이면 끝난 상품으로 본다 — 지정일 하나뿐인 특가가 마감된 경우(하노이 피닉스 12/27, 사장님 2026-12-06)
+  if (!tour.departurePrices || tour.departurePrices.length === 0) return !(tour.closedDates?.length && tour.closedDates.every((c) => c.status === "마감"));
   const today = new Date();
   today.setHours(0, 0, 0, 0);
   return tour.departurePrices.some((dp) => new Date(dp.date) >= today);
