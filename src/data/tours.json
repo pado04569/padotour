@@ -140707,6 +140707,12 @@
       "/images/kagoshima-shiroyama-incheon/hotel-2.jpg",
       "/images/kagoshima-shiroyama-incheon/course-3.jpg",
       "/images/kagoshima-shiroyama-incheon/hotel-3.jpg"
+    ],
+    "closedDates": [
+      {
+        "date": "2027-01-20",
+        "status": "마감"
+      }
     ]
   },
   {
