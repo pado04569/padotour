@@ -164,9 +164,19 @@ export function countSearchResults(raw: string, today: string, tours: Tour[]): n
   }).length;
 }
 
-/** 나머지 낱말이 상품명·지역·골프장·호텔에 모두 들어 있는가 */
+// 항공사 이름은 부제·포함사항에만 적힌 상품이 많아, 낱말이 항공사 이름일 때만 그 두 칸도 함께 찾는다 (다른 낱말의 결과는 그대로)
+// 티웨이항공은 트리니티항공의 옛 이름이라 어느 쪽으로 찾아도 같은 상품이 나온다 (사장님 2026-12-07)
+const AIRLINE = /^(티웨이|트리니티|대한항공|아시아나|제주항공|진에어|에어서울|이스타|에어프레미아|에어로케이|파라타|남방항공|동방항공|산동항공|해남항공|타이비엣젯|비엣젯)(항공)?$/;
+
+/** 나머지 낱말이 상품명·지역·골프장·호텔에 모두 들어 있는가 (항공사 이름은 부제·포함사항까지) */
 export function matchesKeywords(t: Tour, keywords: string[]): boolean {
   if (!keywords.length) return true;
   const hay = [t.title, t.region, t.country, t.golfCourse, t.hotel, ...(t.seoKeywords ?? [])].join(" ").replace(/\s+/g, "");
-  return keywords.every((k) => hay.includes(k.replace(/\s+/g, "")));
+  return keywords.every((k) => {
+    const word = k.replace(/\s+/g, "");
+    const airline = word.match(AIRLINE)?.[1];
+    if (!airline) return hay.includes(word);
+    const wide = hay + " " + [t.subtitle, ...(t.includes ?? [])].join(" ").replace(/\s+/g, "");
+    return airline === "티웨이" || airline === "트리니티" ? /티웨이|트리니티/.test(wide) : wide.includes(airline);
+  });
 }
