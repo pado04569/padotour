@@ -6165,6 +6165,9 @@
     ],
     "relatedTourIds": [
       "philippines-manila-sunvalley"
+    ],
+    "excludeTourIds": [
+      "philippines-clark-free-3color-cheongju"
     ]
   },
   {
