@@ -14720,5 +14720,115 @@
       "부산출발도쿄골프"
     ],
     "relatedTourIds": []
+  },
+  {
+    "slug": "guilin-merryland-golf-club",
+    "name": "메릴랜드CC",
+    "aliases": [
+      "계림 메릴랜드",
+      "Guilin Merryland"
+    ],
+    "nameEn": "Guilin Merryland Golf Club",
+    "region": "계림",
+    "country": "중국",
+    "countryCode": "china",
+    "summary": "2000년 개장, 호수와 산을 낀 계림 북쪽의 구릉형 리조트 코스",
+    "specs": [
+      {
+        "label": "개장",
+        "value": "2000년"
+      },
+      {
+        "label": "설계",
+        "value": "골든 루이즈 (Golden Louise)"
+      },
+      {
+        "label": "코스 길이",
+        "value": "A·B코스 기준 7,073야드 · 파72"
+      },
+      {
+        "label": "코스 특징",
+        "value": "호수와 워터해저드가 많은 산악 구릉형 코스"
+      },
+      {
+        "label": "접근",
+        "value": "계림 공항에서 차로 약 1시간 10분"
+      }
+    ],
+    "description": "메릴랜드CC는 계림 북쪽 싱안현에 있는 골프장으로 2000년에 문을 열었습니다. A·B코스를 합친 18홀은 7,073야드, 파72입니다.\n\n호수를 따라가는 홀이 많고 뒤로 산 능선이 보이는 구릉형 코스입니다.\n\n같은 단지에 메릴랜드 리조트 호텔이 있어 숙박하며 라운딩하기 좋습니다. 여행의파도 계림 상품은 3박5일 54홀과 4박6일 72홀이 있고, 산수CC와 함께 치는 2색 일정도 있습니다.",
+    "images": [
+      "/images/china-guilin-merryland/course-1.jpg",
+      "/images/china-guilin-merryland/course-2.jpg",
+      "/images/china-guilin-merryland/course-3.jpg",
+      "/images/china-guilin-merryland/course-4.jpg",
+      "/images/china-guilin-merryland/course-5.jpg",
+      "/images/china-guilin-merryland/course-6.jpg"
+    ],
+    "hashtags": [
+      "메릴랜드CC",
+      "계림골프",
+      "계림골프여행",
+      "구이린골프",
+      "중국골프여행"
+    ],
+    "relatedTourIds": [
+      "china-guilin-merryland-golftel-3n5d-incheon",
+      "china-guilin-merryland-golftel-4n6d-incheon",
+      "china-guilin-merryland-shanshui-2color-3n5d-incheon",
+      "china-guilin-merryland-shanshui-2color-4n6d-incheon"
+    ]
+  },
+  {
+    "slug": "guilin-shanshui-golf-club",
+    "name": "산수CC",
+    "aliases": [
+      "계림 산수",
+      "Guilin Shanshui"
+    ],
+    "nameEn": "Guilin Shanshui Golf Club (Guilin Landscape Golf Resort)",
+    "region": "계림",
+    "country": "중국",
+    "countryCode": "china",
+    "summary": "계림 바위산에 둘러싸인 27홀, 데이나 프라이 설계",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "27홀 (9홀 코스 3개)"
+      },
+      {
+        "label": "설계",
+        "value": "데이나 프라이 (Dana Fry)"
+      },
+      {
+        "label": "파",
+        "value": "18홀 조합 기준 파72"
+      },
+      {
+        "label": "코스 특징",
+        "value": "카르스트 바위산을 배경으로 한 산경·수경 코스"
+      },
+      {
+        "label": "접근",
+        "value": "계림 시내에서 차로 약 25분"
+      }
+    ],
+    "description": "산수CC는 계림 시내에서 약 25분 거리에 있는 27홀 골프장으로, 데이나 프라이가 설계했습니다. 9홀 코스 세 개를 조합해 18홀을 라운딩합니다.\n\n계림을 대표하는 뾰족한 바위산이 코스를 둘러싸고 있어 산수화 같은 풍경을 보며 칠 수 있습니다.\n\n여행의파도 계림 2색 상품은 메릴랜드CC 36홀을 친 뒤 산수CC에서 18홀(3박5일) 또는 36홀(4박6일)을 라운딩합니다.",
+    "images": [
+      "/images/china-guilin-merryland/shanshui-1.jpg",
+      "/images/china-guilin-merryland/shanshui-2.jpg",
+      "/images/china-guilin-merryland/shanshui-3.jpg",
+      "/images/china-guilin-merryland/shanshui-4.jpg"
+    ],
+    "hashtags": [
+      "산수CC",
+      "계림골프",
+      "계림산수골프장",
+      "구이린골프",
+      "중국골프여행"
+    ],
+    "relatedTourIds": [
+      "china-guilin-merryland-shanshui-2color-3n5d-incheon",
+      "china-guilin-merryland-shanshui-2color-4n6d-incheon"
+    ]
   }
 ]
