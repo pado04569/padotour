@@ -424,8 +424,11 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
             {/* 요금이 "문의"뿐인 상품은 1인 가격 대신 요금 문의로 (사장님 확정 10/25) */}
             {/원/.test(departures?.lowPriceText ?? tour.price ?? "") ? (
               <p className="mt-5 text-[15px] font-bold text-slate-900">
-                <b className="text-[30px] md:text-[32px] font-black text-red-600">{departures?.lowPriceText ?? (tour.price ?? "").replace(/~\s*$/, "")}</b>부터{" "}
-                <span className="text-[14px] font-semibold">(1인요금)</span>
+                {/* 큰 요금 글자를 누르면 출발일별 요금 달력으로 간다 — 눌러도 반응이 없었다 (클래리티 12/6·12/7 푸저우·하이난·클락 청주 11회) */}
+                <DepartureJumpButton className="inline-block cursor-pointer" ariaLabel="출발일별 요금 달력 보기">
+                  <b className="text-[30px] md:text-[32px] font-black text-red-600">{departures?.lowPriceText ?? (tour.price ?? "").replace(/~\s*$/, "")}</b>부터{" "}
+                  <span className="text-[14px] font-semibold">(1인요금)</span>
+                </DepartureJumpButton>
               </p>
             ) : (
               <p className="mt-5 text-[22px] font-black text-red-600">요금 문의</p>
@@ -612,14 +615,15 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
             {linkedCourses.length > 0 && (
               <ul className="space-y-2 mb-3">
                 {linkedCourses.map(({ course: c, chips, showSummary, optional }) => (
-                  <li key={c.slug} className="bg-white border border-gray-100 rounded-xl px-4 py-3.5">
+                  <li key={c.slug} className="relative bg-white hover:bg-slate-50 border border-gray-100 rounded-xl px-4 py-3.5 transition-colors">
                     <p className="font-bold text-[16px] text-slate-900">
                       <a
                         href={`/courses/${c.slug}`}
                         target="_blank"
                         rel="noopener"
                         aria-label={`${c.name} 골프장 소개 새 창으로 보기`}
-                        className="inline-flex items-baseline gap-2 py-2.5 -my-2.5 hover:text-brand-blue"
+                        // 카드 어디를 눌러도 소개가 열린다 — 이름 아래 설명 칸은 눌러도 반응이 없었다 (클래리티 12/7 클락 청주 썬밸리CC 3회)
+                        className="inline-flex items-baseline gap-2 py-2.5 -my-2.5 hover:text-brand-blue after:absolute after:inset-0 after:rounded-xl after:content-['']"
                       >
                         <span className="underline decoration-slate-300 underline-offset-4">{c.name}</span>
                         <span className="text-[14px] font-bold text-brand-blue whitespace-nowrap">소개 보기</span>
