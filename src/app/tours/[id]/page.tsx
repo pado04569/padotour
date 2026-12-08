@@ -112,7 +112,11 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
   // ── 상단 좌우 배치용 (사장님 작업지시 2026-10-25) — 전부 기존 등록 정보에서만 뽑는다
   // 칩은 짧게 — "54홀 (18홀 × 3회)" 같은 부연은 뺀다 (사장님 지시 10/25)
   const holesShortTop = holesChip(tour.holes, tour.roundsIncluded); // 합계라고 확실할 때만 '총' (lib/holesChip.ts, 11/29)
-  const depLabel = tour.departure === "both" ? "인천·부산 출발" : tour.departure === "busan" ? "부산 출발" : "인천 출발";
+  // 청주·대구 출발 상품도 '인천 출발'로 나오던 표시 오류 수정 (클래리티 11/30·12/8)
+  const depLabel = ({ both: "인천·부산 출발", busan: "부산 출발", cheongju: "청주 출발", daegu: "대구 출발" } as Record<string, string>)[tour.departure] ?? "인천 출발";
+  // 요금 칸이 1개뿐이고 날짜별 요금이 있는 상품은 고를 것이 없으니 요금 칸 대신 달력을 보여 준다
+  //   — 출발일이 있는데 달력이 없어 문의 상자를 여러 번 누른 손님 (클래리티 12/8 청주 하이난 전세기)
+  const showTiers = (tour.holePriceTiers?.length ?? 0) > 1 || ((tour.holePriceTiers?.length ?? 0) === 1 && !tour.departurePrices?.length);
   const galleryImages = tour.images && tour.images.length > 0 ? tour.images : tour.image ? [tour.image] : [];
   // 인원 조건 해석은 lib/peopleCondition.ts 한 곳 — 칩·문의 기본값·인원 선택 제한·?people= 검증이 같은 결과를 쓴다 (챗GPT 감사 10/27)
   //   최소 출발 인원 · 표시 요금 기준 · 객실 기준 · 항공 운임 기준 · 추가금/요금 확인을 따로 읽는다. 인원을 곱한 합계는 만들지 않는다.
@@ -441,7 +445,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
           <div className="min-w-0">
 
         {/* ── 출발일 캘린더 + 요금 / 홀수별 요금 ── */}
-        {tour.holePriceTiers && tour.holePriceTiers.length > 0 ? (
+        {showTiers && tour.holePriceTiers ? (
           <div id="departure" className="mb-8 scroll-mt-32 md:scroll-mt-36">
             {tour.period && (
               <p className="text-sm text-gray-500 mb-2">{tour.period} · {tierNightsText ? "일정 선택제 요금" : "홀수 선택제 요금"}</p>
@@ -790,7 +794,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
             roomText={roomBasisText(tour)}
             defaultSel={null /* 날짜를 미리 고르지 않는다 — 검색 날짜는 달력이 주소에서 받아 알린다 (사장님 A안 10/25) */}
             priceText={departures?.lowPriceText ?? (tour.price ?? "").replace(/~\s*$/, "")}
-            hasCalendar={Boolean(!tour.holePriceTiers?.length && tour.departurePrices?.length)}
+            hasCalendar={Boolean(!showTiers && tour.departurePrices?.length)}
           />
         </div>
 
