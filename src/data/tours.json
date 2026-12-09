@@ -60584,10 +60584,6 @@
         "price": 1079000
       },
       {
-        "date": "2027-01-03",
-        "price": 799000
-      },
-      {
         "date": "2027-01-04",
         "price": 1079000
       },
@@ -60920,11 +60916,17 @@
         "price": 879000
       }
     ],
-    "price": "799,000원~",
+    "price": "849,000원~",
     "period": "2026년 10월 ~ 2027년 3월",
-    "priceUpdatedDate": "2026-11-13",
-    "title": "[부산출발] 필리핀 클락 골프여행 로얄센트럴CC 무제한 3박5일 799,000원부터",
-    "displayTitle": "로얄센트럴CC 무제한 골프여행"
+    "priceUpdatedDate": "2026-12-09",
+    "title": "[부산출발] 필리핀 클락 골프여행 로얄센트럴CC 무제한 3박5일 849,000원부터",
+    "displayTitle": "로얄센트럴CC 무제한 골프여행",
+    "closedDates": [
+      {
+        "date": "2027-01-03",
+        "status": "마감"
+      }
+    ]
   },
   {
     "id": "philippines-clark-royalcentral-busan-4n6d",
@@ -61095,17 +61097,19 @@
       {
         "date": "2026-11-22",
         "price": 879000
-      },
-      {
-        "date": "2027-01-03",
-        "price": 799000
       }
     ],
     "price": "699,000원~",
     "period": "2026년 10월 ~ 2027년 1월",
     "priceUpdatedDate": "2026-10-07",
     "title": "[부산출발] 필리핀 클락 골프여행 로얄센트럴CC 무제한 4박6일 799,000원부터",
-    "displayTitle": "로얄센트럴CC 무제한 골프여행"
+    "displayTitle": "로얄센트럴CC 무제한 골프여행",
+    "closedDates": [
+      {
+        "date": "2027-01-03",
+        "status": "마감"
+      }
+    ]
   },
   {
     "id": "philippines-clark-3color-value-incheon",
