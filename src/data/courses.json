@@ -15141,5 +15141,65 @@
       "thailand-khaoyai-lemont-3color-tw-special-incheon",
       "thailand-khaoyai-2color-busan"
     ]
+  },
+  {
+    "slug": "toscana-valley-cc",
+    "name": "토스카나밸리CC",
+    "nameEn": "Toscana Valley Country Club",
+    "region": "카오야이",
+    "country": "태국",
+    "countryCode": "thailand",
+    "aliases": [
+      "토스카나밸리",
+      "토스카나 밸리"
+    ],
+    "summary": "2009년 개장, 토스카나풍 클럽하우스와 주택단지가 있는 카오야이 계곡의 18홀 파72",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72"
+      },
+      {
+        "label": "전장",
+        "value": "맨 뒤 티 7,007야드"
+      },
+      {
+        "label": "설계",
+        "value": "밥 맥팔랜드 (Bob McFarland)"
+      },
+      {
+        "label": "개장",
+        "value": "2009년"
+      },
+      {
+        "label": "코스 특징",
+        "value": "높은 그린·깊은 벙커, 굴곡 큰 그린, 물을 넘기는 파4, 카트 필수"
+      },
+      {
+        "label": "접근",
+        "value": "방콕에서 차로 약 2시간"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 나콘랏차시마주 카오야이 국립공원 인근"
+      }
+    ],
+    "description": "토스카나밸리CC는 카오야이 국립공원 가까운 깊은 계곡에 2009년 문을 연 18홀 파72 골프장입니다. 클럽하우스와 주변 주택단지가 이탈리아 토스카나 지방 분위기로 꾸며져 있어 이름도 여기서 왔습니다. 밥 맥팔랜드가 설계했고 맨 뒤 티 기준 7,007야드입니다.\n\n그린이 높게 솟아 있고 벙커가 깊으며, 그린 굴곡이 커서 퍼팅 라인을 잘 읽어야 합니다. 물을 넘겨 쳐야 하는 파4가 여러 개 있고, 그린에서 다음 티까지 거리가 길어 카트를 타고 돕니다.\n\n방콕에서 차로 약 2시간 거리이며, 여행의파도 카오야이 3색 상품에서는 키리마야·란초찬위와 함께 하루 한 곳씩 18홀을 라운딩합니다.",
+    "images": [
+      "/images/courses/toscana-valley-cc/course-1.jpg",
+      "/images/courses/toscana-valley-cc/course-2.jpg",
+      "/images/courses/toscana-valley-cc/course-3.jpg",
+      "/images/courses/toscana-valley-cc/course-4.jpg"
+    ],
+    "hashtags": [
+      "토스카나밸리CC",
+      "카오야이골프장",
+      "카오야이골프여행",
+      "태국골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-khaoyai-lemont-3color-tw-special-incheon"
+    ]
   }
 ]
