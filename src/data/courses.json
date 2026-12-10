@@ -1207,6 +1207,10 @@
       "thailand-chiangmai-3n5d",
       "thailand-chiangmai-3color-busan",
       "thailand-chiangmai-4color-dinner-busan"
+    ],
+    "aliases": [
+      "가싼 파노라마CC",
+      "가싼파노라마"
     ]
   },
   {
@@ -15496,6 +15500,311 @@
     "relatedTourIds": [
       "malaysia-kualalumpur-chateau-berjaya-incheon",
       "malaysia-kualalumpur-chateau-berjaya-incheon-5n7d"
+    ]
+  },
+  {
+    "slug": "guoke-international-gc-jinan",
+    "name": "국과CC",
+    "nameEn": "Shandong Guoke International Golf Club (山东国科国际高尔夫俱乐部)",
+    "region": "제남",
+    "country": "중국",
+    "countryCode": "china",
+    "aliases": [
+      "국과 국제골프클럽",
+      "Guoke International"
+    ],
+    "summary": "제남 북서쪽 황하 건너 더저우시 치허현에 있는 평탄한 지형의 18홀 파72 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72"
+      },
+      {
+        "label": "전장",
+        "value": "맨 뒤 티 약 7,100야드 (자료에 따라 7,116~7,127야드)"
+      },
+      {
+        "label": "코스 특징",
+        "value": "평탄한 지형, 연못과 벙커가 있는 코스"
+      },
+      {
+        "label": "소재지",
+        "value": "중국 산둥성 더저우시 치허현 경제개발구 (제남 북서쪽, 황하 북쪽)"
+      }
+    ],
+    "description": "국과CC는 정식 이름이 산둥 국과 국제골프클럽으로, 제남 시내에서 황하를 건너 북서쪽에 있는 더저우시 치허현에 자리한 18홀 파72 골프장입니다. 제남 근교에 있지만 행정구역은 더저우시입니다.\n\n전체적으로 평탄한 지형에 조성되어 있고, 페어웨이 옆으로 나무와 연못, 모래 벙커가 이어집니다. 맨 뒤 티 기준 전장은 자료에 따라 7,116~7,127야드로 약 7,100야드입니다.\n\n여행의파도 제남 국과CC 상품에서는 이곳에서 하루 18홀씩 라운딩합니다. 전동카트를 타고 이동합니다.",
+    "images": [
+      "/images/jinan-guoke-incheon/course-1.jpg",
+      "/images/jinan-guoke-incheon/course-3.jpg",
+      "/images/jinan-guoke-incheon/course-5.jpg",
+      "/images/jinan-guoke-incheon/course-6.jpg"
+    ],
+    "hashtags": [
+      "국과CC",
+      "제남골프장",
+      "제남골프여행",
+      "중국골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "china-jinan-guoke-incheon"
+    ]
+  },
+  {
+    "slug": "junding-chateau-gc-yantai",
+    "name": "군정CC",
+    "nameEn": "Junding Chateau Golf Club (君顶酒庄高尔夫俱乐部)",
+    "region": "연태",
+    "country": "중국",
+    "countryCode": "china",
+    "aliases": [
+      "Junding"
+    ],
+    "summary": "연태 펑라이 군정 와이너리 안 포도밭과 봉황호 사이에 있는 18홀 파72 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72"
+      },
+      {
+        "label": "전장",
+        "value": "맨 뒤 티 약 7,200~7,300야드 (자료에 따라 7,230~7,293야드)"
+      },
+      {
+        "label": "코스 특징",
+        "value": "포도밭 구릉지와 호수를 따라 도는 코스, 와이너리 안 골프장"
+      },
+      {
+        "label": "소재지",
+        "value": "중국 산둥성 연태시 펑라이(봉래) 남왕산곡, 봉황호 옆 군정 와이너리 안"
+      }
+    ],
+    "description": "군정CC는 연태시 펑라이(봉래)의 남왕산곡에 있는 군정 와이너리(君顶酒庄) 안에 조성된 18홀 파72 골프장입니다. 봉황호 가까이 포도밭이 펼쳐진 구릉지에 코스가 놓여 있습니다.\n\n맨 뒤 티 기준 전장은 자료에 따라 7,230~7,293야드입니다. 포도밭 구릉을 따라 오르내리는 홀과 호수를 낀 홀이 섞여 있고, 티잉구역 옆에 오크통 모양 소품이 놓인 홀도 있습니다. 클럽하우스는 흰색 유럽풍 건물입니다.\n\n여행의파도 연태 군정CC 상품은 골프장 리조트에 묵으며 2박3일 또는 3박4일 동안 이곳에서 라운딩하는 일정입니다.",
+    "images": [
+      "/images/yantai-junding-incheon/course-4.jpg",
+      "/images/yantai-junding-incheon/course-1.jpg",
+      "/images/yantai-junding-incheon/course-2.jpg",
+      "/images/yantai-junding-incheon/course-3.jpg"
+    ],
+    "hashtags": [
+      "군정CC",
+      "연태골프장",
+      "연태골프여행",
+      "와이너리골프",
+      "중국골프여행"
+    ],
+    "relatedTourIds": [
+      "china-yantai-junding-incheon",
+      "china-yantai-junding-3n4d-incheon"
+    ]
+  },
+  {
+    "slug": "aroma-gc-tianjin",
+    "name": "아로마CC",
+    "nameEn": "Aroma (Tianjin) Golf Club",
+    "region": "천진",
+    "country": "중국",
+    "countryCode": "china",
+    "aliases": [
+      "Aroma Golf"
+    ],
+    "summary": "천진 빈하이신구 다강 관항삼림공원 옆, 나무와 호수로 둘러싸인 18홀 파72 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72 (A·B 코스, 현재 18홀 운영)"
+      },
+      {
+        "label": "전장",
+        "value": "맨 뒤 티 7,168야드"
+      },
+      {
+        "label": "코스 특징",
+        "value": "평지 파크랜드형, 나무로 홀이 나뉘고 호수를 낀 홀이 있음"
+      },
+      {
+        "label": "소재지",
+        "value": "중국 천진시 빈하이신구 다강 관항삼림공원 녹화기지"
+      }
+    ],
+    "description": "아로마CC는 천진시 빈하이신구 다강 지역, 관항삼림공원 옆에 있는 골프장입니다. 현재 A·B 코스 18홀을 운영하며 18홀 기준 파72입니다.\n\n평지에 나무를 줄지어 심어 홀을 나눈 파크랜드형 코스이고, 호수를 끼고 도는 홀도 있습니다. 맨 뒤 티 기준 전장은 7,168야드입니다.\n\n여행의파도 천진 아로마CC 상품은 리조트에 묵으며 2박3일부터 4박5일까지 이곳에서 라운딩하는 구성이며, 평일에는 캐디 없이 카트를 직접 모는 노캐디 라운드로 진행됩니다(첫날과 주말·휴일은 캐디 동행).",
+    "images": [
+      "/images/tianjin-aroma-incheon/course-3.jpg",
+      "/images/tianjin-aroma-incheon/course-1.jpg",
+      "/images/tianjin-aroma-incheon/course-6.jpg",
+      "/images/tianjin-aroma-incheon/course-2.jpg"
+    ],
+    "hashtags": [
+      "아로마CC",
+      "천진골프장",
+      "천진골프여행",
+      "노캐디골프",
+      "중국골프여행"
+    ],
+    "relatedTourIds": [
+      "china-tianjin-aroma-incheon",
+      "china-tianjin-aroma-3n4d-incheon",
+      "china-tianjin-aroma-4n5d-incheon"
+    ]
+  },
+  {
+    "slug": "royal-gems-salaya-gc",
+    "name": "로얄젬스CC",
+    "nameEn": "The RG Salaya Golf & Sports Club (구 The Royal Gems Golf & Sports Club)",
+    "region": "방콕",
+    "country": "태국",
+    "countryCode": "thailand",
+    "aliases": [
+      "로얄 젬스 골프 앤 컨트리 클럽",
+      "로열젬스CC",
+      "RG 살라야"
+    ],
+    "summary": "게리 로저 베어드 설계, 1991년 개장한 방콕 서쪽 살라야의 물 많은 18홀 파72 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72"
+      },
+      {
+        "label": "전장",
+        "value": "맨 뒤 티 약 7,100~7,190야드 (자료에 따라 다름)"
+      },
+      {
+        "label": "설계",
+        "value": "게리 로저 베어드 (Gary Roger Baird)"
+      },
+      {
+        "label": "개장",
+        "value": "1991년"
+      },
+      {
+        "label": "코스 특징",
+        "value": "대부분 홀에 물, 파3 4개 중 3개가 물 건너 티샷, 섬에 가까운 18번 홀 그린"
+      },
+      {
+        "label": "접근",
+        "value": "방콕 시내에서 서쪽으로 약 25~35km"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 나콘빠톰주 풋타몬톤군 살라야-방파시 로드 98 무3"
+      }
+    ],
+    "description": "로얄젬스CC는 방콕 서쪽 나콘빠톰주 살라야에 있는 18홀 파72 골프장으로, 지금은 RG 살라야 골프 앤 스포츠 클럽이라는 이름을 씁니다. 게리 로저 베어드가 설계해 1991년 문을 열었으며, 방콕 시내에서 서쪽으로 약 25~35km 떨어져 있습니다.\n\n평탄한 지형에 나무와 호수를 배치한 코스로, 대부분의 홀에 물이 걸립니다. 파3 네 개 가운데 세 개는 물을 넘겨 티샷해야 하고, 마지막 18번 파5는 반도처럼 튀어나온 페어웨이를 지나 물에 둘러싸인 그린으로 향합니다. 맨 뒤 티 기준 전장은 자료에 따라 약 7,100~7,190야드입니다.\n\n골프장 안에 숙소가 있어, 여행의파도 부산 출발 로얄젬스 상품에서는 골프장 리조트에 묵으며 3일 동안 18홀씩 라운딩합니다.",
+    "images": [
+      "/images/bangkok-royalgems-busan/course-5.jpg",
+      "/images/bangkok-royalgems-busan/course-2.jpg",
+      "/images/bangkok-royalgems-busan/course-3.jpg",
+      "/images/bangkok-royalgems-busan/course-4.jpg"
+    ],
+    "hashtags": [
+      "로얄젬스CC",
+      "RG살라야",
+      "방콕골프장",
+      "방콕골프여행",
+      "태국골프여행"
+    ],
+    "relatedTourIds": [
+      "thailand-bangkok-royalgems-busan"
+    ]
+  },
+  {
+    "slug": "suqian-luomahu-gc",
+    "name": "라마호CC",
+    "nameEn": "Suqian Luoma Lake Country Club (宿迁骆马湖乡村高尔夫俱乐部)",
+    "region": "린이",
+    "country": "중국",
+    "countryCode": "china",
+    "aliases": [
+      "쑤첸 라마호CC",
+      "Luoma Lake Country"
+    ],
+    "summary": "장쑤성 쑤첸 라마호(骆马湖) 호숫가, 27홀 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "27홀 (18홀 조합 파72)"
+      },
+      {
+        "label": "전장",
+        "value": "A·B 조합 맨 뒤 티 약 6,770야드"
+      },
+      {
+        "label": "코스 특징",
+        "value": "코스 안 여러 개의 호수와 큰 벙커"
+      },
+      {
+        "label": "소재지",
+        "value": "중국 장쑤성 쑤첸시 쑤위구 차이쑤로 북1호 (라마호 호숫가)"
+      }
+    ],
+    "description": "라마호CC는 장쑤성 북부 쑤첸시의 라마호(骆马湖) 호숫가에 있는 27홀 골프장입니다. 정식 이름은 쑤첸 라마호 향촌 골프클럽이며, 산둥성 린이에서 남쪽으로 내려간 곳에 있습니다.\n\n코스 안에 크고 작은 호수가 여러 개 있고 페어웨이 옆으로 넓은 모래 벙커가 이어집니다. 18홀 조합 기준 파72이며, A·B 조합은 맨 뒤 티 기준 약 6,770야드입니다.\n\n여행의파도 린이 라마호CC 상품에서는 3박4일 또는 4박5일 동안 이곳에서 하루 18홀씩 라운딩합니다.",
+    "images": [
+      "/images/linyi-luomahu-incheon/course-9.jpg",
+      "/images/linyi-luomahu-incheon/course-6.jpg",
+      "/images/linyi-luomahu-incheon/course-2.jpg",
+      "/images/linyi-luomahu-incheon/course-5.jpg"
+    ],
+    "hashtags": [
+      "라마호CC",
+      "린이골프여행",
+      "쑤첸골프장",
+      "중국골프여행",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "china-linyi-luomahu-3n4d-incheon",
+      "china-linyi-luomahu-4n5d-incheon"
+    ]
+  },
+  {
+    "slug": "panurangsi-gc-ratchaburi",
+    "name": "파눗랑시CC",
+    "nameEn": "Royal Thai Army Panurangsi Golf Club",
+    "region": "라차부리",
+    "country": "태국",
+    "countryCode": "thailand",
+    "aliases": [
+      "Panurangsi"
+    ],
+    "summary": "태국 육군이 운영하는 라차부리 시 근교의 18홀 파72 파크랜드 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 파72"
+      },
+      {
+        "label": "전장",
+        "value": "블루 티 6,672야드 · 화이트 티 6,345야드 · 레드 티 5,519야드"
+      },
+      {
+        "label": "운영",
+        "value": "태국 육군"
+      },
+      {
+        "label": "코스 특징",
+        "value": "파크랜드형, 오래된 나무가 늘어선 페어웨이와 연못"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 라차부리주 므앙라차부리군 꼬플랍파 (육군 파눗랑시 부대 안)"
+      }
+    ],
+    "description": "파눗랑시CC는 라차부리주 므앙라차부리군 꼬플랍파의 육군 파눗랑시 부대 안에 있는 18홀 파72 골프장으로, 태국 육군이 운영합니다.\n\n페어웨이를 따라 오래된 나무가 늘어선 파크랜드형 코스이고, 연못을 낀 홀이 있으며 코스 뒤로 석회암 산이 보입니다. 전장은 블루 티 6,672야드, 화이트 티 6,345야드, 레드 티 5,519야드입니다.\n\n여행의파도 인천 출발 파눗랑시 상품에서는 라차부리 시내 호텔에 묵으며 3박5일 동안 이곳에서 매일 27홀을 라운딩합니다.",
+    "images": [
+      "/images/ratchaburi-panurangsi-incheon/course-2.jpg",
+      "/images/ratchaburi-panurangsi-incheon/course-1.jpg",
+      "/images/ratchaburi-panurangsi-incheon/course-3.jpg"
+    ],
+    "hashtags": [
+      "파눗랑시CC",
+      "라차부리골프",
+      "태국골프여행",
+      "태국군골프장",
+      "골프패키지"
+    ],
+    "relatedTourIds": [
+      "thailand-ratchaburi-panurangsi-incheon"
     ]
   }
 ]
