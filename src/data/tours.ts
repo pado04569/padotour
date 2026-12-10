@@ -53,7 +53,8 @@ export type Tour = {
   priceUpdatedDate?: string;
 };
 
-const allTours: Tour[] = toursData as Tour[];
+// 인도네시아(바탐·빈탄)는 자료에 'indonesia'로 적힌 것이 섞여 있어 메뉴·검색에서 빠졌다 → '기타'로 묶는다 (사장님 12/10)
+const allTours: Tour[] = (toursData as Tour[]).map((t) => (t.countryCode === "indonesia" ? { ...t, countryCode: "other" } : t));
 
 // 출발일이 모두 지난 상품(=예약 불가능한 상품)은 자동으로 목록에서 제외
 function isTourActive(tour: Tour): boolean {
@@ -87,4 +88,6 @@ export const countries = [
   { code: "vietnam", label: "베트남" },
   { code: "malaysia", label: "말레이시아" },
   { code: "philippines", label: "필리핀" },
+  // 괌·사이판·라오스·대만·캄보디아·인도네시아 — 위쪽 메뉴의 '기타'와 같게 (사장님 12/10)
+  { code: "other", label: "기타" },
 ];
