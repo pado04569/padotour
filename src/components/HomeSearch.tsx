@@ -5,7 +5,7 @@ import Link from "next/link";
 import { DEP_AIRPORT, DEPARTURES, type Dep } from "@/lib/departure";
 import { availFor, groupCount, metaKey, regionOptionsFor, type SearchMeta } from "@/lib/homeSearch";
 import { announceDep } from "@/lib/depSync";
-import { regionLabel } from "@/lib/regionNames";
+import { regionLabel, otherCountries } from "@/lib/regionNames";
 import { dateLabel, localIso, NIGHTS_OPTIONS, type NightsFilter } from "@/lib/tourSearch";
 import { IconCalendarDays, IconCheck, IconMoon, IconPin, IconPlaneTakeoff, IconSearch } from "./icons/MenuIcons";
 import { IconChevron } from "./icons/Chevron";
@@ -33,7 +33,15 @@ export default function HomeSearch({ dep, meta, mainTitle }: { dep: Dep; meta: S
   const [place, setPlace] = useState<{ country: string; region: string; pickCountry: boolean }>({ country: "all", region: "", pickCountry: true });
   const today = localIso() > meta.today ? localIso() : meta.today;
 
-  const countryLabel = (code: string) => meta.countries.find((c) => c.code === code)?.label ?? "전체 여행지";
+  // '기타'는 그 출발공항에서 갈 수 있는 나라 이름을 보여 준다 — 하나뿐이면 그 나라 이름, 여럿이면 창 안에서만 나열
+  const countryLabel = (code: string, list = false) => {
+    if (code === "other") {
+      const names = otherCountries(regionOptionsFor(meta, draft.dep, code).map((r) => r.key));
+      if (names.length === 1) return names[0];
+      if (list && names.length > 1) return `기타(${names.slice(0, 3).join("·")}${names.length > 3 ? " 등" : ""})`;
+    }
+    return meta.countries.find((c) => c.code === code)?.label ?? "전체 여행지";
+  };
   const placeText = draft.region ? regionLabel(draft.region) : draft.country === "all" ? "전체 여행지" : countryLabel(draft.country);
   // 지역 이름이 길면 휴대폰에서 칸을 한 줄 전체로 (글씨를 줄이지 않는다)
   const wide = draft.region !== "";
@@ -195,9 +203,9 @@ export default function HomeSearch({ dep, meta, mainTitle }: { dep: Dep; meta: S
                     type="button"
                     aria-pressed={place.country === c.code}
                     onClick={() => setPlace((v) => ({ country: c.code, region: v.country === c.code ? v.region : "", pickCountry: false }))}
-                    className={placeBtn(place.country === c.code)}
+                    className={`${placeBtn(place.country === c.code)} ${c.code === "other" && countryLabel(c.code, true).startsWith("기타(") ? "col-span-2" : ""}`}
                   >
-                    {c.label}{place.country === c.code && <IconCheck className="w-4 h-4 flex-none ml-auto" />}
+                    {countryLabel(c.code, true)}{place.country === c.code && <IconCheck className="w-4 h-4 flex-none ml-auto" />}
                   </button>
                 ))}
               </div>

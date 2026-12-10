@@ -54,7 +54,14 @@ export type Tour = {
 };
 
 // 인도네시아(바탐·빈탄)는 자료에 'indonesia'로 적힌 것이 섞여 있어 메뉴·검색에서 빠졌다 → '기타'로 묶는다 (사장님 12/10)
-const allTours: Tour[] = (toursData as Tour[]).map((t) => (t.countryCode === "indonesia" ? { ...t, countryCode: "other" } : t));
+// 등급(고품격·VIP)이 짧은 이름에만 있으면 긴 상품명에도 넣는다 — 긴 상품명이 예약문의 알림에 그대로 가서
+// 고품격 문의가 일반 상품처럼 보였다 (대구 라오스 1,529,000원, 사장님 12/10)
+function withGrade(t: Tour): Tour {
+  const grade = ["고품격", "VIP"].find((g) => t.displayTitle?.includes(g) && !t.title.includes(g));
+  return grade ? { ...t, title: t.title.replace("골프여행 ", `골프여행 ${grade} `) } : t;
+}
+
+const allTours: Tour[] = (toursData as Tour[]).map(withGrade).map((t) => (t.countryCode === "indonesia" ? { ...t, countryCode: "other" } : t));
 
 // 출발일이 모두 지난 상품(=예약 불가능한 상품)은 자동으로 목록에서 제외
 function isTourActive(tour: Tour): boolean {

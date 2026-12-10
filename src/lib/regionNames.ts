@@ -14,6 +14,11 @@ export const REGION_LABELS: Record<string, string> = {
   청도: "청도(칭다오)",
   하이난: "하이난(해남도)",
   마나도: "마나도(인도네시아)",
+  // '기타' 안의 지역은 나라 이름을 같이 보여 준다 (사장님 12/10)
+  비엔티안: "비엔티안(라오스)",
+  가오슝: "가오슝(대만)",
+  씨엠립: "씨엠립(캄보디아)",
+  바탐: "바탐(인도네시아)",
 };
 
 // 메뉴에서 한 칸으로 합칠 지역 (데이터 지역 이름 → 메뉴 칸). 칸 주소의 "방콕/파타야" 는 /tours 에서 둘 중 하나만 맞아도 보여 준다
@@ -36,3 +41,12 @@ export function regionKeys(region: string | undefined): string[] {
 }
 
 export const regionLabel = (key: string) => REGION_LABELS[key] ?? key;
+
+// '기타'에 어떤 나라가 들어 있는지 — 지역 이름 → 나라 (사장님 12/10 "대구는 라오스가 없더라")
+const OTHER_COUNTRY: [region: string, country: string][] = [
+  ["괌", "괌"], ["사이판", "사이판"], ["비엔티안", "라오스"], ["가오슝", "대만"],
+  ["씨엠립", "캄보디아"], ["바탐", "인도네시아"], ["마나도", "인도네시아"],
+];
+export function otherCountries(regionKeysHere: string[]): string[] {
+  return [...new Set(OTHER_COUNTRY.filter(([r]) => regionKeysHere.includes(r)).map(([, c]) => c))];
+}
