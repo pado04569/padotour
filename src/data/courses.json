@@ -5191,7 +5191,8 @@
     "excludeTourIds": [
       "vietnam-nhatrang-3color-busan",
       "vietnam-nhatrang-vinpearl-beachfront-busan",
-      "vietnam-haiphong-3color-sunflower"
+      "vietnam-haiphong-3color-sunflower",
+      "vietnam-nhatrang-quinter-3color-incheon"
     ],
     "region": "다낭",
     "country": "베트남",
@@ -5551,7 +5552,8 @@
       "thailand-pattaya-infinity-4n6d",
       "thailand-pattaya-infinity-poolvilla-busan",
       "thailand-pattaya-standrews-golftel-3color-busan",
-      "thailand-pattaya-poolvilla-siam-3color-busan"
+      "thailand-pattaya-poolvilla-siam-3color-busan",
+      "thailand-bangkok-brighton-tw-special-incheon"
     ]
   },
   {
@@ -12346,6 +12348,9 @@
     ],
     "relatedTourIds": [
       "vietnam-haiphong-sonofelice-vinpearl-2color-incheon"
+    ],
+    "excludeTourIds": [
+      "vietnam-nhatrang-quinter-3color-incheon"
     ]
   },
   {
