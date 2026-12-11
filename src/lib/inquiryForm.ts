@@ -13,13 +13,16 @@ export const PEOPLE_MAX_LABEL = (n: number) => (n === 20 ? "20명 이상" : `${n
  */
 export function isValidPhone(raw: string): boolean {
   const d = raw.replace(/\D/g, "");
-  return /^01[016789]\d{7,8}$/.test(d) || /^0[2-6]\d{7,9}$/.test(d);
+  // 010은 꼭 11자리 — 한 자리 빠진 010 번호가 접수된 적이 있다 (2026-12-11)
+  return /^010\d{8}$/.test(d) || /^01[16789]\d{7,8}$/.test(d) || /^0[2-6]\d{7,9}$/.test(d);
 }
 
 /** 입력 중 안내 문구 — 비었거나 맞으면 빈 문자열 */
 export function phoneHint(raw: string): string {
-  if (!raw.trim()) return "";
-  return isValidPhone(raw) ? "" : "번호를 다시 확인해 주세요 (예: 010-1234-5678)";
+  if (!raw.trim() || isValidPhone(raw)) return "";
+  const d = raw.replace(/\D/g, "");
+  if (d.startsWith("010")) return `010 번호는 11자리입니다 (지금 ${d.length}자리)`;
+  return "번호를 다시 확인해 주세요 (예: 010-1234-5678)";
 }
 
 /** 오늘 날짜 (한국 기준) YYYY-MM-DD — 지난 날짜를 고르지 못하게 할 때 */
