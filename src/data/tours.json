@@ -203138,5 +203138,1806 @@
       "/images/sriracha-oakwood-incheon/hotel-2.jpg",
       "/images/sriracha-oakwood-incheon/hotel-4.jpg"
     ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "샤먼",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "china-xiamen-kaiger-eastar-busan-3n4d",
+    "title": "[부산출발] 중국 샤먼 골프여행 카이거CC 대회코스 3박4일 54홀 이스타항공 힐튼가든호텔 석식·마사지 포함 1,550,000원부터",
+    "displayTitle": "샤먼 카이거CC 대회코스 골프 3박4일 54홀",
+    "subtitle": "이스타항공 부산-샤먼 직항 · 힐튼 가든 인 샤먼 통안(2인 1실) · 카이거CC A·B 대회코스 18홀 x 3회 · 조식·석식·90분 마사지 포함 · 목요일 출발 · 2인부터",
+    "nights": 3,
+    "days": 4,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n카이거CC A·B 대회코스",
+    "minPeople": "2인부터 출발",
+    "period": "2026년 12월 17일 ~ 2027년 3월 18일 목요일 출발 (출발일별 요금)",
+    "hotel": "힐튼 가든 인 샤먼 통안 (또는 동급, 2인 1실)",
+    "hotelDesc": "샤먼 통안 지역에 신축 힐튼 계열 호텔입니다. 카이거CC까지 차로 약 10분, 샤먼 공항까지 약 30분 걸리고 쇼핑센터와 식당가도 10분 안팎이라 이동이 짧습니다. 라마다호텔로 바꾸시면 1인 1박 10,000원이 추가됩니다.",
+    "golfCourse": "카이거CC (그렉 노먼 설계 36홀)",
+    "golfCourseDesc": "그렉 노먼이 설계한 36홀 골프장으로, 이 상품은 대회를 치르는 A·B 코스에서 18홀씩 3회 라운딩합니다. 첫날은 도착 후 일몰 전까지 라운딩합니다. 회원제 C·D 코스는 18홀 1인 주중 70,000원·주말 90,000원을 추가하면 이용할 수 있습니다(하루 18홀까지).",
+    "productSummary": "이스타항공 직항으로 샤먼에 가서 힐튼 가든 인에 3박하며 그렉 노먼이 설계한 카이거CC 대회코스에서 18홀씩 3회, 총 54홀을 라운딩하는 상품입니다.\n첫날부터 라운딩하고 조식·석식과 90분 마사지 1회가 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 샤먼 · 카이거CC 18홀",
+        "desc": "김해국제공항 출발(이스타항공 ZE975, 11:10) → 샤먼 가오치 국제공항 도착(12:50) → 직원 미팅 후 골프장 이동(약 20분) → 카이거CC A·B 대회코스 18홀 라운딩(일몰 전까지) → 석식 후 호텔 체크인 [중식 불포함 / 석식 양다리 세트] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "카이거CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 카이거CC A·B 대회코스 18홀 라운딩 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 야키니쿠·맥주 무제한] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "3일차",
+        "label": "카이거CC 18홀 · 마사지",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 카이거CC A·B 대회코스 18홀 라운딩 → 90분 마사지 1회 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 뷔페] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "4일차",
+        "label": "샤먼 → 부산",
+        "desc": "호텔 조식 후 공항 이동(약 30분) → 샤먼 가오치 국제공항 출발(이스타항공 ZE976, 13:50) → 김해국제공항 도착(17:20) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "카이거CC A·B 대회코스 18홀 x 3회",
+      "그렉 노먼 설계 36홀 골프장",
+      "골프장까지 약 10분 · 힐튼 가든 인",
+      "조식·석식 + 90분 마사지 1회 포함",
+      "목요일 출발 1,550,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, 유류할증료·TAX 포함)",
+      "힐튼 가든 인 샤먼 통안 또는 동급 3박 (2인 1실)",
+      "조식 · 석식",
+      "18홀 그린피 3회",
+      "90분 마사지 1회",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "미팅·샌딩비 1인 400위안 (인원 상관없이 같음)",
+      "카트비+캐디피 18홀 1인 300위안",
+      "캐디팁 18홀 1인 150위안 (1인 1캐디면 200위안)",
+      "싱글룸 1인 1박 50,000원 (연말연시 60,000원 · 구정 80,000원)",
+      "싱글카트 18홀 120위안",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "이스타항공 블럭 좌석 요금이라 인원이 모자라거나 좌석이 빠지면 요금이 바뀔 수 있습니다. 예약 때 확정 요금을 안내합니다.",
+      "홀 추가(사전 예약, 1인): 주중 18→27홀 30,000원·27→36홀 20,000원, 주말 18→27홀 40,000원·27→36홀 30,000원, 마지막 날 9홀 100,000원. 현지에서 9홀을 추가하면 주중 550위안·주말 650위안입니다(그린피·카트비·캐디피 포함).",
+      "외부 라운딩(18홀 1인): 동방CC 주중 50,000원·주말 70,000원, 해서CC 주중 80,000원·주말 110,000원. 카이거CC에서 2회 이상 라운딩하셔야 합니다.",
+      "카트비·캐디피는 도착 때 한꺼번에 내며 라운딩을 하지 않아도 환불되지 않습니다.",
+      "식사 순서는 현지 사정에 따라 바뀔 수 있고, 추가 요리와 주류는 따로 내셔야 합니다. 포함된 석식을 드시지 않아도 환불되지 않습니다.",
+      "카트 운전 중 사고는 여행자보험이 적용되지 않으며 운전하신 분이 책임지셔야 합니다.",
+      "천재지변이나 개인 사정으로 라운딩하지 못해도 환불되지 않습니다. 항공 발권 후 취소와 당일 취소는 상품가의 100%가 적용됩니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 중국 샤먼 골프여행 3박4일 상품으로, 이스타항공 직항을 타고 힐튼 가든 인에 머물며 그렉 노먼이 설계한 카이거CC 대회코스에서 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "샤먼골프",
+      "샤먼골프여행",
+      "카이거CC",
+      "하문골프",
+      "중국골프여행",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-17",
+        "price": 1630000
+      },
+      {
+        "date": "2026-12-24",
+        "price": 1770000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1730000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1630000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1550000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1720000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1730000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1710000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1570000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1570000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1670000
+      }
+    ],
+    "price": "1,550,000원~",
+    "image": "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+    "courseImages": [
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-3.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-4.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-5.jpg",
+      "/images/xiamen-kaikou-busan/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/xiamen-kaikou-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-3.jpg",
+      "/images/xiamen-kaikou-busan/hotel-4.jpg",
+      "/images/xiamen-kaikou-busan/hotel-5.jpg"
+    ],
+    "images": [
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+      "/images/xiamen-kaikou-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-3.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-2.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "샤먼",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "china-xiamen-kaiger-eastar-busan-4n5d",
+    "title": "[부산출발] 중국 샤먼 골프여행 카이거CC 대회코스 4박5일 72홀 이스타항공 힐튼가든호텔 석식·마사지 포함 1,680,000원부터",
+    "displayTitle": "샤먼 카이거CC 대회코스 골프 4박5일 72홀",
+    "subtitle": "이스타항공 부산-샤먼 직항 · 힐튼 가든 인 샤먼 통안(2인 1실) · 카이거CC A·B 대회코스 18홀 x 4회 · 조식·석식·90분 마사지 포함 · 일요일 출발 · 2인부터",
+    "nights": 4,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 4,
+    "holes": "72홀 (18홀 x 4회)\n카이거CC A·B 대회코스",
+    "minPeople": "2인부터 출발",
+    "period": "2026년 12월 20일 ~ 2027년 3월 21일 일요일 출발 (출발일별 요금)",
+    "hotel": "힐튼 가든 인 샤먼 통안 (또는 동급, 2인 1실)",
+    "hotelDesc": "샤먼 통안 지역에 신축 힐튼 계열 호텔입니다. 카이거CC까지 차로 약 10분, 샤먼 공항까지 약 30분 걸리고 쇼핑센터와 식당가도 10분 안팎이라 이동이 짧습니다. 라마다호텔로 바꾸시면 1인 1박 10,000원이 추가됩니다.",
+    "golfCourse": "카이거CC (그렉 노먼 설계 36홀)",
+    "golfCourseDesc": "그렉 노먼이 설계한 36홀 골프장으로, 이 상품은 대회를 치르는 A·B 코스에서 18홀씩 4회 라운딩합니다. 첫날은 도착 후 일몰 전까지 라운딩합니다. 회원제 C·D 코스는 18홀 1인 주중 70,000원·주말 90,000원을 추가하면 이용할 수 있습니다(하루 18홀까지).",
+    "productSummary": "이스타항공 직항으로 샤먼에 가서 힐튼 가든 인에 4박하며 그렉 노먼이 설계한 카이거CC 대회코스에서 18홀씩 4회, 총 72홀을 라운딩하는 상품입니다.\n첫날부터 라운딩하고 조식·석식과 90분 마사지 1회가 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 샤먼 · 카이거CC 18홀",
+        "desc": "김해국제공항 출발(이스타항공 ZE975, 11:10) → 샤먼 가오치 국제공항 도착(12:50) → 직원 미팅 후 골프장 이동(약 20분) → 카이거CC A·B 대회코스 18홀 라운딩(일몰 전까지) → 석식 후 호텔 체크인 [중식 불포함 / 석식 양다리 세트] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "카이거CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 카이거CC A·B 대회코스 18홀 라운딩 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 야키니쿠·맥주 무제한] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "3일차",
+        "label": "카이거CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 카이거CC A·B 대회코스 18홀 라운딩 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 양다리 세트] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "4일차",
+        "label": "카이거CC 18홀 · 마사지",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 카이거CC A·B 대회코스 18홀 라운딩 → 90분 마사지 1회 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 불포함 / 석식 뷔페] [호텔: 힐튼 가든 인 샤먼 통안 또는 동급]"
+      },
+      {
+        "day": "5일차",
+        "label": "샤먼 → 부산",
+        "desc": "호텔 조식 후 공항 이동(약 30분) → 샤먼 가오치 국제공항 출발(이스타항공 ZE976, 13:50) → 김해국제공항 도착(17:20) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "카이거CC A·B 대회코스 18홀 x 4회",
+      "그렉 노먼 설계 36홀 골프장",
+      "골프장까지 약 10분 · 힐튼 가든 인",
+      "조식·석식 + 90분 마사지 1회 포함",
+      "일요일 출발 1,680,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (이스타항공, 유류할증료·TAX 포함)",
+      "힐튼 가든 인 샤먼 통안 또는 동급 4박 (2인 1실)",
+      "조식 · 석식",
+      "18홀 그린피 4회",
+      "90분 마사지 1회",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "미팅·샌딩비 1인 400위안 (인원 상관없이 같음)",
+      "카트비+캐디피 18홀 1인 300위안",
+      "캐디팁 18홀 1인 150위안 (1인 1캐디면 200위안)",
+      "싱글룸 1인 1박 50,000원 (연말연시 60,000원 · 구정 80,000원)",
+      "싱글카트 18홀 120위안",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "이스타항공 블럭 좌석 요금이라 인원이 모자라거나 좌석이 빠지면 요금이 바뀔 수 있습니다. 예약 때 확정 요금을 안내합니다.",
+      "홀 추가(사전 예약, 1인): 주중 18→27홀 30,000원·27→36홀 20,000원, 주말 18→27홀 40,000원·27→36홀 30,000원, 마지막 날 9홀 80,000원. 현지에서 9홀을 추가하면 주중 550위안·주말 650위안입니다(그린피·카트비·캐디피 포함).",
+      "외부 라운딩(18홀 1인): 동방CC 주중 50,000원·주말 70,000원, 해서CC 주중 80,000원·주말 110,000원. 카이거CC에서 2회 이상 라운딩하셔야 합니다.",
+      "카트비·캐디피는 도착 때 한꺼번에 내며 라운딩을 하지 않아도 환불되지 않습니다.",
+      "식사 순서는 현지 사정에 따라 바뀔 수 있고, 추가 요리와 주류는 따로 내셔야 합니다. 포함된 석식을 드시지 않아도 환불되지 않습니다.",
+      "카트 운전 중 사고는 여행자보험이 적용되지 않으며 운전하신 분이 책임지셔야 합니다.",
+      "천재지변이나 개인 사정으로 라운딩하지 못해도 환불되지 않습니다. 항공 발권 후 취소와 당일 취소는 상품가의 100%가 적용됩니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 중국 샤먼 골프여행 4박5일 상품으로, 이스타항공 직항을 타고 힐튼 가든 인에 머물며 그렉 노먼이 설계한 카이거CC 대회코스에서 72홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "샤먼골프",
+      "샤먼골프여행",
+      "카이거CC",
+      "하문골프",
+      "중국골프여행",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-20",
+        "price": 1860000
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1940000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1820000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1800000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1720000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1720000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1920000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1780000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1700000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1720000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1680000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1720000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1740000
+      }
+    ],
+    "price": "1,680,000원~",
+    "image": "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+    "courseImages": [
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-3.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-4.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-5.jpg",
+      "/images/xiamen-kaikou-busan/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/xiamen-kaikou-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-3.jpg",
+      "/images/xiamen-kaikou-busan/hotel-4.jpg",
+      "/images/xiamen-kaikou-busan/hotel-5.jpg"
+    ],
+    "images": [
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-1.jpg",
+      "/images/xiamen-kaikou-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-2.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-1.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/course-3.jpg",
+      "/images/tours/china-xiamen-kaiger-eastar-busan/hotel-2.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "가고시마",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "japan-kagoshima-pulse-takachiho-busan-2n3d",
+    "title": "[부산출발] 일본 가고시마 골프여행 타카치호CC 더 펄스 기리시마 호텔 2박3일 36홀 온천 에어부산 직항 1,099,000원부터",
+    "displayTitle": "가고시마 타카치호CC 온천 골프여행 2박3일 36홀",
+    "subtitle": "에어부산 부산-가고시마 직항 · 더 펄스 기리시마 호텔 2인 1실 2박 · 타카치호CC 18홀 x 2회 · 조식·석식 포함 · 수·금 출발 · 2인부터",
+    "nights": 2,
+    "days": 3,
+    "courses": 1,
+    "roundsIncluded": 2,
+    "holes": "36홀 (18홀 x 2회)\n타카치호CC",
+    "minPeople": "2인부터 (4인 기준 요금, 2인은 추가요금)",
+    "peopleSurcharge": {
+      "2": "송영비 1인 +30,000원, 카트 18홀당 1인 주중 +11,000원, 토·일·일본 공휴일 +22,000원",
+      "3": "추가 없음"
+    },
+    "period": "2026년 12월 16일 ~ 2027년 2월 26일 수·금 출발 (출발일별 요금)",
+    "hotel": "더 펄스 기리시마 호텔 (2인 1실)",
+    "hotelDesc": "가고시마 공항에서 차로 약 45분 거리의 기리시마 온천호텔입니다. 대욕장과 노천탕, 사우나를 갖췄고 호텔에서 타카치호CC까지는 셔틀차량으로 약 2분이라 걸어서도 갈 수 있습니다. 조식은 뷔페, 석식은 바이킹 뷔페로 나옵니다. 석식 때 1인 2,200엔을 내면 90분 동안 음료를 무제한으로 드실 수 있습니다.",
+    "golfCourse": "타카치호CC",
+    "golfCourseDesc": "기리시마 고원에 있는 18홀 파72 6,797야드 코스로, 연못과 계곡을 넘기는 홀이 있습니다. 도착 다음 날부터 하루 18홀씩 2회 라운딩합니다. 캐디는 사전 예약하면 이용할 수 있습니다. 원하시면 1인 30,000원에 9홀을 더 칠 수 있습니다(사전 예약 필수).",
+    "productSummary": "에어부산 직항으로 가고시마에 가서 온천호텔 더 펄스 기리시마에 2박하며, 호텔 가까이 있는 타카치호CC에서 18홀씩 2회, 총 36홀을 라운딩하는 온천골프 상품입니다.\n조식·석식과 그린피·카트비, 온천 입욕료, 공항 송영이 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 가고시마",
+        "desc": "김해국제공항 출발(에어부산 BX9627, 15:55) → 가고시마 국제공항 도착(17:15) → 송영 기사 미팅 후 호텔 이동(약 45분) → 체크인, 석식 후 온천욕 및 휴식 [석식 호텔식] [호텔: 더 펄스 기리시마 호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "타카치호CC 18홀",
+        "desc": "호텔 조식 후 셔틀차량 또는 도보로 골프장 이동(차로 약 2분) → 타카치호CC 18홀 라운딩 → 호텔 이동, 석식 후 온천욕 및 휴식 [조식 호텔식 / 중식 불포함 / 석식 호텔식] [호텔: 더 펄스 기리시마 호텔]"
+      },
+      {
+        "day": "3일차",
+        "label": "타카치호CC 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장 이동(차로 약 2분) → 타카치호CC 18홀 라운딩 → 가고시마 공항 이동(약 45분) → 가고시마 국제공항 출발(에어부산 BX9628, 18:35) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "타카치호CC 18홀 x 2회 (총 36홀)",
+      "골프장까지 차로 약 2분 · 온천호텔 숙박",
+      "조식 뷔페 + 석식 바이킹 뷔페 포함",
+      "온천 입욕료 · 공항 송영 포함",
+      "수·금 출발 1,099,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산, 유류할증료·TAX 포함, 위탁수하물 20kg)",
+      "위탁수하물 5kg 추가 (골프백을 부치는 경우)",
+      "더 펄스 기리시마 호텔 2박 (2인 1실)",
+      "조식 · 석식 (뷔페)",
+      "18홀 그린피 2회 + 카트비 (4인 1카트 기준)",
+      "송영 차량 (공항-호텔-골프장)",
+      "온천 입욕료",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "캐디피 (사전 예약 시 선택)",
+      "2인 출발 송영비 1인 30,000원 (3인 출발은 추가 없음)",
+      "2인 1카트 18홀당 1인 주중 11,000원 · 토·일·일본 공휴일 22,000원 (3인은 추가 없음)",
+      "싱글룸 1인 1박 50,000~120,000원 (기간별로 다름)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "4인 출발 기준 요금이며, 예약 때 항공 좌석 상황에 따라 요금이 바뀔 수 있습니다.",
+      "송영은 공항-호텔-골프장 구간만 운행하며 단독 차량이 아니라 다른 팀과 함께 탈 수 있습니다. 3~4인은 점보택시나 일반 택시 2대로 이동할 수 있습니다.",
+      "타카치호CC가 쉬는 날에는 외부 골프장에서 라운딩하며, 이때 추가 요금이 있을 수 있어 예약 때 안내합니다.",
+      "9홀 추가는 1인 30,000원이며 미리 예약하셔야 합니다. 현지 사정에 따라 안 될 수 있고, 일몰로 다 못 치셔도 환불되지 않습니다.",
+      "마지막 날 라운딩이 늦어져 18홀을 다 마치지 못해도 환불되지 않습니다. 골프장 휴장이 아닌 개인 사정으로 라운딩하지 않은 경우도 같습니다.",
+      "취소 수수료: 출발 30일 전부터 20% · 19~10일 전 40% · 9~5일 전 50% · 3일 전~당일 100%. 항공 발권 후에는 항공 취소 수수료가 따로 발생합니다(취소 날짜별로 다르며 최대 210,000원).",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 일본 가고시마 골프여행 2박3일 상품으로, 에어부산 직항을 타고 더 펄스 기리시마 호텔에 머물며 타카치호CC에서 36홀을 라운딩하는 온천골프 패키지입니다.",
+    "seoKeywords": [
+      "가고시마골프",
+      "가고시마골프여행",
+      "타카치호CC",
+      "기리시마온천",
+      "일본온천골프",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-16",
+        "price": 1099000
+      },
+      {
+        "date": "2026-12-18",
+        "price": 1249000
+      },
+      {
+        "date": "2026-12-23",
+        "price": 1149000
+      },
+      {
+        "date": "2026-12-25",
+        "price": 1399000
+      },
+      {
+        "date": "2026-12-30",
+        "price": 1499000
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1449000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1149000
+      },
+      {
+        "date": "2027-02-05",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1149000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1149000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1199000
+      }
+    ],
+    "price": "1,099,000원~",
+    "image": "/images/japan-kagoshima-takachiho/course-3.jpg",
+    "courseImages": [
+      "/images/japan-kagoshima-takachiho/course-3.jpg",
+      "/images/japan-kagoshima-takachiho/course-5.jpg",
+      "/images/japan-kagoshima-takachiho/course-1.jpg",
+      "/images/japan-kagoshima-takachiho/course-2.jpg",
+      "/images/japan-kagoshima-takachiho/course-4.jpg",
+      "/images/japan-kagoshima-takachiho/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-1.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-2.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-outdoor.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-indoor.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-pool.jpg",
+      "/images/japan-kagoshima-takachiho/food-1.jpg"
+    ],
+    "images": [
+      "/images/japan-kagoshima-takachiho/course-3.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-1.jpg",
+      "/images/japan-kagoshima-takachiho/course-5.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-2.jpg",
+      "/images/japan-kagoshima-takachiho/course-1.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-outdoor.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "가고시마",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "japan-kagoshima-pulse-takachiho-busan-3n4d",
+    "title": "[부산출발] 일본 가고시마 골프여행 타카치호CC 더 펄스 기리시마 호텔 3박4일 54홀 온천 에어부산 직항 1,349,000원부터",
+    "displayTitle": "가고시마 타카치호CC 온천 골프여행 3박4일 54홀",
+    "subtitle": "에어부산 부산-가고시마 직항 · 더 펄스 기리시마 호텔 2인 1실 3박 · 타카치호CC 18홀 x 3회 · 조식·석식 포함 · 일요일 출발 · 2인부터",
+    "nights": 3,
+    "days": 4,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n타카치호CC",
+    "minPeople": "2인부터 (4인 기준 요금, 2인은 추가요금)",
+    "peopleSurcharge": {
+      "2": "송영비 1인 +30,000원, 카트 18홀당 1인 주중 +11,000원, 토·일·일본 공휴일 +22,000원",
+      "3": "추가 없음"
+    },
+    "period": "2026년 12월 20일 ~ 2027년 2월 28일 일요일 출발 (출발일별 요금)",
+    "hotel": "더 펄스 기리시마 호텔 (2인 1실)",
+    "hotelDesc": "가고시마 공항에서 차로 약 45분 거리의 기리시마 온천호텔입니다. 대욕장과 노천탕, 사우나를 갖췄고 호텔에서 타카치호CC까지는 셔틀차량으로 약 2분이라 걸어서도 갈 수 있습니다. 조식은 뷔페, 석식은 바이킹 뷔페로 나옵니다. 석식 때 1인 2,200엔을 내면 90분 동안 음료를 무제한으로 드실 수 있습니다.",
+    "golfCourse": "타카치호CC",
+    "golfCourseDesc": "기리시마 고원에 있는 18홀 파72 6,797야드 코스로, 연못과 계곡을 넘기는 홀이 있습니다. 도착 다음 날부터 하루 18홀씩 3회 라운딩합니다. 캐디는 사전 예약하면 이용할 수 있습니다. 원하시면 1인 30,000원에 9홀을 더 칠 수 있습니다(사전 예약 필수).",
+    "productSummary": "에어부산 직항으로 가고시마에 가서 온천호텔 더 펄스 기리시마에 3박하며, 호텔 가까이 있는 타카치호CC에서 18홀씩 3회, 총 54홀을 라운딩하는 온천골프 상품입니다.\n조식·석식과 그린피·카트비, 온천 입욕료, 공항 송영이 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 가고시마",
+        "desc": "김해국제공항 출발(에어부산 BX9627, 15:55) → 가고시마 국제공항 도착(17:15) → 송영 기사 미팅 후 호텔 이동(약 45분) → 체크인, 석식 후 온천욕 및 휴식 [석식 호텔식] [호텔: 더 펄스 기리시마 호텔]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "타카치호CC 하루 18홀",
+        "desc": "호텔 조식 후 셔틀차량 또는 도보로 골프장 이동(차로 약 2분) → 타카치호CC 18홀 라운딩 → 호텔 이동, 석식 후 온천욕 및 휴식 [조식 호텔식 / 중식 불포함 / 석식 호텔식] [호텔: 더 펄스 기리시마 호텔]"
+      },
+      {
+        "day": "4일차",
+        "label": "타카치호CC 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장 이동(차로 약 2분) → 타카치호CC 18홀 라운딩 → 가고시마 공항 이동(약 45분) → 가고시마 국제공항 출발(에어부산 BX9628, 18:35) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "타카치호CC 18홀 x 3회 (총 54홀)",
+      "골프장까지 차로 약 2분 · 온천호텔 숙박",
+      "조식 뷔페 + 석식 바이킹 뷔페 포함",
+      "온천 입욕료 · 공항 송영 포함",
+      "일요일 출발 1,349,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산, 유류할증료·TAX 포함, 위탁수하물 20kg)",
+      "위탁수하물 5kg 추가 (골프백을 부치는 경우)",
+      "더 펄스 기리시마 호텔 3박 (2인 1실)",
+      "조식 · 석식 (뷔페)",
+      "18홀 그린피 3회 + 카트비 (4인 1카트 기준)",
+      "송영 차량 (공항-호텔-골프장)",
+      "온천 입욕료",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "캐디피 (사전 예약 시 선택)",
+      "2인 출발 송영비 1인 30,000원 (3인 출발은 추가 없음)",
+      "2인 1카트 18홀당 1인 주중 11,000원 · 토·일·일본 공휴일 22,000원 (3인은 추가 없음)",
+      "싱글룸 1인 1박 50,000~120,000원 (기간별로 다름)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "4인 출발 기준 요금이며, 예약 때 항공 좌석 상황에 따라 요금이 바뀔 수 있습니다.",
+      "송영은 공항-호텔-골프장 구간만 운행하며 단독 차량이 아니라 다른 팀과 함께 탈 수 있습니다. 3~4인은 점보택시나 일반 택시 2대로 이동할 수 있습니다.",
+      "타카치호CC가 쉬는 날에는 외부 골프장에서 라운딩하며, 이때 추가 요금이 있을 수 있어 예약 때 안내합니다.",
+      "9홀 추가는 1인 30,000원이며 미리 예약하셔야 합니다. 현지 사정에 따라 안 될 수 있고, 일몰로 다 못 치셔도 환불되지 않습니다.",
+      "마지막 날 라운딩이 늦어져 18홀을 다 마치지 못해도 환불되지 않습니다. 골프장 휴장이 아닌 개인 사정으로 라운딩하지 않은 경우도 같습니다.",
+      "취소 수수료: 출발 30일 전부터 20% · 19~10일 전 40% · 9~5일 전 50% · 3일 전~당일 100%. 항공 발권 후에는 항공 취소 수수료가 따로 발생합니다(취소 날짜별로 다르며 최대 210,000원).",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 일본 가고시마 골프여행 3박4일 상품으로, 에어부산 직항을 타고 더 펄스 기리시마 호텔에 머물며 타카치호CC에서 54홀을 라운딩하는 온천골프 패키지입니다.",
+    "seoKeywords": [
+      "가고시마골프",
+      "가고시마골프여행",
+      "타카치호CC",
+      "기리시마온천",
+      "일본온천골프",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-20",
+        "price": 1349000
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1849000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1449000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1349000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1349000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1349000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1399000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1349000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1399000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1399000
+      }
+    ],
+    "price": "1,349,000원~",
+    "image": "/images/japan-kagoshima-takachiho/course-3.jpg",
+    "courseImages": [
+      "/images/japan-kagoshima-takachiho/course-3.jpg",
+      "/images/japan-kagoshima-takachiho/course-5.jpg",
+      "/images/japan-kagoshima-takachiho/course-1.jpg",
+      "/images/japan-kagoshima-takachiho/course-2.jpg",
+      "/images/japan-kagoshima-takachiho/course-4.jpg",
+      "/images/japan-kagoshima-takachiho/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-1.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-2.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-outdoor.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-indoor.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-pool.jpg",
+      "/images/japan-kagoshima-takachiho/food-1.jpg"
+    ],
+    "images": [
+      "/images/japan-kagoshima-takachiho/course-3.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-1.jpg",
+      "/images/japan-kagoshima-takachiho/course-5.jpg",
+      "/images/tours/japan-kagoshima-pulse-takachiho-busan/hotel-2.jpg",
+      "/images/japan-kagoshima-takachiho/course-1.jpg",
+      "/images/japan-kagoshima-takachiho/hotel-onsen-outdoor.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "나가사키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "japan-nagasaki-chinatown-busan-2n3d",
+    "title": "[부산출발] 일본 나가사키 골프여행 차이나타운 시내호텔 2박3일 36홀 에어부산 전세기 1월 799,000원부터",
+    "displayTitle": "나가사키 차이나타운 시내호텔 골프 2박3일 36홀",
+    "subtitle": "에어부산 부산-나가사키 직항 전세기 · 칸데오·리치몬드·JAL시티 호텔 중 배정(2인 1실) · 첫날부터 18홀 x 2회 · 조식 포함 · 1월 금·일 출발 · 2인부터",
+    "nights": 2,
+    "days": 3,
+    "courses": 4,
+    "roundsIncluded": 2,
+    "holes": "36홀 (18홀 x 2회)\n치산CC · 나가사키파크CC · 키키츠CC · 오무라완CC 중 배정",
+    "minPeople": "2인부터 (4인 1카트 기준 요금, 2~3인은 다른 팀과 조인 또는 카트비 추가)",
+    "peopleSurcharge": {
+      "2": "단독 플레이 시 18홀당 1인 주중 +1,100엔·주말 +2,200엔",
+      "3": "단독 플레이 시 18홀당 1인 주중 +550엔·주말 +1,100엔"
+    },
+    "period": "2027년 1월 10일 ~ 1월 31일 금·일 출발 (출발일별 요금)",
+    "hotel": "칸데오 호텔 나가사키 신치 차이나타운 · 리치몬드 호텔 나가사키 시안바시 · 호텔 JAL시티 나가사키 중 배정 (또는 동급, 2인 1실)",
+    "hotelDesc": "나가사키 시내 중심가 호텔 세 곳 중 한 곳에 2인 1실로 묵습니다. 칸데오 호텔은 예약 순서대로 배정하며, 전망 노천탕이 있는 스카이스파를 갖췄습니다. 차이나타운과 시안바시 번화가가 가까워 라운딩 후 식당과 이자카야를 둘러보기 좋습니다. 조식은 호텔식이고 골프장까지는 차로 약 20~50분 걸립니다.",
+    "golfCourse": "치산CC · 나가사키파크CC · 키키츠CC · 오무라완CC 중 배정",
+    "golfCourseDesc": "골프장 4곳 중 예약 상황에 따라 날마다 1곳을 배정받아 18홀씩 라운딩합니다. 치산CC는 오무라만과 다치바나만을 내려다보는 구릉 코스이고, 오무라완CC는 뉴·올드 코스를 갖춘 36홀 골프장입니다. 키키츠CC는 18홀 파72 6,447야드, 나가사키파크CC는 완만한 구릉에 연못을 둔 18홀 파72 코스입니다. 네 곳 모두 캐디 없는 셀프 플레이입니다.",
+    "productSummary": "에어부산 전세기로 오전에 출발해 첫날부터 라운딩하고, 나가사키 시내호텔에 2박하며 18홀씩 2회, 총 36홀을 라운딩하는 2박3일 상품입니다.\n조식과 그린피·전동카트비가 포함되며, 낮에는 골프, 저녁에는 차이나타운과 번화가를 즐기실 수 있습니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 나가사키 · 18홀",
+        "desc": "김해국제공항 출발(에어부산 BX9625, 09:50) → 나가사키공항 도착(11:10) → 송영 차량으로 골프장 이동 → 치산CC·나가사키파크CC·키키츠CC·오무라완CC 중 1곳 18홀 라운딩(일몰 전까지) → 호텔 체크인 후 자유시간 [중식·석식 불포함] [호텔: 칸데오·리치몬드·JAL시티 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "골프 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 20~50분) → 치산CC·나가사키파크CC·키키츠CC·오무라완CC 중 1곳 18홀 라운딩 → 호텔 이동 후 자유시간 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "나가사키 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 차량으로 나가사키공항 이동 → 나가사키공항 출발(에어부산 BX9626, 12:40) → 김해국제공항 도착(14:00) [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "에어부산 부산-나가사키 직항 전세기",
+      "오전 출발 · 첫날부터 18홀 x 2회",
+      "차이나타운·번화가 가까운 시내호텔",
+      "치산·나가사키파크·키키츠·오무라완 중 배정",
+      "1월 금·일 출발 799,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기, TAX 포함)",
+      "나가사키 시내호텔 2박 (2인 1실)",
+      "호텔 조식",
+      "18홀 그린피 2회 + 전동카트비 (4인 1카트 기준)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "클럽 중식",
+      "석식",
+      "송영비 전 일정 1인 50,000원 (공항-골프장-호텔)",
+      "2인 단독 플레이 18홀당 1인 주중 1,100엔 · 주말 2,200엔",
+      "3인 단독 플레이 18홀당 1인 주중 550엔 · 주말 1,100엔",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2~3인은 다른 팀과 조인하는 조건으로 예약을 받으며, 조인이 안 되면 카트비를 추가하고 단독으로 라운딩합니다. 주말은 2인 라운딩이 안 될 수 있습니다.",
+      "골프장 예약에 따라 중식이 포함된 조건으로 잡힐 수 있으며, 이때는 1,000엔을 뺀 나머지 식대를 현장에서 내시면 됩니다.",
+      "첫날은 일몰 전까지 라운딩하며 18홀을 다 마치지 못해도 환불되지 않습니다.",
+      "캐디 없는 셀프 플레이이고, 골프장에 따라 골프백을 카트까지 직접 옮기셔야 합니다.",
+      "송영 차량은 전세 차량이 아니며 같은 방향의 다른 팀과 함께 탈 수 있습니다.",
+      "예약 인원이 6명 이하인 일정은 인원이 더 많은 다른 일정으로 합쳐질 수 있으며, 이때 미리 안내해 드립니다.",
+      "첫날 도착 후 바로 라운딩하므로 골프복을 입고 출발하시는 것이 좋습니다. 첫날은 샤워와 락커 이용이 제한될 수 있습니다.",
+      "예약금은 350,000원입니다. 전세기 상품이라 취소 규정이 따로 적용됩니다: 출발 60일 전까지 전액 환불 · 59~30일 전 예약금 환불 불가 · 29~15일 전 상품가의 50% · 14~7일 전 80% · 6일 전~당일 100%.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 나가사키 골프여행 2박3일 상품으로, 에어부산 전세기를 타고 나가사키 차이나타운 근처 시내호텔에 머물며 36홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "나가사키골프",
+      "나가사키골프여행",
+      "나가사키차이나타운",
+      "치산CC",
+      "일본골프여행",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-10",
+        "price": 799000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1090000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 899000
+      }
+    ],
+    "price": "799,000원~",
+    "image": "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+    "courseImages": [
+      "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/course-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-sasebo-paradise-busan/course-3.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-2.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-3.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-5.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-4.jpg"
+    ],
+    "images": [
+      "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/course-2.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-3.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "나가사키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "japan-nagasaki-chinatown-busan-3n4d",
+    "title": "[부산출발] 일본 나가사키 골프여행 차이나타운 시내호텔 3박4일 54홀 에어부산 전세기 1월 999,000원부터",
+    "displayTitle": "나가사키 차이나타운 시내호텔 골프 3박4일 54홀",
+    "subtitle": "에어부산 부산-나가사키 직항 전세기 · 칸데오·리치몬드·JAL시티 호텔 중 배정(2인 1실) · 첫날부터 18홀 x 3회 · 조식 포함 · 1월 화요일 출발 · 2인부터",
+    "nights": 3,
+    "days": 4,
+    "courses": 4,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n치산CC · 나가사키파크CC · 키키츠CC · 오무라완CC 중 배정",
+    "minPeople": "2인부터 (4인 1카트 기준 요금, 2~3인은 다른 팀과 조인 또는 카트비 추가)",
+    "peopleSurcharge": {
+      "2": "단독 플레이 시 18홀당 1인 주중 +1,100엔·주말 +2,200엔",
+      "3": "단독 플레이 시 18홀당 1인 주중 +550엔·주말 +1,100엔"
+    },
+    "period": "2027년 1월 5일 ~ 1월 26일 매주 화요일 출발 (출발일별 요금)",
+    "hotel": "칸데오 호텔 나가사키 신치 차이나타운 · 리치몬드 호텔 나가사키 시안바시 · 호텔 JAL시티 나가사키 중 배정 (또는 동급, 2인 1실)",
+    "hotelDesc": "나가사키 시내 중심가 호텔 세 곳 중 한 곳에 2인 1실로 묵습니다. 칸데오 호텔은 예약 순서대로 배정하며, 전망 노천탕이 있는 스카이스파를 갖췄습니다. 차이나타운과 시안바시 번화가가 가까워 라운딩 후 식당과 이자카야를 둘러보기 좋습니다. 조식은 호텔식이고 골프장까지는 차로 약 20~50분 걸립니다.",
+    "golfCourse": "치산CC · 나가사키파크CC · 키키츠CC · 오무라완CC 중 배정",
+    "golfCourseDesc": "골프장 4곳 중 예약 상황에 따라 날마다 1곳을 배정받아 18홀씩 라운딩합니다. 치산CC는 오무라만과 다치바나만을 내려다보는 구릉 코스이고, 오무라완CC는 뉴·올드 코스를 갖춘 36홀 골프장입니다. 키키츠CC는 18홀 파72 6,447야드, 나가사키파크CC는 완만한 구릉에 연못을 둔 18홀 파72 코스입니다. 네 곳 모두 캐디 없는 셀프 플레이입니다.",
+    "productSummary": "에어부산 전세기로 오전에 출발해 첫날부터 라운딩하고, 나가사키 시내호텔에 3박하며 18홀씩 3회, 총 54홀을 라운딩하는 3박4일 상품입니다.\n조식과 그린피·전동카트비가 포함되며, 낮에는 골프, 저녁에는 차이나타운과 번화가를 즐기실 수 있습니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 나가사키 · 18홀",
+        "desc": "김해국제공항 출발(에어부산 BX9625, 09:50) → 나가사키공항 도착(11:10) → 송영 차량으로 골프장 이동 → 치산CC·나가사키파크CC·키키츠CC·오무라완CC 중 1곳 18홀 라운딩(일몰 전까지) → 호텔 체크인 후 자유시간 [중식·석식 불포함] [호텔: 칸데오·리치몬드·JAL시티 또는 동급]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "하루 18홀 라운딩",
+        "desc": "호텔 조식 후 골프장 이동(약 20~50분) → 치산CC·나가사키파크CC·키키츠CC·오무라완CC 중 1곳 18홀 라운딩 → 호텔 이동 후 자유시간 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "나가사키 → 부산",
+        "desc": "호텔 조식 후 체크아웃 → 송영 차량으로 나가사키공항 이동 → 나가사키공항 출발(에어부산 BX9626, 12:40) → 김해국제공항 도착(14:00) [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "에어부산 부산-나가사키 직항 전세기",
+      "오전 출발 · 첫날부터 18홀 x 3회",
+      "차이나타운·번화가 가까운 시내호텔",
+      "치산·나가사키파크·키키츠·오무라완 중 배정",
+      "1월 화요일 출발 999,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기, TAX 포함)",
+      "나가사키 시내호텔 3박 (2인 1실)",
+      "호텔 조식",
+      "18홀 그린피 3회 + 전동카트비 (4인 1카트 기준)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "클럽 중식",
+      "석식",
+      "송영비 전 일정 1인 50,000원 (공항-골프장-호텔)",
+      "2인 단독 플레이 18홀당 1인 주중 1,100엔 · 주말 2,200엔",
+      "3인 단독 플레이 18홀당 1인 주중 550엔 · 주말 1,100엔",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2~3인은 다른 팀과 조인하는 조건으로 예약을 받으며, 조인이 안 되면 카트비를 추가하고 단독으로 라운딩합니다. 주말은 2인 라운딩이 안 될 수 있습니다.",
+      "골프장 예약에 따라 중식이 포함된 조건으로 잡힐 수 있으며, 이때는 1,000엔을 뺀 나머지 식대를 현장에서 내시면 됩니다.",
+      "첫날은 일몰 전까지 라운딩하며 18홀을 다 마치지 못해도 환불되지 않습니다.",
+      "캐디 없는 셀프 플레이이고, 골프장에 따라 골프백을 카트까지 직접 옮기셔야 합니다.",
+      "송영 차량은 전세 차량이 아니며 같은 방향의 다른 팀과 함께 탈 수 있습니다.",
+      "예약 인원이 6명 이하인 일정은 인원이 더 많은 다른 일정으로 합쳐질 수 있으며, 이때 미리 안내해 드립니다.",
+      "첫날 도착 후 바로 라운딩하므로 골프복을 입고 출발하시는 것이 좋습니다. 첫날은 샤워와 락커 이용이 제한될 수 있습니다.",
+      "예약금은 350,000원입니다. 전세기 상품이라 취소 규정이 따로 적용됩니다: 출발 60일 전까지 전액 환불 · 59~30일 전 예약금 환불 불가 · 29~15일 전 상품가의 50% · 14~7일 전 80% · 6일 전~당일 100%.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 나가사키 골프여행 3박4일 상품으로, 에어부산 전세기를 타고 나가사키 차이나타운 근처 시내호텔에 머물며 54홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "나가사키골프",
+      "나가사키골프여행",
+      "나가사키차이나타운",
+      "치산CC",
+      "일본골프여행",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-05",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1050000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1050000
+      }
+    ],
+    "price": "999,000원~",
+    "image": "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+    "courseImages": [
+      "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/course-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-sasebo-paradise-busan/course-3.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-2.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-3.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-5.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-4.jpg"
+    ],
+    "images": [
+      "/images/tours/japan-nagasaki-chinatown-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/course-2.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-2.jpg",
+      "/images/nagasaki-omurawan-chisan-busan/course-1.jpg",
+      "/images/tours/japan-nagasaki-chinatown-busan/hotel-3.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "태국",
+    "countryCode": "thailand",
+    "region": "방콕",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "id": "thailand-ayutthaya-centara-tw-incheon",
+    "title": "[인천출발] 태국 아유타야 골프여행 센타라 호텔 5개 골프장 다색 매일 36홀 3박5일 전 일정 식사 트리니티항공 1,190,000원부터",
+    "displayTitle": "아유타야 센타라 호텔 5개 골프장 다색 매일 36홀 3박5일",
+    "subtitle": "트리니티항공 인천-방콕 직항 · 준5성 센타라 아유타야 호텔(2인 1실) · 아유타야·방사이·노턴랑싯·왕노이·라차캄CC 중 매일 36홀 · 조식·중식·석식 포함 · 2인부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 5,
+    "roundsIncluded": 3,
+    "holes": "108홀 (매일 36홀 x 3일)\n아유타야CC · 방사이CC · 노턴랑싯CC · 왕노이CC · 라차캄CC 중 배정",
+    "minPeople": "2인부터 (인원별 미팅·샌딩비가 다름)",
+    "peopleSurcharge": {
+      "2": "미팅·샌딩비 1인 $100 (4인 이상 $50)",
+      "3": "미팅·샌딩비 1인 $70 (4인 이상 $50)"
+    },
+    "period": "2026년 12월 24일 ~ 2027년 2월 28일 (출발일별 요금)",
+    "hotel": "센타라 아유타야 호텔 (준5성, 2인 1실)",
+    "hotelDesc": "2023년에 문을 연 준5성 호텔로 객실 223개를 갖췄습니다. 백화점과 쇼핑센터가 가까이 있어 라운딩 후 쇼핑이나 식사를 하기 좋고, 루프톱 바도 있습니다. 방콕 수완나품 공항에서 차로 약 50분~1시간 걸립니다.",
+    "golfCourse": "아유타야CC · 방사이CC · 노턴랑싯CC · 왕노이CC · 라차캄CC 중 배정",
+    "golfCourseDesc": "아유타야 근교 골프장 5곳 중 날마다 1곳에서 36홀씩 라운딩합니다. 호텔에서 아유타야CC(18홀 파72 7,095야드)는 약 10분, 노턴랑싯CC(18홀 파72 6,793야드)·왕노이CC(18홀 파72 7,238야드)·라차캄CC(18홀 파72 6,941야드)는 약 30분, 방사이CC(27홀)는 약 40분 걸립니다. 주중에는 1인 70,000원을 추가해 18홀을 로얄방파인CC로 바꿀 수 있습니다(중식 불포함).",
+    "productSummary": "트리니티항공 직항으로 방콕에 가서 아유타야의 준5성 센타라 호텔에 3박하며 골프장 5곳 중에서 매일 36홀, 총 108홀을 라운딩하는 3박5일 상품입니다.\n조식은 호텔식, 중식은 클럽식, 석식은 한식으로 나오고 매일 36홀 그린피가 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 방콕",
+        "desc": "인천국제공항 출발(트리니티항공 TW101, 19:50) → 방콕 수완나품 국제공항 도착(다음 날 00:10) → 기사 미팅 후 호텔 이동(약 1시간) → 한국인 직원 미팅, 체크인 [호텔: 센타라 아유타야]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "아유타야 골프 매일 36홀",
+        "desc": "호텔 조식 후 골프장 이동 → 아유타야·방사이·노턴랑싯·왕노이·라차캄CC 중 1곳 36홀 라운딩 → 호텔로 돌아와 석식 [조식 호텔식 / 중식 클럽식 / 석식 한식] [호텔: 센타라 아유타야]"
+      },
+      {
+        "day": "4일차",
+        "label": "골프 36홀 → 공항",
+        "desc": "호텔 조식 후 체크아웃, 골프장 이동 → 아유타야·방사이·노턴랑싯·왕노이·라차캄CC 중 1곳 36홀 라운딩 → 골프장에서 샤워, 석식 후 공항 이동 [조식 호텔식 / 중식 클럽식 / 석식 한식]"
+      },
+      {
+        "day": "5일차",
+        "label": "방콕 → 인천",
+        "desc": "방콕 수완나품 국제공항 출발(트리니티항공 TW102, 01:30) → 인천국제공항 도착(09:00) 후 해산"
+      }
+    ],
+    "highlights": [
+      "골프장 5곳 중에서 매일 36홀 · 총 108홀",
+      "2023년 개장 준5성 센타라 호텔",
+      "조식·중식·석식 포함 (석식 한식)",
+      "한국인 직원 상주",
+      "12월 24일~2월 28일 1,190,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공(구 티웨이항공))",
+      "센타라 아유타야 호텔 3박 (2인 1실)",
+      "매일 36홀 그린피",
+      "조식(호텔식) · 중식(클럽식) · 석식(한식)",
+      "호텔-골프장 이동 차량",
+      "여행자보험"
+    ],
+    "excludes": [
+      "미팅·샌딩비 1인 $50 (4인 이상) / $70 (3인) / $100 (2인)",
+      "카트비 18홀 1인 600~900바트 (아유타야·노턴랑싯 600 · 방사이 700 · 라차캄 800 · 왕노이 900)",
+      "캐디피 18홀 1인 400바트",
+      "캐디팁 18홀 1인 400바트",
+      "싱글룸 1인 1박 60,000원",
+      "개인경비 및 매너팁"
+    ],
+    "cancelPolicy": [
+      "2026년 12월 24일까지 발권하는 조건의 요금이며, 예약 때 좌석과 확정 요금을 안내합니다. 달력에 문의로 표시된 날짜는 따로 확인해 드립니다.",
+      "로얄방파인CC로 바꾸시면 카트비 18홀 1인 1,000바트, 캐디피 550바트가 적용됩니다.",
+      "선택 관광(4인 이상, 18홀 라운딩 후 진행): 아유타야 유적지+선셋 관광 1인 80,000원 · 방콕 디너크루즈 1인 90,000원.",
+      "골프장은 현지 예약 상황에 따라 배정됩니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "인천 출발 태국 아유타야 골프여행 3박5일 상품으로, 트리니티항공 직항을 타고 준5성 센타라 호텔에 묵으며 골프장 5곳 중에서 매일 36홀을 라운딩하는 전 일정 식사 포함 골프패키지입니다.",
+    "seoKeywords": [
+      "아유타야골프",
+      "아유타야골프여행",
+      "방콕골프",
+      "태국골프여행",
+      "센타라아유타야",
+      "인천출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-24",
+        "price": 1390000
+      },
+      {
+        "date": "2026-12-25",
+        "price": 1350000
+      },
+      {
+        "date": "2026-12-26",
+        "price": 1240000
+      },
+      {
+        "date": "2026-12-27",
+        "price": 1230000
+      },
+      {
+        "date": "2026-12-30",
+        "price": 1430000
+      },
+      {
+        "date": "2026-12-31",
+        "price": 1430000
+      },
+      {
+        "date": "2027-01-01",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1310000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1250000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1250000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1250000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1250000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1300000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1300000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1300000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1340000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1340000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1280000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1240000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1190000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1930000
+      },
+      {
+        "date": "2027-02-05",
+        "price": 2130000
+      },
+      {
+        "date": "2027-02-06",
+        "price": 2090000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1550000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1290000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1310000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1330000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1290000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1250000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1310000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1470000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1470000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1290000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1250000
+      }
+    ],
+    "closedDates": [
+      {
+        "date": "2026-12-28",
+        "status": "문의"
+      },
+      {
+        "date": "2026-12-29",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-02",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-03",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-04",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-05",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-12",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-13",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-14",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-19",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-20",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-24",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-10",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-16",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-18",
+        "status": "문의"
+      }
+    ],
+    "price": "1,190,000원~",
+    "image": "/images/ayutthaya-golf-club/course-1.jpg",
+    "courseImages": [
+      "/images/ayutthaya-golf-club/course-1.jpg",
+      "/images/bangsai-country-club/course-1.jpg",
+      "/images/northern-rangsit-golf-club/course-1.jpg",
+      "/images/wangnoi-prestige-golf-club/course-1.jpg",
+      "/images/ayutthaya-golf-club/course-2.jpg",
+      "/images/bangsai-country-club/course-2.jpg",
+      "/images/northern-rangsit-golf-club/course-2.jpg",
+      "/images/wangnoi-prestige-golf-club/course-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/ayutthaya-centara-incheon/hotel-1.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-3.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-2.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-4.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-5.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-6.jpg"
+    ],
+    "images": [
+      "/images/ayutthaya-golf-club/course-1.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-1.jpg",
+      "/images/bangsai-country-club/course-1.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-3.jpg",
+      "/images/northern-rangsit-golf-club/course-1.jpg",
+      "/images/ayutthaya-centara-incheon/hotel-2.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "country": "태국",
+    "countryCode": "thailand",
+    "region": "방콕",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "id": "thailand-khaoyai-kabinburi-resort-busan",
+    "title": "[부산출발] 태국 카오야이 골프여행 카빈부리CC 리조트 숙박 무제한 라운딩 3박5일 전 일정 식사 포함 직항 899,000원부터",
+    "displayTitle": "카오야이 카빈부리CC 리조트 무제한 골프 3박5일",
+    "subtitle": "에어부산 또는 진에어 부산-방콕 직항 · 카빈부리 리조트 3박(2인 1실) · 카빈부리CC 하루 18~36홀 무제한 그린피 · 조식·중식·석식 포함 · 2인부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "무제한 (3일, 하루 18~36홀)\n카빈부리CC",
+    "minPeople": "2인부터 (2~3인은 미팅·샌딩비 4인 금액 부담)",
+    "peopleSurcharge": {
+      "2": "미팅·샌딩비 4인 금액($240)을 나누어 부담 (1인 $120)",
+      "3": "미팅·샌딩비 4인 금액($240)을 나누어 부담 (1인 $80)"
+    },
+    "period": "2027년 1월 2일 ~ 2월 23일 (지정일 출발, 출발일별 요금)",
+    "hotel": "카빈부리 리조트 (2인 1실)",
+    "hotelDesc": "카빈부리CC에 딸린 골프 리조트에 2인 1실로 3박합니다. 중식과 석식은 매일 한식으로 나옵니다. 객실을 혼자 쓰시면 1박에 40,000원이 추가됩니다.",
+    "golfCourse": "카빈부리CC (Kabinburi Sport Club)",
+    "golfCourseDesc": "방콕에서 약 160km 떨어진 쁘라친부리주의 18홀 파72 코스로, 맨 뒤 티 기준 전장이 8,075야드에 이릅니다. 좌우로 물이 많아 정확한 샷이 필요합니다. 1인 1카트·1인 1캐디로 진행하며 카트가 페어웨이에 들어갈 수 있습니다(비가 오면 제한될 수 있음).",
+    "productSummary": "부산에서 직항으로 방콕에 가서 카빈부리CC에 딸린 리조트에 3박하며 하루 18~36홀씩 3일 동안 라운딩하는 무제한 골프 상품입니다.\n왕복 항공과 숙박, 무제한 그린피, 전 일정 식사가 포함되고 캐디비·카트비는 현지에서 냅니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 방콕 → 카빈부리",
+        "desc": "김해국제공항 출발(에어부산 18:00 또는 진에어 19:50) → 방콕 수완나품 국제공항 도착(21:50 또는 23:50) → 4번 게이트 앞 피켓 미팅 → 리조트 이동, 체크인 및 휴식 [석식 불포함] [숙소: 카빈부리 리조트]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "카빈부리CC 하루 18~36홀",
+        "desc": "호텔 조식 후 카빈부리CC 18~36홀 라운딩 → 석식 후 휴식 [조식 호텔식 / 중식·석식 한식] [숙소: 카빈부리 리조트]"
+      },
+      {
+        "day": "4일차",
+        "label": "카빈부리CC 18~36홀 → 공항",
+        "desc": "호텔 조식 후 카빈부리CC 18~36홀 라운딩 → 석식 후 방콕 수완나품 국제공항 이동 → 방콕 출발(에어부산 22:50, 진에어는 다음 날 00:50) [조식 호텔식 / 중식·석식 한식]"
+      },
+      {
+        "day": "5일차",
+        "label": "부산 도착",
+        "desc": "김해국제공항 도착(에어부산 06:20 또는 진에어 07:55) 후 해산"
+      }
+    ],
+    "highlights": [
+      "하루 18~36홀 무제한 그린피 3일",
+      "전장 8,075야드 챔피언십 코스",
+      "골프장에 딸린 카빈부리 리조트 3박",
+      "조식·중식·석식 포함 (중식·석식 한식)",
+      "지정일 출발 899,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 또는 진에어, 유류할증료·TAX 포함)",
+      "카빈부리 리조트 3박 (2인 1실)",
+      "무제한 그린피 3일 (하루 18~36홀)",
+      "전 일정 식사 (2~4일차 조식·중식·석식)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디비+카트비 18홀 1인 1,200바트 (1인 1카트·1인 1캐디)",
+      "캐디팁 18홀 300바트 · 27홀 500바트 · 36홀 600바트",
+      "미팅·샌딩비 1인 $60 (4인 출발 기준, 2~3인은 4인 금액 부담)",
+      "1인 1실 1박 40,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "항공사는 출발일에 따라 에어부산 또는 진에어로 배정되며 고르실 수 없습니다. 예약 때 편명과 시간을 안내합니다.",
+      "예약할 때 하루에 몇 홀을 치실지 정해 주셔야 하며 현장에서는 바꿀 수 없습니다.",
+      "주말 무제한 라운딩은 가능한지 먼저 확인한 뒤 예약을 확정합니다. 대회가 열리면 18홀까지만 라운딩할 수 있습니다.",
+      "불포함 비용은 현지 직원에게 한꺼번에 내고, 캐디팁은 캐디에게 직접 주시면 됩니다.",
+      "송영 차량은 같은 상품의 다른 팀과 함께 탑니다.",
+      "비 등 날씨로 라운딩하지 못하거나 식사를 이용하지 않으셔도 환불되지 않습니다.",
+      "태국 입국 전 온라인 입국신고서를 작성하셔야 합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 태국 카오야이 골프여행 3박5일 상품으로, 카빈부리CC에 딸린 리조트에 묵으며 하루 18~36홀씩 무제한으로 라운딩하는 전 일정 식사 포함 골프패키지입니다.",
+    "seoKeywords": [
+      "카오야이골프",
+      "카오야이골프여행",
+      "카빈부리CC",
+      "카빈부리골프",
+      "태국골프여행",
+      "부산출발"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-02",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 949000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 949000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 949000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 899000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 949000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 949000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 949000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 949000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 899000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 899000
+      }
+    ],
+    "price": "899,000원~",
+    "image": "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-1.jpg",
+    "courseImages": [
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-1.jpg",
+      "/images/thailand-khaoyai-kabinburi-tg-incheon/course-1.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-3.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-2.jpg",
+      "/images/thailand-khaoyai-kabinburi-tg-incheon/course-2.jpg",
+      "/images/thailand-khaoyai-kabinburi-tg-incheon/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-1.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-2.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-3.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-4.jpg"
+    ],
+    "images": [
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-1.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-1.jpg",
+      "/images/thailand-khaoyai-kabinburi-tg-incheon/course-1.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-2.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/course-3.jpg",
+      "/images/tours/thailand-khaoyai-kabinburi-resort-busan/hotel-3.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11"
+  },
+  {
+    "id": "japan-ibaraki-mana-2n3d-cheongju",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "도쿄",
+    "departure": "cheongju",
+    "badge": "청주출발 신규",
+    "title": "[청주출발] 일본 이바라키 골프여행 마나리조트 마나CC 2박3일 45홀 에어로케이 직항 999,000원부터",
+    "subtitle": "청주-이바라키 에어로케이 직항 · 마나CC 클럽하우스 마나리조트 호텔 · 마나CC 45홀 · 호텔 조식·클럽 중식 2회 · 호텔 석식 1회",
+    "nights": 2,
+    "days": 3,
+    "courses": 1,
+    "roundsIncluded": 2,
+    "holes": "45홀 (마나 27 · 마나 18)\n마나CC",
+    "minPeople": "2인부터 (2인 플레이 1인 1일 30,000원 추가)",
+    "period": "2027년 3월 4일(목)·16일(화) 출발 (2회)",
+    "hotel": "마나리조트 호텔 (마나 컨트리클럽 클럽하우스, 4성급, 2인 1실)",
+    "hotelDesc": "마나CC 클럽하우스 안에 있는 리조트 호텔로, 객실 욕실 통창으로 그린이 내려다보입니다. 라운드 후 대욕장과 노천탕에서 피로를 풀 수 있고, 식사는 카이세키 정식 수준의 호텔식입니다. 1인 1실은 1박 50,000원이 추가됩니다.",
+    "golfCourse": "마나CC (18홀, 총 45홀 라운드)",
+    "golfCourseDesc": "마나CC는 이바라키 히타치오미야의 18홀 파72(6,837야드) 구릉 코스로, 떡갈나무·벚나무 숲에 둘러싸여 있습니다. 아웃코스는 평탄하고 곧은 홀이 많고, 인코스는 길고 도그레그·연못이 많습니다.",
+    "productSummary": "청주공항에서 에어로케이 직항으로 이바라키에 가서 마나CC 안 리조트 호텔에 2박하며 마나CC를 45홀 라운딩하는 상품입니다.\n2027년 3월 4일(목) 999,000원, 3월 16일(화) 1,049,000원이며 첫날 석식을 빼고 식사가 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "청주 → 이바라키",
+        "desc": "청주국제공항 출발(에어로케이 RF384 16:10) → 이바라키공항 도착(18:05) → 미팅 후 호텔로 이동(약 50분) → 가는 길에 이온몰에 들러 저녁거리 개별 구매 → 체크인 후 휴식 [석식 불포함, 숙소: 마나리조트 호텔 2인 1실]"
+      },
+      {
+        "day": "2일차",
+        "label": "마나CC 27홀",
+        "desc": "호텔 조식 후 걸어서 골프장 이동 → 마나CC 18홀 + 9홀 서비스 → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "3일차",
+        "label": "마나CC 18홀 → 청주",
+        "desc": "호텔 조식 후 걸어서 골프장 이동 → 마나CC 18홀 → 15:00 공항행 버스 탑승(15:30 출발, 약 60분) → 이바라키공항 출발(에어로케이 RF383 19:10) → 청주국제공항 도착(21:35) 후 해산 [조식 호텔식 / 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "청주-이바라키 에어로케이 직항",
+      "마나CC 클럽하우스 리조트 호텔 · 걸어서 라운드",
+      "마나CC 45홀 (27홀 + 18홀)",
+      "2027년 3월 출발 2회 · 999,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어로케이, 유류할증료·세금 포함, 수하물 15kg)",
+      "왕복 공항 미팅·샌딩",
+      "마나리조트 호텔 (2인 1실)",
+      "호텔 조식·클럽 중식 2회 · 호텔 석식 1회",
+      "그린피 + 전동카트 (45홀)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "첫날 석식 (도착 시간이 늦어 이온몰에서 개별 구매)",
+      "1인 1실 1박 50,000원",
+      "2인 플레이 1인 1일 30,000원 (출발 15일 전까지 신청)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 3월 4일(목) 출발 999,000원, 3월 16일(화) 출발 1,049,000원(2026년 12월 11일 요금표 기준)입니다. 항공 요금이 1인 40만원을 넘으면 초과분만큼 요금이 오를 수 있습니다.",
+      "청주-이바라키 노선은 2027년 3월 운항 재개 예정입니다. 운항 날짜와 시간은 항공사 사정으로 바뀔 수 있어 예약 때 다시 확인해 드립니다.",
+      "마나CC 2인 플레이는 당일 신청이 안 되고 출발 15일 전까지 신청하며 1인 1일 30,000원이 추가됩니다. 3인 플레이는 추가 요금이 없습니다.",
+      "현지 사정으로 라운드를 못 하면 그린피는 환불되지만, 날씨 등 천재지변으로 못 하면 환불되지 않습니다.",
+      "실시간 항공 즉시 발권 조건이라 발권 후 취소하면 수수료가 생깁니다.",
+      "천재지변·기상 악화·항공사 사정 등 불가항력으로 일정이 바뀌어 생기는 추가 비용은 고객 부담입니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-04",
+        "price": 999000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1049000
+      }
+    ],
+    "price": "999,000원~",
+    "image": "/images/tokyo-ibaraki-2color/course-1.jpg",
+    "images": [
+      "/images/tokyo-ibaraki-2color/course-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/tokyo-ibaraki-2color/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tokyo-ibaraki-2color/course-1.jpg",
+      "/images/tokyo-ibaraki-2color/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-4.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11",
+    "seoIntro": "청주 출발 일본 이바라키 골프여행으로, 에어로케이 직항으로 이바라키에 가서 마나CC 안 리조트 호텔에 숙박하며 마나CC 45홀을 라운딩하는 2박3일 골프패키지입니다.",
+    "seoKeywords": [
+      "청주출발골프",
+      "청주출발골프여행",
+      "이바라키골프",
+      "마나CC",
+      "마나리조트",
+      "청주출발일본골프"
+    ],
+    "displayTitle": "마나리조트 마나CC 골프여행 2박3일"
+  },
+  {
+    "id": "japan-ibaraki-mana-3color-99hole-4n5d-cheongju",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "도쿄",
+    "departure": "cheongju",
+    "badge": "청주출발 신규",
+    "title": "[청주출발] 일본 이바라키 골프여행 마나리조트 마나·록힐·신세이잔소 3색 4박5일 99홀 에어로케이 직항 1,399,000원부터",
+    "subtitle": "청주-이바라키 에어로케이 직항 · 마나CC 클럽하우스 마나리조트 호텔 · 마나CC·록힐CC·신세이잔소CC 99홀 · 호텔 조식·클럽 중식 4회 · 호텔 석식 3회",
+    "nights": 4,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 4,
+    "holes": "99홀 (마나 27 · 록힐 27 · 신세이잔소 27 · 마나 18)\n마나CC · 록힐CC · 신세이잔소CC",
+    "minPeople": "2인부터 (2인 플레이 1인 1일 30,000원 추가)",
+    "period": "2027년 3월 9일(화)·16일(화) 출발 (2회)",
+    "hotel": "마나리조트 호텔 (마나 컨트리클럽 클럽하우스, 4성급, 2인 1실)",
+    "hotelDesc": "마나CC 클럽하우스 안에 있는 리조트 호텔로, 객실 욕실 통창으로 그린이 내려다보입니다. 라운드 후 대욕장과 노천탕에서 피로를 풀 수 있고, 식사는 카이세키 정식 수준의 호텔식입니다. 1인 1실은 1박 50,000원이 추가됩니다.",
+    "golfCourse": "마나CC · 록힐CC · 신세이잔소CC (3색, 99홀)",
+    "golfCourseDesc": "마나CC는 이바라키 히타치오미야의 18홀 파72(6,837야드) 구릉 코스로, 떡갈나무·벚나무 숲에 둘러싸여 있고 아웃코스는 평탄, 인코스는 길고 도그레그·연못이 많습니다. 록힐CC는 일본 남자 PGA 프로테스트가 열리는 36홀 명문으로, 연못이 많은 레이크 코스와 전장이 길고 페어웨이가 넓은 락 코스가 있습니다. 신세이잔소CC는 피트 다이가 설계한 18홀 파72(7,004야드) 코스로, 해발 약 350m 구릉에서 태평양이 보이는 링크스 느낌의 명문입니다.",
+    "productSummary": "청주공항에서 에어로케이 직항으로 이바라키에 가서 마나CC 안 리조트 호텔에 4박하며 마나CC·록힐CC·신세이잔소CC를 99홀 라운딩하는 상품입니다.\n2027년 3월 9일(화) 1,399,000원, 3월 16일(화) 1,449,000원이며 첫날 석식을 빼고 식사가 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "청주 → 이바라키",
+        "desc": "청주국제공항 출발(에어로케이 RF384 16:10) → 이바라키공항 도착(18:05) → 미팅 후 호텔로 이동(약 50분) → 가는 길에 이온몰에 들러 저녁거리 개별 구매 → 체크인 후 휴식 [석식 불포함, 숙소: 마나리조트 호텔 2인 1실]"
+      },
+      {
+        "day": "2일차",
+        "label": "마나CC 27홀",
+        "desc": "호텔 조식 후 걸어서 골프장 이동 → 마나CC 27홀 → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "3일차",
+        "label": "록힐CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동(약 10분) → 록힐CC 18홀 + 9홀 서비스 → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "4일차",
+        "label": "신세이잔소CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동(약 25분) → 신세이잔소CC 18홀 + 9홀 서비스 → 호텔 석식 후 휴식 [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "5일차",
+        "label": "마나CC 18홀 → 청주",
+        "desc": "호텔 조식 후 걸어서 골프장 이동 → 마나CC 18홀 → 15:00 공항행 버스 탑승(15:30 출발, 약 60분) → 이바라키공항 출발(에어로케이 RF383 19:10) → 청주국제공항 도착(21:35) 후 해산 [조식 호텔식 / 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "청주-이바라키 에어로케이 직항",
+      "마나CC 클럽하우스 리조트 호텔 숙박",
+      "마나CC·록힐CC·신세이잔소CC 3색 99홀",
+      "2027년 3월 화요일 출발 2회 · 1,399,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어로케이, 유류할증료·세금 포함, 수하물 15kg)",
+      "왕복 공항 미팅·샌딩",
+      "마나리조트 호텔 (2인 1실)",
+      "호텔 조식·클럽 중식 4회 · 호텔 석식 3회",
+      "그린피 + 전동카트 (99홀)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "첫날 석식 (도착 시간이 늦어 이온몰에서 개별 구매)",
+      "1인 1실 1박 50,000원",
+      "2인 플레이 1인 1일 30,000원 (출발 15일 전까지 신청)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 3월 9일(화) 출발 1,399,000원, 3월 16일(화) 출발 1,449,000원(2026년 12월 11일 요금표 기준)입니다. 항공 요금이 1인 40만원을 넘으면 초과분만큼 요금이 오를 수 있습니다.",
+      "청주-이바라키 노선은 2027년 3월 운항 재개 예정입니다. 운항 날짜와 시간은 항공사 사정으로 바뀔 수 있어 예약 때 다시 확인해 드립니다.",
+      "마나CC·록힐CC·신세이잔소CC 2인 플레이는 당일 신청이 안 되고 출발 15일 전까지 신청하며 1인 1일 30,000원이 추가됩니다. 3인 플레이는 추가 요금이 없습니다.",
+      "현지 사정으로 라운드를 못 하면 그린피는 환불되지만, 날씨 등 천재지변으로 못 하면 환불되지 않습니다.",
+      "실시간 항공 즉시 발권 조건이라 발권 후 취소하면 수수료가 생깁니다.",
+      "천재지변·기상 악화·항공사 사정 등 불가항력으로 일정이 바뀌어 생기는 추가 비용은 고객 부담입니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-09",
+        "price": 1399000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1449000
+      }
+    ],
+    "price": "1,399,000원~",
+    "image": "/images/tokyo-ibaraki-2color/course-4.jpg",
+    "images": [
+      "/images/tokyo-ibaraki-2color/course-4.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/courses-1106/rockhill-gc/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-ibaraki-2color/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tokyo-ibaraki-2color/course-1.jpg",
+      "/images/tokyo-ibaraki-2color/course-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/course-2.jpg",
+      "/images/courses-1106/rockhill-gc/course-2.jpg",
+      "/images/courses-1106/rockhill-gc/course-4.jpg",
+      "/images/courses-1106/rockhill-gc/course-1.jpg",
+      "/images/tokyo-ibaraki-2color/course-4.jpg",
+      "/images/tokyo-ibaraki-2color/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-1.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-2.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-3.jpg",
+      "/images/tokyo-mana-tsuchiura-incheon/hotel-4.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-11",
+    "seoIntro": "청주 출발 일본 이바라키 골프여행으로, 에어로케이 직항으로 이바라키에 가서 마나CC 안 리조트 호텔에 숙박하며 마나CC·록힐CC·신세이잔소CC 99홀을 라운딩하는 4박5일 골프패키지입니다.",
+    "seoKeywords": [
+      "청주출발골프",
+      "청주출발골프여행",
+      "이바라키골프",
+      "마나CC",
+      "록힐CC",
+      "신세이잔소CC",
+      "청주출발일본골프"
+    ],
+    "displayTitle": "마나리조트 마나·록힐·신세이잔소 3색 골프여행 4박5일 99홀"
   }
 ]
