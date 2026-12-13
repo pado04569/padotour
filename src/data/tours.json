@@ -206908,5 +206908,1174 @@
       "/images/tours/thailand-bangkok-watermill-golftel-5n7d-busan/course-3.jpg"
     ],
     "priceUpdatedDate": "2026-12-13"
+  },
+  {
+    "id": "japan-miyazaki-aiwa-charter-2n3d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 아이와 리조트 골프텔 올포함 2박3일 45홀 에어부산 전세기 3월 899,000원부터",
+    "displayTitle": "미야자키 아이와 골프텔 올포함 2박3일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 아이와 미야자키 리조트 (골프텔, 2인 1실) · 아이와 미야자키 골프클럽 27홀 + 18홀 · 2027년 3월 3일·5일·10일·12일 출발",
+    "nights": 2,
+    "days": 3,
+    "courses": 1,
+    "roundsIncluded": 2,
+    "holes": "45홀 (27홀 + 18홀)\n아이와 미야자키 골프클럽 2일차 27홀 · 3일차 18홀",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "1인 18홀당 40,000원 · 27홀당 50,000원 추가",
+      "3": "1인 18홀당 10,000원 · 27홀당 20,000원 추가"
+    },
+    "period": "2027년 3월 3일(수) · 5일(금) · 10일(수) · 12일(금) 출발 (에어부산 전세기)",
+    "hotel": "아이와 미야자키 리조트 (골프텔, 2인 1실)",
+    "hotelDesc": "아이와 미야자키 골프클럽과 호텔이 함께 있는 리조트형 골프텔에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후에는 호텔 대욕장에서 쉴 수 있습니다.\n조식·석식은 호텔식, 중식은 클럽식으로 전 일정 식사가 포함된 올포함 상품입니다.",
+    "golfCourse": "아이와 미야자키 골프클럽",
+    "golfCourseDesc": "아이와 미야자키 골프클럽은 호텔과 붙어 있는 리조트형 골프장으로, 넓고 평탄한 코스에서 편안하게 라운딩할 수 있습니다. 라운딩 날마다 27홀(마지막 날은 18홀)을 치는 일정입니다.\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 아이와 미야자키 리조트에 2박하며 아이와 미야자키 골프클럽 27홀 + 18홀을 라운딩하는 2박3일 상품입니다.\n2027년 3월 3일·5일·10일·12일 출발이며 출발일에 따라 899,000원~1,099,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(대욕장) [석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "2일차",
+        "label": "아이와 미야자키 골프클럽 27홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "3일차",
+        "label": "아이와 미야자키 골프클럽 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 아이와 미야자키 골프클럽 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 · 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "아이와 미야자키 골프클럽 27홀 + 18홀 · 45홀",
+      "아이와 미야자키 리조트 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·5일·10일·12일 출발 899,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "아이와 미야자키 리조트 (2인 1실)",
+      "호텔 조식 · 클럽 중식 · 호텔 석식 (전 일정 식사)",
+      "아이와 미야자키 골프클럽 27홀 + 18홀 그린피 + 카트비",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 2박3일 상품으로, 에어부산 전세기로 미야자키에 가서 아이와 미야자키 리조트에 머물며 아이와 미야자키 골프클럽 27홀 + 18홀을 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "아이와미야자키골프클럽",
+      "미야자키골프텔",
+      "올인클루시브골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 899000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 899000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1099000
+      }
+    ],
+    "price": "899,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-5.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-6.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-aiwa-charter-3n4d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 아이와 리조트 골프텔 올포함 3박4일 63~72홀 에어부산 전세기 2월 28일·3월 7일 출발 1,299,000원부터",
+    "displayTitle": "미야자키 아이와 골프텔 올포함 3박4일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 아이와 미야자키 리조트 (골프텔, 2인 1실) · 2/28 아이와 27+27+18홀 · 3/7 선샤인 또는 국제CC 18홀 + 아이와 27+18홀 · 2027년 2월 28일·3월 7일 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "2월 28일 출발: 72홀 (아이와 27홀 + 27홀 + 18홀)\n3월 7일 출발: 63홀 (선샤인CC 또는 국제CC 18홀 + 아이와 27홀 + 18홀)",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 2월 28일(일) · 3월 7일(일) 출발 (에어부산 전세기)",
+    "hotel": "아이와 미야자키 리조트 (골프텔, 2인 1실)",
+    "hotelDesc": "아이와 미야자키 골프클럽과 호텔이 함께 있는 리조트형 골프텔에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후에는 호텔 대욕장에서 쉴 수 있습니다.\n조식·석식은 호텔식, 중식은 클럽식으로 전 일정 식사가 포함된 올포함 상품입니다(2월 28일 출발은 첫날 석식이 현지식).",
+    "golfCourse": "아이와 미야자키 골프클럽 (3월 7일 출발은 선샤인CC 또는 국제CC 18홀 1회 포함)",
+    "golfCourseDesc": "아이와 미야자키 골프클럽은 호텔과 붙어 있는 리조트형 골프장으로, 넓고 평탄한 코스에서 편안하게 라운딩할 수 있습니다. 2월 28일 출발은 아이와에서 27홀·27홀·18홀, 3월 7일 출발은 선샤인CC 또는 국제CC 18홀 1회와 아이와 27홀·18홀을 칩니다(배정은 현지에서 정합니다).\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 아이와 미야자키 리조트에 3박하며 2/28 아이와 27+27+18홀 · 3/7 선샤인 또는 국제CC 18홀 + 아이와 27+18홀을 라운딩하는 3박4일 상품입니다.\n2027년 2월 28일·3월 7일 출발이며 1,299,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(대욕장) [석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "2일차",
+        "label": "아이와 미야자키 골프클럽 27홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "3일차",
+        "label": "아이와 미야자키 골프클럽 27홀 (3/7 출발은 1회가 선샤인CC 또는 국제CC 18홀)",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "4일차",
+        "label": "아이와 미야자키 골프클럽 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 아이와 미야자키 골프클럽 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 · 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "2월 28일 출발 아이와 72홀 · 3월 7일 출발 2색 63홀",
+      "아이와 미야자키 리조트 2인 1실",
+      "2인부터 출발 확정",
+      "2월 28일·3월 7일 출발 1,299,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "아이와 미야자키 리조트 (2인 1실)",
+      "호텔 조식 · 클럽 중식 · 호텔 석식 (전 일정 식사)",
+      "2월 28일 출발: 아이와 미야자키 골프클럽 27홀 + 27홀 + 18홀 그린피 + 카트비",
+      "3월 7일 출발: 선샤인CC 또는 국제CC 18홀 + 아이와CC 27홀 + 18홀 그린피 + 카트비",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "3월 7일 출발은 3번의 라운딩 중 1번이 선샤인CC 또는 국제CC 18홀로 진행됩니다(골프장 배정은 현지에서 정합니다).",
+      "2월 28일 출발은 첫날 석식이 호텔식 대신 현지식으로 진행되며, 첫날 이동 경로는 예약 때 다시 안내드립니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 3박4일 상품으로, 에어부산 전세기로 미야자키에 가서 아이와 미야자키 리조트에 머물며 2/28 아이와 27+27+18홀 · 3/7 선샤인 또는 국제CC 18홀 + 아이와 27+18홀을 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "아이와미야자키골프클럽",
+      "미야자키골프텔",
+      "올인클루시브골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-02-28",
+        "price": 1299000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1299000
+      }
+    ],
+    "price": "1,299,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-5.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-6.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-aiwa-charter-4n5d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 아이와 리조트 골프텔 올포함 4박5일 99홀 에어부산 전세기 3월 1,899,000원부터",
+    "displayTitle": "미야자키 아이와 골프텔 올포함 4박5일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 아이와 미야자키 리조트 (골프텔, 2인 1실) · 아이와 미야자키 골프클럽 27홀 x 3일 + 18홀 · 2027년 3월 3일·10일 출발",
+    "nights": 4,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 4,
+    "holes": "99홀 (27홀 x 3일 + 18홀, 일정표 기준)\n아이와 미야자키 골프클럽 2~4일차 27홀 · 5일차 18홀",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 3월 3일(수) · 10일(수) 출발 (에어부산 전세기)",
+    "hotel": "아이와 미야자키 리조트 (골프텔, 2인 1실)",
+    "hotelDesc": "아이와 미야자키 골프클럽과 호텔이 함께 있는 리조트형 골프텔에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후에는 호텔 대욕장에서 쉴 수 있습니다.\n조식·석식은 호텔식, 중식은 클럽식으로 전 일정 식사가 포함된 올포함 상품입니다.",
+    "golfCourse": "아이와 미야자키 골프클럽",
+    "golfCourseDesc": "아이와 미야자키 골프클럽은 호텔과 붙어 있는 리조트형 골프장으로, 넓고 평탄한 코스에서 편안하게 라운딩할 수 있습니다. 라운딩 날마다 27홀(마지막 날은 18홀)을 치는 일정입니다.\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 아이와 미야자키 리조트에 4박하며 아이와 미야자키 골프클럽 27홀 x 3일 + 18홀을 라운딩하는 4박5일 상품입니다.\n2027년 3월 3일·10일 출발이며 1,899,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(대욕장) [석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "2일차",
+        "label": "아이와 미야자키 골프클럽 27홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "3일차",
+        "label": "아이와 미야자키 골프클럽 27홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "4일차",
+        "label": "아이와 미야자키 골프클럽 27홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 27홀 라운딩 → 호텔 이동, 석식 후 휴식(대욕장) [조식 호텔식 · 중식 클럽식 · 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "5일차",
+        "label": "아이와 미야자키 골프클럽 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 아이와 미야자키 골프클럽 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 · 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "아이와 미야자키 골프클럽 27홀×3일 + 마지막 날 18홀 (총 99홀)",
+      "아이와 미야자키 리조트 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·10일 출발 1,899,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "아이와 미야자키 리조트 (2인 1실)",
+      "호텔 조식 · 클럽 중식 · 호텔 석식 (전 일정 식사)",
+      "일정상 아이와 미야자키 골프클럽 그린피 + 카트비 (27홀 x 3일 + 18홀)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 4박5일 상품으로, 에어부산 전세기로 미야자키에 가서 아이와 미야자키 리조트에 머물며 아이와 미야자키 골프클럽 27홀 x 3일 + 18홀을 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "아이와미야자키골프클럽",
+      "미야자키골프텔",
+      "올인클루시브골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 1899000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1899000
+      }
+    ],
+    "price": "1,899,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-5.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-6.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-dormyinn-onsen-charter-2n3d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시내 온천호텔 도미인 명문CC 2박3일 36홀 에어부산 전세기 3월 1,099,000원부터",
+    "displayTitle": "미야자키 시내 온천호텔 2박3일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 도미인 미야자키 또는 동급 (온천, 2인 1실) · 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 2회 · 2027년 3월 3일·5일·10일·12일 출발",
+    "nights": 2,
+    "days": 3,
+    "courses": 2,
+    "roundsIncluded": 2,
+    "holes": "36홀 (18홀 x 2회)\n선샤인·레이크사이드·하이비스카스CC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "1인 18홀당 40,000원 추가",
+      "3": "1인 18홀당 20,000원 추가"
+    },
+    "period": "2027년 3월 3일(수) · 5일(금) · 10일(수) · 12일(금) 출발 (에어부산 전세기)",
+    "hotel": "도미인 미야자키 또는 동급 (온천, 2인 1실)",
+    "hotelDesc": "미야자키 시내 중심의 온천 호텔인 도미인 미야자키(또는 동급)에 2인 1실로 묵습니다. 라운딩을 마치고 호텔 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않아, 저녁에는 시내에서 자유롭게 식사할 수 있습니다.",
+    "golfCourse": "미야자키 선샤인CC · 레이크사이드CC · 하이비스카스CC 또는 동급",
+    "golfCourseDesc": "미야자키 선샤인CC·레이크사이드CC·하이비스카스CC 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩합니다.\n선샤인CC는 울창한 소나무 숲과 자연 지형을 살린 코스, 레이크사이드CC는 호수와 어우러진 경관의 코스, 하이비스카스CC는 야자수와 이국적인 풍경의 리조트 코스입니다.\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 도미인 미야자키 또는 동급에 2박하며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 2회를 라운딩하는 2박3일 상품입니다.\n2027년 3월 3일·5일·10일·12일 출발이며 출발일에 따라 1,099,000원~1,299,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 라운딩 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "선샤인·레이크사이드·하이비스카스CC 중 18홀 x 2회 · 36홀",
+      "도미인 미야자키 또는 동급 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·5일·10일·12일 출발 1,099,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "도미인 미야자키 또는 동급 (2인 1실)",
+      "호텔 조식",
+      "선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 x 2회 그린피 + 카트비",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "숙소는 도미인 미야자키 또는 동급 호텔로 배정됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 2박3일 상품으로, 에어부산 전세기로 미야자키에 가서 도미인 미야자키 또는 동급에 머물며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 2회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "미야자키선샤인CC",
+      "미야자키레이크사이드",
+      "미야자키온천골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1299000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1299000
+      }
+    ],
+    "price": "1,099,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/miyazaki-lakeside-gc/course-1.jpg",
+    "images": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-2.jpg",
+      "/images/miyazaki-sunshine-cc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-4.jpg",
+      "/images/miyazaki-sunshine-cc/course-5.jpg",
+      "/images/miyazaki-sunshine-cc/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-5.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-dormyinn-onsen-charter-3n4d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시내 온천호텔 도미인 명문CC 3박4일 54홀 에어부산 전세기 2월 28일·3월 7일 출발 1,499,000원부터",
+    "displayTitle": "미야자키 시내 온천호텔 3박4일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 도미인 미야자키 또는 동급 (온천, 2인 1실) · 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 3회 · 2027년 2월 28일·3월 7일 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n선샤인·레이크사이드·하이비스카스CC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 2월 28일(일) · 3월 7일(일) 출발 (에어부산 전세기)",
+    "hotel": "도미인 미야자키 또는 동급 (온천, 2인 1실)",
+    "hotelDesc": "미야자키 시내 중심의 온천 호텔인 도미인 미야자키(또는 동급)에 2인 1실로 묵습니다. 라운딩을 마치고 호텔 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않아, 저녁에는 시내에서 자유롭게 식사할 수 있습니다.",
+    "golfCourse": "미야자키 선샤인CC · 레이크사이드CC · 하이비스카스CC 또는 동급",
+    "golfCourseDesc": "미야자키 선샤인CC·레이크사이드CC·하이비스카스CC 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩합니다.\n선샤인CC는 울창한 소나무 숲과 자연 지형을 살린 코스, 레이크사이드CC는 호수와 어우러진 경관의 코스, 하이비스카스CC는 야자수와 이국적인 풍경의 리조트 코스입니다.\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 도미인 미야자키 또는 동급에 3박하며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 3회를 라운딩하는 3박4일 상품입니다.\n2027년 2월 28일·3월 7일 출발이며 1,499,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "3일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "4일차",
+        "label": "18홀 라운딩 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "선샤인·레이크사이드·하이비스카스CC 중 18홀 x 3회 · 54홀",
+      "도미인 미야자키 또는 동급 2인 1실",
+      "2인부터 출발 확정",
+      "2월 28일·3월 7일 출발 1,499,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "도미인 미야자키 또는 동급 (2인 1실)",
+      "호텔 조식",
+      "선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 x 3회 그린피 + 카트비",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "숙소는 도미인 미야자키 또는 동급 호텔로 배정됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 3박4일 상품으로, 에어부산 전세기로 미야자키에 가서 도미인 미야자키 또는 동급에 머물며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 3회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "미야자키선샤인CC",
+      "미야자키레이크사이드",
+      "미야자키온천골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-02-28",
+        "price": 1499000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1499000
+      }
+    ],
+    "price": "1,499,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/miyazaki-lakeside-gc/course-1.jpg",
+    "images": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-2.jpg",
+      "/images/miyazaki-sunshine-cc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-4.jpg",
+      "/images/miyazaki-sunshine-cc/course-5.jpg",
+      "/images/miyazaki-sunshine-cc/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-5.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-dormyinn-onsen-charter-4n5d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시내 온천호텔 도미인 명문CC 4박5일 72홀 에어부산 전세기 3월 2,099,000원부터",
+    "displayTitle": "미야자키 시내 온천호텔 4박5일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 도미인 미야자키 또는 동급 (온천, 2인 1실) · 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 4회 · 2027년 3월 3일·10일 출발",
+    "nights": 4,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 4,
+    "holes": "72홀 (18홀 x 4회)\n선샤인·레이크사이드·하이비스카스CC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 3월 3일(수) · 10일(수) 출발 (에어부산 전세기)",
+    "hotel": "도미인 미야자키 또는 동급 (온천, 2인 1실)",
+    "hotelDesc": "미야자키 시내 중심의 온천 호텔인 도미인 미야자키(또는 동급)에 2인 1실로 묵습니다. 라운딩을 마치고 호텔 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않아, 저녁에는 시내에서 자유롭게 식사할 수 있습니다.",
+    "golfCourse": "미야자키 선샤인CC · 레이크사이드CC · 하이비스카스CC 또는 동급",
+    "golfCourseDesc": "미야자키 선샤인CC·레이크사이드CC·하이비스카스CC 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩합니다.\n선샤인CC는 울창한 소나무 숲과 자연 지형을 살린 코스, 레이크사이드CC는 호수와 어우러진 경관의 코스, 하이비스카스CC는 야자수와 이국적인 풍경의 리조트 코스입니다.\n노캐디 셀프 플레이이며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 도미인 미야자키 또는 동급에 4박하며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 4회를 라운딩하는 4박5일 상품입니다.\n2027년 3월 3일·10일 출발이며 2,099,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "3일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "4일차",
+        "label": "선샤인 · 레이크사이드 · 하이비스카스CC 중 18홀",
+        "desc": "호텔 조식 후 송영 차량으로 골프장 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 도미인 미야자키 또는 동급]"
+      },
+      {
+        "day": "5일차",
+        "label": "18홀 라운딩 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "선샤인·레이크사이드·하이비스카스CC 중 18홀 x 4회 · 72홀",
+      "도미인 미야자키 또는 동급 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·10일 출발 2,099,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "도미인 미야자키 또는 동급 (2인 1실)",
+      "호텔 조식",
+      "선샤인/레이크사이드/하이비스카스CC 또는 동급 18홀 x 4회 그린피 + 카트비",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "숙소는 도미인 미야자키 또는 동급 호텔로 배정됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 4박5일 상품으로, 에어부산 전세기로 미야자키에 가서 도미인 미야자키 또는 동급에 머물며 선샤인·레이크사이드·하이비스카스CC 또는 동급 18홀 x 4회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "미야자키선샤인CC",
+      "미야자키레이크사이드",
+      "미야자키온천골프",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 2099000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 2099000
+      }
+    ],
+    "price": "2,099,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/miyazaki-lakeside-gc/course-1.jpg",
+    "images": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/miyazaki-lakeside-gc/course-1.jpg",
+      "/images/miyazaki-lakeside-gc/course-2.jpg",
+      "/images/miyazaki-lakeside-gc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-2.jpg",
+      "/images/miyazaki-sunshine-cc/course-3.jpg",
+      "/images/miyazaki-sunshine-cc/course-4.jpg",
+      "/images/miyazaki-sunshine-cc/course-5.jpg",
+      "/images/miyazaki-sunshine-cc/course-1.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-dormyinn-charter-busan/hotel-5.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-phoenix-tomwatson-charter-2n3d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시가이아 피닉스CC·톰왓슨GC 2박3일 36홀 에어부산 전세기 3월 1,399,000원부터",
+    "displayTitle": "미야자키 피닉스·톰왓슨 2박3일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 피닉스 시가이아 오션타워 (2인 1실) · 피닉스CC·톰왓슨GC 또는 동급 18홀 x 2회 · 2027년 3월 3일·5일·10일·12일 출발",
+    "nights": 2,
+    "days": 3,
+    "courses": 2,
+    "roundsIncluded": 2,
+    "holes": "36홀 (18홀 x 2회)\n시가이아 피닉스CC · 톰왓슨GC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "1인 18홀당 피닉스CC 60,000원 · 톰왓슨GC 40,000원 추가",
+      "3": "1인 18홀당 피닉스CC 30,000원 · 톰왓슨GC 20,000원 추가"
+    },
+    "period": "2027년 3월 3일(수) · 5일(금) · 10일(수) · 12일(금) 출발 (에어부산 전세기)",
+    "hotel": "피닉스 시가이아 오션타워 (2인 1실)",
+    "hotelDesc": "피닉스CC·톰왓슨GC와 같은 시가이아 리조트 안의 오션타워에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않습니다.",
+    "golfCourse": "피닉스CC · 톰왓슨GC (시가이아 리조트, 또는 동급)",
+    "golfCourseDesc": "피닉스CC는 던롭 피닉스 토너먼트가 열리는 일본의 대표 챔피언십 코스로, 흑송림과 해안 풍경이 어우러집니다. 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.\n톰왓슨GC는 톰 왓슨의 이름을 건 전략형 코스로, 자연 지형을 살린 다이내믹한 레이아웃이 특징입니다. 노캐디 셀프 플레이입니다.\n두 코스 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩하며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 피닉스 시가이아 오션타워에 2박하며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 2회를 라운딩하는 2박3일 상품입니다.\n2027년 3월 3일·5일·10일·12일 출발이며 출발일에 따라 1,399,000원~1,799,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "2일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "3일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "피닉스CC·톰왓슨GC 또는 동급 18홀 x 2회 · 36홀",
+      "피닉스 시가이아 오션타워 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·5일·10일·12일 출발 1,399,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "피닉스 시가이아 오션타워 (2인 1실)",
+      "호텔 조식",
+      "시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 x 2회 그린피 + 카트비",
+      "피닉스CC 캐디 (워킹 플레이)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "톰왓슨GC 캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "피닉스CC는 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 2박3일 상품으로, 에어부산 전세기로 미야자키에 가서 피닉스 시가이아 오션타워에 머물며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 2회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "피닉스CC",
+      "톰왓슨GC",
+      "시가이아골프",
+      "피닉스시가이아",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 1399000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1799000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1399000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1599000
+      }
+    ],
+    "price": "1,399,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-5.jpg"
+    ]
+  },
+  {
+    "id": "japan-miyazaki-phoenix-tomwatson-charter-3n4d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시가이아 피닉스CC·톰왓슨GC 3박4일 54홀 에어부산 전세기 3월 7일 출발 1,899,000원부터",
+    "displayTitle": "미야자키 피닉스·톰왓슨 3박4일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 피닉스 시가이아 오션타워 (2인 1실) · 피닉스CC·톰왓슨GC 또는 동급 18홀 x 3회 · 2027년 3월 7일 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n시가이아 피닉스CC · 톰왓슨GC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 3월 7일(일) 출발 (에어부산 전세기)",
+    "hotel": "피닉스 시가이아 오션타워 (2인 1실)",
+    "hotelDesc": "피닉스CC·톰왓슨GC와 같은 시가이아 리조트 안의 오션타워에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않습니다.",
+    "golfCourse": "피닉스CC · 톰왓슨GC (시가이아 리조트, 또는 동급)",
+    "golfCourseDesc": "피닉스CC는 던롭 피닉스 토너먼트가 열리는 일본의 대표 챔피언십 코스로, 흑송림과 해안 풍경이 어우러집니다. 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.\n톰왓슨GC는 톰 왓슨의 이름을 건 전략형 코스로, 자연 지형을 살린 다이내믹한 레이아웃이 특징입니다. 노캐디 셀프 플레이입니다.\n두 코스 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩하며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 피닉스 시가이아 오션타워에 3박하며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 3회를 라운딩하는 3박4일 상품입니다.\n2027년 3월 7일 출발이며 1,899,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "2일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "3일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "4일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "피닉스CC·톰왓슨GC 또는 동급 18홀 x 3회 · 54홀",
+      "피닉스 시가이아 오션타워 2인 1실",
+      "2인부터 출발 확정",
+      "3월 7일 출발 1,899,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "피닉스 시가이아 오션타워 (2인 1실)",
+      "호텔 조식",
+      "시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 x 3회 그린피 + 카트비",
+      "피닉스CC 캐디 (워킹 플레이)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "톰왓슨GC 캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "피닉스CC는 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 3박4일 상품으로, 에어부산 전세기로 미야자키에 가서 피닉스 시가이아 오션타워에 머물며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 3회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "피닉스CC",
+      "톰왓슨GC",
+      "시가이아골프",
+      "피닉스시가이아",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-07",
+        "price": 1899000
+      }
+    ],
+    "price": "1,899,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-5.jpg"
+    ],
+    "closedDates": [
+      {
+        "date": "2027-02-28",
+        "status": "마감"
+      }
+    ]
+  },
+  {
+    "id": "japan-miyazaki-phoenix-tomwatson-charter-4n5d-busan",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "busan",
+    "badge": "부산출발 신규",
+    "title": "[부산출발] 일본 미야자키 골프여행 시가이아 피닉스CC·톰왓슨GC 4박5일 72홀 에어부산 전세기 3월 2,499,000원부터",
+    "displayTitle": "미야자키 피닉스·톰왓슨 4박5일 전세기",
+    "subtitle": "에어부산 전세기 김해-미야자키 직항 · 피닉스 시가이아 오션타워 (2인 1실) · 피닉스CC·톰왓슨GC 또는 동급 18홀 x 4회 · 2027년 3월 3일·10일 출발",
+    "nights": 4,
+    "days": 5,
+    "courses": 2,
+    "roundsIncluded": 4,
+    "holes": "72홀 (18홀 x 4회)\n시가이아 피닉스CC · 톰왓슨GC 또는 동급 중 배정",
+    "minPeople": "2인부터 출발 확정",
+    "peopleSurcharge": {
+      "2": "2인 플레이 추가요금 별도 문의",
+      "3": "3인 플레이 추가요금 별도 문의"
+    },
+    "period": "2027년 3월 3일(수) · 10일(수) 출발 (에어부산 전세기)",
+    "hotel": "피닉스 시가이아 오션타워 (2인 1실)",
+    "hotelDesc": "피닉스CC·톰왓슨GC와 같은 시가이아 리조트 안의 오션타워에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후 온천에서 쉴 수 있습니다.\n조식은 호텔식이고 중식·석식은 포함되지 않습니다.",
+    "golfCourse": "피닉스CC · 톰왓슨GC (시가이아 리조트, 또는 동급)",
+    "golfCourseDesc": "피닉스CC는 던롭 피닉스 토너먼트가 열리는 일본의 대표 챔피언십 코스로, 흑송림과 해안 풍경이 어우러집니다. 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.\n톰왓슨GC는 톰 왓슨의 이름을 건 전략형 코스로, 자연 지형을 살린 다이내믹한 레이아웃이 특징입니다. 노캐디 셀프 플레이입니다.\n두 코스 또는 동급 골프장 중 배정된 곳에서 18홀씩 라운딩하며, 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "에어부산 전세기로 김해에서 미야자키에 바로 가서 피닉스 시가이아 오션타워에 4박하며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 4회를 라운딩하는 4박5일 상품입니다.\n2027년 3월 3일·10일 출발이며 2,499,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 미야자키",
+        "desc": "김해국제공항 출발(에어부산 전세기 BX9745, 15:55) → 미야자키 국제공항 도착(17:00) → 기사 미팅 후 호텔 이동 → 호텔 체크인 후 휴식(온천) [석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "2일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "3일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "4일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 호텔 이동, 개별 석식 후 휴식(온천) [조식 호텔식 / 중식·석식 불포함] [숙소: 피닉스 시가이아 오션타워]"
+      },
+      {
+        "day": "5일차",
+        "label": "피닉스CC 또는 톰왓슨GC 18홀 → 부산",
+        "desc": "호텔 조식 후 체크아웃, 골프장으로 이동 → 시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 라운딩 → 기사 미팅 후 공항 이동 → 미야자키 국제공항 출발(BX9735, 18:30) → 김해국제공항 도착(19:40) [조식 호텔식 / 중식 불포함]"
+      }
+    ],
+    "highlights": [
+      "에어부산 전세기 김해-미야자키 직항 · 수하물 23kg",
+      "피닉스CC·톰왓슨GC 또는 동급 18홀 x 4회 · 72홀",
+      "피닉스 시가이아 오션타워 2인 1실",
+      "2인부터 출발 확정",
+      "3월 3일·10일 출발 2,499,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (에어부산 전세기 김해-미야자키 직항, 유류할증료·TAX 포함)",
+      "위탁 수하물 23kg",
+      "피닉스 시가이아 오션타워 (2인 1실)",
+      "호텔 조식",
+      "시가이아 피닉스CC/톰왓슨GC 또는 동급 18홀 x 4회 그린피 + 카트비",
+      "피닉스CC 캐디 (워킹 플레이)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "톰왓슨GC 캐디피 (노캐디 셀프 플레이)",
+      "전 일정 중식·석식",
+      "송영비 1인 50,000원 (사전 결제)",
+      "싱글룸 차지 (날짜별로 달라 별도 문의)",
+      "기타 개인경비·렌탈비용"
+    ],
+    "cancelPolicy": [
+      "피닉스CC는 캐디가 포함되며 걸으면서 치는 워킹 플레이로 진행됩니다.",
+      "최소 2명부터 출발이 확정됩니다.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "비나 기상 악화 등으로 라운딩을 못 하게 되면 현지 취소 규정을 따릅니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않으며, 따로 단독 송영은 제공되지 않습니다.",
+      "정부 운항 허가 조건으로 진행하는 미야자키 직항 전세기로, 허가 조건에 따라 항공 스케줄과 취항 시기가 바뀔 수 있습니다.",
+      "상기 일정은 현지 사정 및 항공사 사정에 따라 다소 바뀔 수 있습니다."
+    ],
+    "seoIntro": "부산 출발 미야자키 골프여행 4박5일 상품으로, 에어부산 전세기로 미야자키에 가서 피닉스 시가이아 오션타워에 머물며 피닉스CC·톰왓슨GC 또는 동급 18홀 x 4회를 라운딩하는 2027년 봄 한정 패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "피닉스CC",
+      "톰왓슨GC",
+      "시가이아골프",
+      "피닉스시가이아",
+      "부산출발",
+      "에어부산전세기"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-03",
+        "price": 2499000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 2499000
+      }
+    ],
+    "price": "2,499,000원~",
+    "priceUpdatedDate": "2026-12-13",
+    "image": "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-5.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/course-6.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-phoenix-charter-busan/hotel-5.jpg"
+    ]
   }
 ]
