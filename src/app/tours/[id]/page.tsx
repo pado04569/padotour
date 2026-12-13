@@ -401,7 +401,8 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
             {tour.subtitle && <p className="text-[15px] text-slate-600 mt-2 break-keep">{tour.subtitle}</p>}
             <ul className="flex flex-wrap gap-2 mt-3.5" aria-label="상품 기본 정보">
               {[
-                { icon: <IconPlaneTakeoff className="w-4 h-4" />, text: depLabel },
+                // 출발지 칩을 누르면 그 출발지 상품 목록으로 간다 — 테두리 때문에 버튼처럼 보여 휴대폰에서 여러 번 눌렸다 (클래리티 11/27 마나도·12/10 클락 레이크우드 6회·12/13 가모 2회)
+                { icon: <IconPlaneTakeoff className="w-4 h-4" />, text: depLabel, ...(dep ? { href: `/tours?departure=${dep}`, label: "상품 목록 보기" } : {}) },
                 { icon: <IconMoon className="w-4 h-4" />, text: tierNightsText ?? stayText(tour.nights, tour.days, " ") },
                 { icon: <IconFlag className="w-4 h-4" />, text: String(tour.roundsIncluded).includes("무제한") ? "무제한 라운드" : holesShortTop },
                 // 본문 핵심 정보 4칸을 없애고 칩으로 합쳤다 (사장님 확정 '나', 2026-10-25)

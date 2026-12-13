@@ -127,7 +127,12 @@ export default function Footer({ departure }: FooterProps) {
               <div className="text-[15px] text-slate-300 mt-3 leading-relaxed">
                 <p>평일 09:00~18:00</p>
                 <p>토요일 09:00~14:00</p>
-                <p>일요일·공휴일 카카오톡 문의</p>
+                {/* 글자만 있던 줄을 카카오톡 상담으로 연결 — 휴대폰에서 눌렀는데 반응이 없었다 (클래리티 12/13 샤먼 3색) */}
+                <p>
+                  <a href={KAKAO_CHAT} target="_blank" rel="noopener noreferrer" aria-label="일요일·공휴일 카카오톡 문의 — 카카오톡 상담 새 창으로 열기" className="inline-block py-2 -my-2 underline decoration-slate-400 underline-offset-4 hover:text-white">
+                    일요일·공휴일 카카오톡 문의
+                  </a>
+                </p>
               </div>
             </div>
 
