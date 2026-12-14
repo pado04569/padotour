@@ -138318,10 +138318,6 @@
         "price": 1550000
       },
       {
-        "date": "2027-01-19",
-        "price": 1550000
-      },
-      {
         "date": "2027-01-28",
         "price": 1890000
       },
@@ -138413,6 +138409,10 @@
       "/images/kagoshima-shiroyama-incheon/hotel-3.jpg"
     ],
     "closedDates": [
+      {
+        "date": "2027-01-19",
+        "status": "마감"
+      },
       {
         "date": "2027-01-20",
         "status": "마감"
