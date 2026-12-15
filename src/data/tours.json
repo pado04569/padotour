@@ -209098,5 +209098,249 @@
       "/images/tours/japan-osaka-shirahama-3color-busan-2n3d/sight-2.jpg"
     ],
     "priceUpdatedDate": "2026-12-14"
+  },
+  {
+    "id": "malaysia-kota-holidayinn-3color-7c-incheon",
+    "country": "말레이시아",
+    "countryCode": "malaysia",
+    "region": "코타키나발루",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2026-12-15",
+    "title": "[인천출발] 말레이시아 코타키나발루 골프여행 홀리데이인 시내 3색 사바·가람부나이·수트라하버CC 3박5일 54홀 제주항공 1월 특가 1,590,000원부터",
+    "displayTitle": "코타키나발루 홀리데이인 시내 3색 골프여행 3박5일",
+    "subtitle": "제주항공 인천-코타키나발루 직항 · 시내 홀리데이인 익스프레스(4성급, 2인 1실) · 사바·가람부나이·수트라하버 18홀씩 · 호텔 써차지 포함 · 2027년 1월 매일 출발 · 2인부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)",
+    "minPeople": "2인부터 (2인 플레이 가능)",
+    "period": "2027년 1월 1일 ~ 1월 31일 (매일 출발)",
+    "hotel": "홀리데이 인 익스프레스 코타키나발루 시티센터 (4성급, 스탠다드 2인 1실)",
+    "hotelDesc": "코타키나발루 시내 중심의 홀리데이 인 익스프레스(4성급)에 스탠다드 2인 1실로 묵습니다. 공항에서 차로 약 15분이고 앳킨슨 시계탑·센트럴 마켓이 걸어서 갈 거리에 있습니다. 조식은 호텔식이며 호텔 써차지가 포함돼 있습니다.",
+    "golfCourse": "사바CC · 가람부나이CC · 수트라하버CC (각 18홀 1회)",
+    "golfCourseDesc": "사바CC(1부 18홀, 캐디 의무)·가람부나이CC·수트라하버CC를 하루 18홀씩 1회 라운딩하며 그린피와 카트비(2인 1카트)가 포함됩니다. 사바CC 캐디피(2인 1캐디)도 포함이고, 사바CC는 주말에는 3인 이상부터 라운딩할 수 있습니다. 라운드 순서는 현지 사정에 따라 바뀔 수 있습니다.",
+    "productSummary": "제주항공 직항으로 코타키나발루에 가서 시내 홀리데이 인 익스프레스에 3박하며 사바·가람부나이·수트라하버CC를 18홀씩 54홀 라운딩하는 1월 특가 상품입니다.\n그린피·카트비, 사바CC 캐디피, 호텔 써차지, 조식이 포함되고 2인부터 출발·2인 플레이가 가능합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 코타키나발루",
+        "desc": "(전용차량) 인천국제공항 출발(제주항공 7C2605, 19:50) → 코타키나발루국제공항 도착(00:30, 다음 날) → 가이드 미팅 후 호텔 이동(약 15분) → 체크인 [식사 불포함] [호텔: 홀리데이인 호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "사바CC 18홀",
+        "desc": "(전용차량) 호텔 조식 후 골프장 이동 → 사바CC 1부 18홀 라운드(캐디 의무, 주말은 3인 이상부터) → 라운드 후 자유 일정 [조식 호텔식 / 중식·석식 불포함] [호텔: 홀리데이인 호텔]"
+      },
+      {
+        "day": "3일차",
+        "label": "가람부나이CC 18홀",
+        "desc": "(전용차량) 호텔 조식 후 골프장 이동 → 가람부나이CC 18홀 라운드 → 라운드 후 자유 일정 [조식 호텔식 / 중식·석식 불포함] [호텔: 홀리데이인 호텔]"
+      },
+      {
+        "day": "4일차",
+        "label": "수트라하버CC 18홀 → 공항",
+        "desc": "(전용차량) 호텔 조식 후 골프장 이동 → 수트라하버CC 18홀 라운드(주말·현지 공휴일 추가금) → 시내로 이동해 자유 시간 → 공항 이동 차량 탑승 후 체크인 [조식 호텔식 / 중식·석식 불포함] (라운드 순서는 바뀔 수 있습니다)"
+      },
+      {
+        "day": "5일차",
+        "label": "코타키나발루 → 인천",
+        "desc": "코타키나발루국제공항 출발(7C2606, 01:30) → 인천국제공항 도착(07:40)"
+      }
+    ],
+    "highlights": [
+      "제주항공 인천-코타키나발루 직항 · 수하물 20kg(블럭석 마감 시 15kg)",
+      "시내 홀리데이 인 익스프레스(4성급) · 호텔 써차지 포함",
+      "사바·가람부나이·수트라하버 3색 54홀",
+      "1월 매일 출발 1,590,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공료 (제주항공, 수하물 20kg · 블럭석 마감 시 15kg)",
+      "홀리데이 인 익스프레스 스탠다드 2인 1실 (3박)",
+      "호텔 써차지",
+      "일정표상 포함 식사 (호텔 조식)",
+      "18홀 그린피 + 카트비 (2인 1카트, 3회)",
+      "사바CC 캐디피 (2인 1캐디 18홀 1회, 캐디 의무)",
+      "골프장 보험",
+      "관광세 (10링깃/룸/박)",
+      "한국인 및 현지인 안내 가이드",
+      "여행자보험"
+    ],
+    "excludes": [
+      "공항 미팅·샌딩비 및 핸드링 차지 1인 $50",
+      "일정표상 불포함 식사 (중식·석식)",
+      "사바CC 캐디팁 (플레이어 1인당 $10~)",
+      "수트라하버 라운드일이 현지 공휴일이면 18홀 1인 40,000원 추가",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 한정 특가이며 선발권 항공 블럭 좌석 기준 요금입니다. 블럭석이 마감되면 수하물이 15kg으로 바뀔 수 있습니다.",
+      "1/1(금)은 현지 공휴일이라 주말 요금이 적용됩니다(1/1 1,690,000원, 1/2 1,650,000원).",
+      "성수기 컷오프는 출발 31일 전이며, 항공은 취소 시 별도 수수료가 붙습니다.",
+      "라운드 순서는 현지 사정에 따라 임의로 바뀔 수 있습니다. 사바CC는 캐디 의무이며 주말은 3인 이상부터 가능합니다.",
+      "말레이시아 디지털 입국카드(MDAC)를 출발 3일 이내에 등록해야 하며, 여권은 출발일 기준 6개월 이상 남아 있어야 합니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-01",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1650000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-04",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1590000
+      }
+    ],
+    "price": "1,590,000원~",
+    "image": "/images/sutera-harbour-cc/course-1.jpg",
+    "images": [
+      "/images/sutera-harbour-cc/course-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/hotel-1.jpg",
+      "/images/malaysia-kota/course-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/course-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/hotel-3.jpg",
+      "/images/malaysia-kota-city-multi-meridien-busan/sabah-1.jpg"
+    ],
+    "courseImages": [
+      "/images/sutera-harbour-cc/course-1.jpg",
+      "/images/sutera-harbour-cc/course-2.jpg",
+      "/images/malaysia-kota/course-1.jpg",
+      "/images/malaysia-kota/course-2.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/course-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/course-2.jpg",
+      "/images/malaysia-kota-city-multi-meridien-busan/sabah-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/sabah-clubhouse.jpg"
+    ],
+    "hotelImages": [
+      "/images/malaysia-kota-holidayinn-incheon/hotel-1.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/hotel-2.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/hotel-3.jpg",
+      "/images/malaysia-kota-holidayinn-incheon/hotel-4.jpg"
+    ],
+    "seoIntro": "인천 출발 코타키나발루 골프여행 3박5일 상품으로, 제주항공 직항을 타고 시내 홀리데이 인 익스프레스에 머물며 사바·가람부나이·수트라하버CC에서 18홀씩 54홀을 라운딩하는 1월 특가 골프패키지입니다.",
+    "seoKeywords": [
+      "코타키나발루골프",
+      "코타키나발루골프여행",
+      "말레이시아골프여행",
+      "사바CC",
+      "인천출발",
+      "겨울골프"
+    ]
   }
 ]
