@@ -1,5 +1,41 @@
 [
   {
+    "id": "7",
+    "title": "시라차 아리즈 호텔 4박6일 긴급 특가 1월 24일 출발",
+    "content": "인천 1/24 출발 1회. 타이비엣젯, 아리즈 호텔 4박, 시라차 골프장 18홀 4회(72홀). 1인 1,190,000원, 2인부터 출발.",
+    "date": "2026.12.16",
+    "isEvent": true,
+    "expiresAt": "2026-12-22",
+    "tourId": "thailand-sriracha-ariz-0123-incheon-4n6d"
+  },
+  {
+    "id": "8",
+    "title": "다카마쓰 신카바카와 온천호텔 3박4일 신년 특가",
+    "content": "인천 1/20 출발 1,149,000원, 1/24 출발 1,099,000원. 진에어 직항, 온천호텔 3박, 54홀.",
+    "date": "2026.12.16",
+    "isEvent": true,
+    "expiresAt": "2027-01-18",
+    "tourId": "japan-takamatsu-shinkabakawa-3color-3n4d-incheon"
+  },
+  {
+    "id": "9",
+    "title": "연태 다색 골프 삼일절 연휴 특가",
+    "content": "인천 2/27 출발 2박3일 36홀 680,000원. 이스타항공, 천홍호텔 또는 남산캐슬호텔. 2/26 출발 3박4일 54홀은 740,000원.",
+    "date": "2026.12.16",
+    "isEvent": true,
+    "expiresAt": "2027-02-24",
+    "tourId": "china-yantai-3color-samiljeol-2n3d-incheon"
+  },
+  {
+    "id": "10",
+    "title": "부산 출발 나트랑 아나라 빈티엔 3박5일 특가",
+    "content": "부산 1~2월 지정일 1,059,000원부터. 에어부산, 리조트 3박, 81홀. 12월 29일까지 발권 조건.",
+    "date": "2026.12.16",
+    "isEvent": true,
+    "expiresAt": "2026-12-29",
+    "tourId": "vietnam-nhatrang-anara-busan"
+  },
+  {
     "id": "5",
     "title": "🌕 추석연휴 마닐라 알라방 3색 골프여행 3박5일",
     "content": "9/23 출발 한정. 이글릿지·스플랜디도·셔우드CC 54홀, 5성급 비베레호텔. 1인 1,599,000원.",
