@@ -88,7 +88,13 @@ export default async function NoticePage({
                   <div className="max-w-none">
                     <TourCard tour={linkedTour} featured bannerImage={notice.bannerImage} />
                   </div>
-                  <p className="text-gray-400 text-xs mt-4 text-center">{notice.date}</p>
+                  {/* 카드 제목은 2줄에서 잘려 요금·출발일이 안 보일 수 있어 공지 내용을 아래에 다 보여준다 (2026-12-16) */}
+                  <p className="text-body-text text-base leading-[1.75] mt-3 px-1 break-keep whitespace-pre-line">
+                    {notice.content.split(/(\d{1,3}(?:,\d{3})+원)/).map((part, i) =>
+                      i % 2 === 1 ? <span key={i} className="font-bold text-[#D33F3F]">{part}</span> : part
+                    )}
+                  </p>
+                  <p className="text-gray-400 text-xs mt-3 text-center">{notice.date}</p>
                 </div>
               );
             }
