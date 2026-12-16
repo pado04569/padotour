@@ -139,7 +139,9 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
     // 날짜를 늘어놓은 글은 '일'만 지우면 "1월·12일·14일"·"12월 · 12월"로 깨진다 → 남은 출발일의 달 범위로 (2026-12-01)
     const listText = monthRangeForDateList(bare, tour.departurePrices);
     if (listText) return listText;
-    const p = bare.replace(/(\d+월)\s*\d+일/g, "$1").trim();
+    const p0 = bare.replace(/(\d+월)\s*\d+일/g, "$1").trim();
+    // 같은 달 안의 기간("3월 1일 ~ 3월 24일")은 "3월"로 접는다 — "3월 ~ 3월"로 나오던 것 (검수 12/16)
+    const p = p0.replace(/(\d+월)\s*~\s*\1(?!\d)/, "$1");
     const m = p.match(/^(\d{4})년\s*(\d{1,2})월/);
     if (!m) return p;
     const nowYm = new Date(new Date().getTime() + 9 * 3600 * 1000).toISOString().slice(0, 7);

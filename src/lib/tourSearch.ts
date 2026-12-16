@@ -108,6 +108,7 @@ export function holesLabel(t: Tour): string | null {
   const rounds = Number(t.roundsIncluded);
   let m: RegExpMatchArray | null;
   if (/^\d+$/.test(raw)) return `${raw}홀`;
+  if (/^무제한/.test(first)) return "무제한 라운드"; // "무제한 그린피 3일…"은 roundsIncluded(3) 대신 무제한으로 — 상세 칩과 같게
   if ((m = raw.match(/총\s*(\d+)\s*홀/))) return `${m[1]}홀`;
   if ((m = first.match(/^(\d+)\s*홀\s*[x×]\s*(\d+)\s*회/))) return `${Number(m[1]) * Number(m[2])}홀`;
   if ((m = first.match(/^(\d+)\s*홀\s*\(\s*(\d+)\s*홀\s*[x×]\s*(\d+)\s*회\s*\)$/)) && Number(m[1]) === Number(m[2]) * Number(m[3])) return `${m[1]}홀`;
