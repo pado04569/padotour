@@ -16260,5 +16260,118 @@
       "japan-nagasaki-chinatown-busan-2n3d",
       "japan-nagasaki-chinatown-busan-3n4d"
     ]
+  },
+  {
+    "slug": "hann-reserve-cc",
+    "name": "한리저브CC",
+    "nameEn": "Hann Reserve Golf Club (Dragon's Landing)",
+    "region": "클락",
+    "country": "필리핀",
+    "countryCode": "philippines",
+    "aliases": [
+      "한리저브",
+      "한 리저브",
+      "Hann Reserve",
+      "한리저브 골프클럽",
+      "Dragon's Landing"
+    ],
+    "summary": "뉴클락시티 450헥타르 단지에 2026년 문을 연 니클라우스 디자인 설계 18홀, 산 전망 파72 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 (드래곤스 랜딩 코스)"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 7,245야드 (블랙 티)"
+      },
+      {
+        "label": "개장",
+        "value": "2026년 (1월 소프트 오픈)"
+      },
+      {
+        "label": "설계",
+        "value": "니클라우스 디자인 (Nicklaus Design)"
+      },
+      {
+        "label": "소재지",
+        "value": "필리핀 타를락주 뉴클락시티"
+      }
+    ],
+    "description": "한리저브CC는 필리핀 타를락주 뉴클락시티의 한 리조트 단지 안에 있는 골프장으로, 2026년 1월 소프트 오픈한 18홀 코스입니다. 이름은 드래곤스 랜딩이고 니클라우스 디자인이 설계했으며, 파72에 블랙 티 기준 전장 7,245야드입니다.\n\n높은 능선을 따라 홀이 이어져 산과 멀리 보이는 들판 경치가 좋고, 언덕 지형을 살린 코스라 샷마다 지형을 읽는 재미가 있습니다. 같은 단지에 코스가 더 계획되어 있지만 지금 문을 연 곳은 이 한 코스입니다.\n\n클락국제공항에서 차로 20분 정도 거리입니다. 여행의파도에서는 힐튼 클락에 묵으며 한리저브·디 하이츠·수빅 CC를 하루씩 도는 클락 3색 상품에서 만나실 수 있습니다.",
+    "images": [
+      "/images/courses-1216/hann-reserve-cc/course-2.jpg",
+      "/images/courses-1216/hann-reserve-cc/course-3.jpg",
+      "/images/courses-1216/hann-reserve-cc/course-5.jpg",
+      "/images/courses-1216/hann-reserve-cc/course-4.jpg",
+      "/images/courses-1216/hann-reserve-cc/course-1.jpg"
+    ],
+    "hashtags": [
+      "한리저브CC",
+      "한리저브",
+      "클락골프장",
+      "클락골프여행",
+      "필리핀골프여행",
+      "뉴클락시티골프",
+      "골프패키지"
+    ],
+    "relatedTourIds": [],
+    "excludeTourIds": [
+      "philippines-clark-quest-3color-cheongju"
+    ]
+  },
+  {
+    "slug": "subic-international-golf-club",
+    "name": "수빅CC",
+    "nameEn": "Subic International Golf Club",
+    "region": "클락",
+    "country": "필리핀",
+    "countryCode": "philippines",
+    "aliases": [
+      "수빅CC",
+      "수빅 골프클럽",
+      "Subic International Golf Club",
+      "수빅인터내셔널"
+    ],
+    "summary": "수빅 자유무역지대 열대우림 속 데스몬드 뮤어헤드 설계 18홀 파71, 7,044야드 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파71 · 7,044야드 (골드 티)"
+      },
+      {
+        "label": "설계",
+        "value": "데스몬드 뮤어헤드 (Desmond Muirhead)"
+      },
+      {
+        "label": "코스 특징",
+        "value": "열대우림 속 호수·워터 해저드, 시쇼어 파스팔럼 잔디"
+      },
+      {
+        "label": "소재지",
+        "value": "필리핀 수빅만 자유무역지대 비닉티칸 드라이브"
+      }
+    ],
+    "description": "수빅CC(수빅 인터내셔널 골프클럽)는 필리핀 수빅만 자유무역지대의 열대우림 속에 있는 18홀 골프장입니다. 데스몬드 뮤어헤드가 설계했고, 파71에 골드 티 기준 전장 7,044야드입니다.\n\n오래된 열대 숲을 그대로 살려 페어웨이 양옆으로 큰 나무가 늘어서고, 호수와 워터 해저드가 곳곳에 놓여 있습니다. 페어웨이와 그린은 시쇼어 파스팔럼 잔디이고, 티는 골드·블루·화이트·레드 네 가지로 실력에 맞춰 고를 수 있습니다.\n\n클락에서 차로 45분~1시간 정도 거리라 이동 시간이 조금 길지만, 숲속 라운드를 즐기려는 분께 어울립니다. 여행의파도에서는 힐튼 클락에 묵으며 한리저브·디 하이츠·수빅 CC를 하루씩 도는 클락 3색 상품에서 만나실 수 있습니다.",
+    "images": [
+      "/images/courses-1216/subic-international-golf-club/course-1.jpg",
+      "/images/courses-1216/subic-international-golf-club/course-2.jpg",
+      "/images/courses-1216/subic-international-golf-club/course-3.jpg",
+      "/images/courses-1216/subic-international-golf-club/course-4.jpg"
+    ],
+    "hashtags": [
+      "수빅CC",
+      "수빅골프장",
+      "클락골프장",
+      "클락골프여행",
+      "필리핀골프여행",
+      "수빅골프",
+      "골프패키지"
+    ],
+    "relatedTourIds": []
   }
 ]
