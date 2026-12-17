@@ -52,5 +52,13 @@
     "expiresAt": "2026-10-23",
     "tourId": "china-weihai-2color-unlimited",
     "bannerImage": "/images/notices/weihai-2color-1025.jpg"
+  },
+  {
+    "id": "11",
+    "title": "하이난 3색 골프 연말 긴급 특가 12월 24일·31일 출발",
+    "content": "12월 24일 출발 1,390,000원\n12월 31일 출발 1,420,000원\n3박5일 54홀 · 미량만·서해안·일피랑CC · 트리니티항공 인천 출발\n윈게이트 바이 윈덤 호텔 · 카트·캐디피 포함 · 2인부터 출발",
+    "date": "2026.12.17",
+    "isEvent": true,
+    "expiresAt": "2026-12-22"
   }
 ]

@@ -5564,7 +5564,8 @@
       "thailand-pattaya-infinity-poolvilla-busan",
       "thailand-pattaya-standrews-golftel-3color-busan",
       "thailand-pattaya-poolvilla-siam-3color-busan",
-      "thailand-bangkok-brighton-tw-special-incheon"
+      "thailand-bangkok-brighton-tw-special-incheon",
+      "thailand-pattaya-infinity-poolvilla-4bed-busan"
     ]
   },
   {
@@ -11174,6 +11175,62 @@
       "파타야3색골프"
     ],
     "relatedTourIds": []
+  },
+  {
+    "slug": "rayong-green-valley-cc",
+    "name": "라용 그린밸리CC",
+    "nameEn": "Rayong Green Valley Country Club (현 Barcelona Valley Valley Course)",
+    "region": "파타야",
+    "country": "태국",
+    "countryCode": "thailand",
+    "aliases": [
+      "라용그린밸리",
+      "라용 그린벨리",
+      "Rayong Green Valley"
+    ],
+    "summary": "피터 톰슨이 설계해 1992년 문을 연 라용의 18홀 파72 파크랜드 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀 · 파72"
+      },
+      {
+        "label": "전장",
+        "value": "6,980야드 (블루티 기준)"
+      },
+      {
+        "label": "설계",
+        "value": "피터 톰슨"
+      },
+      {
+        "label": "개장",
+        "value": "1992년"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 라용주 반창 (파타야 인근)"
+      }
+    ],
+    "description": "라용 그린밸리CC는 호주의 피터 톰슨이 설계해 1992년에 문을 연 18홀 파72 코스입니다. 지금은 바르셀로나밸리의 밸리 코스라는 이름도 함께 쓰입니다. 완만하게 오르내리는 언덕에 나무가 늘어선 파크랜드 코스이고, 전장은 블루티 기준 6,980야드입니다.\n\n파타야 시내에서 차로 약 45분 거리의 라용주 반창에 있습니다. 세인트앤드류CC, 실키오크CC와 같은 단지에 모여 있어 하루씩 코스를 바꿔 라운딩하는 일정이 많습니다.\n\n여행의파도 부산출발 파타야 상품에서는 세인트앤드류CC·실키오크CC와 묶어 18홀씩 3회 라운딩하는 일정으로 만나실 수 있습니다. 골프장 배정과 순서는 현지 사정에 따라 바뀔 수 있습니다.",
+    "images": [
+      "/images/rayong-green-valley-cc/course-1.jpg",
+      "/images/rayong-green-valley-cc/course-2.jpg",
+      "/images/rayong-green-valley-cc/course-3.jpg",
+      "/images/rayong-green-valley-cc/course-4.jpg",
+      "/images/rayong-green-valley-cc/course-5.jpg"
+    ],
+    "hashtags": [
+      "라용그린밸리CC",
+      "파타야골프장",
+      "라용골프",
+      "파타야골프여행",
+      "태국골프여행",
+      "파타야3색골프"
+    ],
+    "relatedTourIds": [
+      "thailand-pattaya-infinity-poolvilla-4bed-busan",
+      "thailand-pattaya-standrews-golftel-3color-busan"
+    ]
   },
   {
     "slug": "southlinks-cc",
