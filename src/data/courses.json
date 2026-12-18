@@ -16430,5 +16430,59 @@
       "골프패키지"
     ],
     "relatedTourIds": []
+  },
+  {
+    "slug": "thana-city-country-club",
+    "name": "타나시티CC",
+    "nameEn": "Thana City Country Club",
+    "region": "방콕",
+    "country": "태국",
+    "countryCode": "thailand",
+    "summary": "그렉 노먼 설계 18홀 파72, 수완나품 공항 가까운 골프 리조트 코스",
+    "specs": [
+      {
+        "label": "코스 구성",
+        "value": "18홀"
+      },
+      {
+        "label": "파 / 전장",
+        "value": "파72 · 7,008야드 (확장 후)"
+      },
+      {
+        "label": "개장",
+        "value": "1993년"
+      },
+      {
+        "label": "설계",
+        "value": "그렉 노먼"
+      },
+      {
+        "label": "코스 특징",
+        "value": "평탄한 지형, 워터 해저드와 벙커가 많은 전략형 코스"
+      },
+      {
+        "label": "소재지",
+        "value": "태국 사뭇쁘라깐주 방찰롱 (방콕 시내에서 차로 약 25분)"
+      }
+    ],
+    "description": "타나시티CC는 그렉 노먼이 설계해 1993년 문을 연 18홀, 파72 골프장으로 전장은 확장 후 7,008야드입니다. 방콕 동남쪽 사뭇쁘라깐주에 있어 방콕 시내에서 차로 약 25분, 수완나품 공항에서도 가깝습니다.\n\n지형은 평탄하지만 페어웨이 곳곳의 워터 해저드와 벙커를 피해 가야 해 방향 공략이 중요한 코스입니다. 골프클럽 단지 안에 이스틴 타나시티 골프 리조트가 있어 숙소에서 바로 라운딩할 수 있습니다.\n\n여행의파도 타나시티 상품은 인천에서 트리니티항공 직항으로 출발해 이스틴 타나시티 골프 리조트에 3박하며 매일 18홀씩 54홀을 라운딩합니다.",
+    "images": [
+      "/images/bangkok-thanacity/course-1.jpg",
+      "/images/bangkok-thanacity/course-2.jpg",
+      "/images/bangkok-thanacity/course-3.jpg",
+      "/images/bangkok-thanacity/hotel-1.jpg"
+    ],
+    "hashtags": [
+      "타나시티CC",
+      "타나시티",
+      "방콕골프장",
+      "방콕골프여행",
+      "태국골프여행",
+      "그렉노먼",
+      "골프텔"
+    ],
+    "relatedTourIds": [
+      "thailand-bangkok-thanacity-golftel-tw-incheon"
+    ]
   }
 ]
