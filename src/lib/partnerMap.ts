@@ -26,9 +26,10 @@ export async function getPartnerInfo(tourId: string): Promise<PartnerInfo | null
 }
 
 // 사장님 휴대폰으로 가는 거래처 문자 본문 — 담당자 번호는 네이트온에 있어 없으면 그냥 뺀다 (2026-10-15)
-export function partnerText(v: { tourTitle: string; date: string; people: string; info: PartnerInfo | null }) {
+export function partnerText(v: { tourTitle: string; date: string; people: string; price?: string; info: PartnerInfo | null }) {
   const i = v.info;
   const lines = [`[문의-거래처] ${v.tourTitle}`, `${v.date} · ${v.people}`];
+  if (v.price) lines.push(`홈페이지 요금: ${v.price}`);
   if (!i || !i.agency) {
     lines.push("거래처 미등록 — 업로드상품목록 엑셀 확인");
   } else {

@@ -5,6 +5,7 @@ import { getRedis } from "@/lib/redis";
 import { stayText } from "@/lib/stay";
 import { isValidPhone } from "@/lib/inquiryForm";
 import { getPartnerInfo, partnerText } from "@/lib/partnerMap";
+import { departurePriceText } from "@/lib/inquiryPrice";
 
 // 전화번호로 예약문의 내역을 조회할 수 있도록 저장한다 (사장님 요청 2026-09-23).
 // 전화번호 숫자만 남긴 값을 키로 써서 사람마다 리스트로 쌓는다. Redis 연결이 없으면 조용히 건너뛴다.
@@ -109,7 +110,7 @@ async function notifyCustomer(phone: string) {
 // 알림톡과 함께 사장님 휴대폰으로 거래처 정보 문자를 한 통 더 보낸다 (사장님 요청 2026-10-15).
 // 알림톡 템플릿은 심사받은 고정 문구라 칸을 늘리지 않고 일반 문자로 따로 보낸다.
 // 거래처 표는 Redis 에만 있다. 실패해도 문의 접수 결과에는 영향을 주지 않는다.
-async function notifyPartner(v: { tourId?: string; tourTitle: string; date: string; people: string }) {
+async function notifyPartner(v: { tourId?: string; tourTitle: string; date: string; people: string; price?: string }) {
   const { SOLAPI_API_KEY: apiKey, SOLAPI_API_SECRET: apiSecret, SOLAPI_FROM: from, INQUIRY_NOTIFY_TO: to } = process.env;
   if (!apiKey || !apiSecret || !from || !to) return false;
   try {
@@ -254,6 +255,8 @@ export async function POST(req: NextRequest) {
   }
 
   const formattedDate = departureDate.replace(/(\d{4})-(\d{2})-(\d{2})/, "$1년 $2월 $3일");
+  // 그날 홈페이지 요금(1인)을 알림에 같이 적는다 — 알림톡 출발일 칸(변수 40자 이내)·거래처 문자에 붙인다 (사장님 2026-12-18)
+  const priceText = await departurePriceText(tourId, departureDate, nights);
 
   // 메일과 카톡을 함께 보낸다. 둘 중 하나라도 사장님께 닿으면 고객에게는 접수 성공으로 알린다.
   // 손님 안내 카톡도 같이 보내지만, 그 결과는 접수 성공 여부에 넣지 않는다.
@@ -267,7 +270,7 @@ export async function POST(req: NextRequest) {
     ),
     notifyKakao({
       상품명: tourTitle || "상품명 없음",
-      출발일: `${formattedDate}${nights && days ? ` (${stayText(nights, days, " ")})` : ""}`,
+      출발일: `${formattedDate}${nights && days ? ` (${stayText(nights, days, " ")})` : ""}${priceText ? ` · ${priceText}` : ""}`,
       인원: `${people}명`,
       연락처: phone,
     }).then(
@@ -281,6 +284,7 @@ export async function POST(req: NextRequest) {
       tourTitle: tourTitle || "상품명 없음",
       date: formattedDate,
       people: `${people}명`,
+      price: priceText,
     }),
   ]);
 
