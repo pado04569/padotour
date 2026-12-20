@@ -42,7 +42,23 @@ export default function DeparturePriceCalendar({ departurePrices, closedDates = 
 
   // 오른쪽 박스를 눌렀을 때 달력 테두리를 잠깐 강조 — 달력이 이미 보여도 눌렀다는 반응이 눈에 보이게 (클래리티 2026-11-01)
   const hintRef = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (hint && !hint.searched) hintRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }); }, [hint]);
+  // 같은 날짜를 또 눌러도 안내가 다시 깜빡이게 — 출발 없는 날짜를 3번 눌러도 변화가 없던 것 (클래리티 2026-12-18)
+  const [hintTick, setHintTick] = useState(0);
+  const [hintFlash, setHintFlash] = useState(false);
+  const hintTimer = useRef<number | undefined>(undefined);
+  const showHint = (h: { day: string; nearest: string | null; closed?: "마감" | "문의" }) => {
+    setHint(h);
+    setHintTick((n) => n + 1);
+    // 연달아 눌러도 매번 다시 깜빡이게 — 강조를 껐다가 0.12초 뒤 켠다 (Codex 검수 2026-12-20)
+    window.clearTimeout(hintTimer.current);
+    setHintFlash(false);
+    hintTimer.current = window.setTimeout(() => {
+      setHintFlash(true);
+      hintTimer.current = window.setTimeout(() => setHintFlash(false), 1400);
+    }, 120);
+  };
+  useEffect(() => () => window.clearTimeout(hintTimer.current), []);
+  useEffect(() => { if (hint && !hint.searched) hintRef.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }); }, [hint, hintTick]);
   const [flash, setFlash] = useState(false);
   useEffect(() => {
     let t: number | undefined;
@@ -185,7 +201,7 @@ export default function DeparturePriceCalendar({ departurePrices, closedDates = 
                   key={i}
                   type="button"
                   aria-label={`${month + 1}월 ${day}일 출발 ${closed === "마감" ? "마감" : "별도 문의"}`}
-                  onClick={() => setHint({ day: ds, nearest: nearestDeparture(ds), closed })}
+                  onClick={() => showHint({ day: ds, nearest: nearestDeparture(ds), closed })}
                   className={`h-[56px] rounded-lg flex flex-col items-center justify-start pt-1 gap-0.5 hover:bg-gray-50 ${hint?.day === ds ? "bg-gray-100" : ""}`}
                 >
                   <span className="w-7 h-7 flex items-center justify-center text-[14px] font-semibold leading-none text-gray-500">{day}</span>
@@ -200,10 +216,10 @@ export default function DeparturePriceCalendar({ departurePrices, closedDates = 
                   key={i}
                   type="button"
                   aria-label={`${month + 1}월 ${day}일 출발 없음`}
-                  onClick={() => setHint({ day: ds, nearest: nearestDeparture(ds) })}
+                  onClick={() => showHint({ day: ds, nearest: nearestDeparture(ds) })}
                   className={`h-[56px] rounded-lg flex flex-col items-center justify-start pt-1 gap-1 hover:bg-gray-50 ${hint?.day === ds ? "bg-gray-100" : ""}`}
                 >
-                  <span className={`text-[14px] font-semibold leading-7 ${dayOfWeek === 0 ? "text-red-400" : dayOfWeek === 6 ? "text-blue-400" : "text-gray-500"}`}>{day}</span>
+                  <span className={`text-[14px] font-normal leading-7 ${dayOfWeek === 0 ? "text-red-400" : dayOfWeek === 6 ? "text-blue-400" : "text-gray-500"}`}>{day}</span>
                   {inGap && <span className="text-[11px] text-gray-400 leading-none">-</span>}
                 </button>
               );
@@ -233,9 +249,10 @@ export default function DeparturePriceCalendar({ departurePrices, closedDates = 
           {[...closedMap.values()].includes("문의") && <> · <span className="whitespace-nowrap"><b className="text-slate-600">문의</b>는 요금 별도 문의</span></>}
         </p>
 
-        {/* 안내가 화면 밖이면 눌러도 반응이 없어 보인다 — 뜰 때 화면 안으로 끌어온다 (클래리티 2026-11-01) */}
+        {/* 안내가 화면 밖이면 눌러도 반응이 없어 보인다 — 뜰 때 화면 안으로 끌어온다 (클래리티 2026-11-01).
+            scroll-mb: 휴대폰 하단 고정 바(약 177px) 뒤에 가려지지 않게 그만큼 위로 (2026-12-20) */}
         {hint && (
-          <div ref={hintRef} role="status" className="mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl bg-gray-50 border border-gray-200 px-3 py-2 text-sm text-gray-600">
+          <div key={hintTick} ref={hintRef} role="status" className={`scroll-mb-[200px] lg:scroll-mb-4 mt-3 flex flex-wrap items-center gap-x-2 gap-y-1 rounded-xl border px-3 py-2 text-sm text-gray-600 transition-colors duration-500 ${hintFlash ? "bg-soft-blue border-brand-blue ring-2 ring-brand-blue/25" : "bg-gray-50 border-gray-200"}`}>
             {hint.closed === "마감" ? (
               <span><b className="text-gray-800">{shortDate(hint.day)}</b> 출발은 마감되었어요.</span>
             ) : hint.closed === "문의" ? (

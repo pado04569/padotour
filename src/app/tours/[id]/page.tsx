@@ -154,10 +154,11 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
     const startText = `${startYm.slice(0, 4)}년 ${Number(startYm.slice(5, 7))}월`;
     return endYm === startYm ? startText : p.replace(m[0], startText);
   })();
+  // 한 줄보다 긴 괄호는 안에서 줄바꿈 — 휴대폰 화면이 옆으로 늘어나 하단 버튼이 잘리던 것 (2026-12-20)
   // 괄호 덩어리는 줄 중간에서 끊기지 않게 — "(2인 1실)" "(36홀, 9홀 코스 4개)" (사장님 지시 10/25)
   const noWrapParens = (t: string) =>
     t.split(/(\([^)]*\))/).map((part, i) =>
-      part.startsWith("(") ? <span key={i} className="whitespace-nowrap">{part}</span> : <span key={i}>{part}</span>);
+      part.startsWith("(") ? <span key={i} className="inline-block max-w-full [overflow-wrap:anywhere]">{part}</span> : <span key={i}>{part}</span>);
   // 골프장 소개가 "안 들어간" 골프장에만 한 줄 요약 (사장님 지시 10/25, 중복 금지)
   // 판단: 소개 한 줄의 고유 낱말(3자 이상)이 상품의 골프장 설명에 2개 이상 이미 있으면 같은 소개로 보고 뺀다
   const descText = tour.golfCourseDesc ?? "";
@@ -636,7 +637,7 @@ export default async function TourDetailPage({ params }: { params: Promise<{ id:
                     {chips.length > 0 && (
                       <ul className="flex flex-wrap gap-1.5 mt-2" aria-label={`${c.name} 기본 정보`}>
                         {chips.map((chip, i) => (
-                          <li key={chip} className={`inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-[14px] md:text-[15px] font-bold whitespace-nowrap ${i === 0 ? "text-brand-blue" : "text-slate-700"}`}>
+                          <li key={chip} className={`inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-[14px] md:text-[15px] font-bold max-w-full break-keep ${i === 0 ? "text-brand-blue" : "text-slate-700"}`}>
                             {chip}
                           </li>
                         ))}
