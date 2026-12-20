@@ -177,6 +177,8 @@ export function matchesKeywords(t: Tour, keywords: string[]): boolean {
     const airline = word.match(AIRLINE)?.[1];
     if (!airline) return hay.includes(word);
     const wide = hay + " " + [t.subtitle, ...(t.includes ?? [])].join(" ").replace(/\s+/g, "");
+    // 아시아나는 2026-12-17부터 대한항공 편명으로 운항 — 옛 이름으로 찾아도 대한항공 상품이 나온다
+    if (airline === "아시아나") return /아시아나|대한항공/.test(wide);
     return airline === "티웨이" || airline === "트리니티" ? /티웨이|트리니티/.test(wide) : wide.includes(airline);
   });
 }
