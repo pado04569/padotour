@@ -6,10 +6,12 @@ import { stayText } from "@/lib/stay";
 import { isValidPhone } from "@/lib/inquiryForm";
 import { getPartnerInfo, partnerText } from "@/lib/partnerMap";
 import { departurePriceText } from "@/lib/inquiryPrice";
+import { INQUIRY_QUEUE_KEY } from "@/lib/inquiryQueue";
 
 // 전화번호로 예약문의 내역을 조회할 수 있도록 저장한다 (사장님 요청 2026-09-23).
 // 전화번호 숫자만 남긴 값을 키로 써서 사람마다 리스트로 쌓는다. Redis 연결이 없으면 조용히 건너뛴다.
 async function saveInquiry(record: {
+  tourId?: string;
   tourTitle: string;
   departureDate: string;
   nights?: number;
@@ -27,6 +29,12 @@ async function saveInquiry(record: {
     await redis.ltrim(key, 0, 49); // 사람당 최근 50건만 보관
     // 문의 폼 개인정보 안내 "문의 처리 완료 후 1년" 과 맞춘다 — 마지막 문의 후 1년이 지나면 내역이 지워진다 (2026-10-09)
     await redis.expire(key, 365 * 24 * 3600);
+    // 저녁 6시 이후 사장님 PC 가 가져가 골프문의 엑셀에 '견적중'으로 적는다 (사장님 2026-12-22).
+    // PC 가 가져가 확인하면 지워지고, 안 가져가도 30일 뒤 사라진다.
+    const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    await redis.lpush(INQUIRY_QUEUE_KEY, JSON.stringify({ id, ...record, submittedAt: new Date().toISOString() }));
+    await redis.ltrim(INQUIRY_QUEUE_KEY, 0, 199);
+    await redis.expire(INQUIRY_QUEUE_KEY, 30 * 24 * 3600);
   } catch (e) {
     console.error("Redis save error:", e);
   }
@@ -277,7 +285,7 @@ export async function POST(req: NextRequest) {
       () => true,
       (e) => { why.kakao = errText(e); return false; }
     ),
-    saveInquiry({ tourTitle, departureDate, nights, days, people, phone, agreedPrivacy: true }),
+    saveInquiry({ tourId: typeof tourId === "string" ? tourId : undefined, tourTitle, departureDate, nights, days, people, phone, agreedPrivacy: true }),
     notifyCustomer(String(phone)),
     notifyPartner({
       tourId: typeof tourId === "string" ? tourId : undefined,
