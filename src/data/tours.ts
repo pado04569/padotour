@@ -75,9 +75,9 @@ function isTourActive(tour: Tour): boolean {
 // 대표 요금(price)은 남은 출발일 중 최저가로 맞춘다 — 싼 출발일이 지나도 옛 값이 남아
 // 카드·상세·검색 제목에 실제보다 싸게 보였다 (하이난 미션힐스 690,000 ↔ 실제 770,000 등 10개, 2026-10-22)
 function withLivePrice(tour: Tour): Tour {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const left = (tour.departurePrices ?? []).filter((dp) => new Date(dp.date) >= today && dp.price > 0);
+  // 빌드 서버는 UTC라 한국 날짜로 비교한다 (자정~오전 9시 빌드 때 어제 출발일이 남던 문제, 2026-12-23)
+  const today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+  const left = (tour.departurePrices ?? []).filter((dp) => dp.date >= today && dp.price > 0);
   if (left.length === 0 || !/\d/.test(tour.price)) return tour;
   const low = Math.min(...left.map((dp) => dp.price));
   return { ...tour, price: tour.price.replace(/[\d,]+/, low.toLocaleString("ko-KR")) };
