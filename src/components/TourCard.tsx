@@ -42,6 +42,8 @@ export default function TourCard({
   // 배지의 "○○출발" 접두는 출발 칩과 겹치므로 남는 말(신규·전용·특가…)만 쓴다 — 원본 badge 값은 바꾸지 않는다
   const extraBadge = basic ? (tour.badge ?? "").replace(/(인천|부산|청주|대구)출발\s*/, "").trim() : "";
   const infoChips = basic ? (facts ?? tourFacts(tour)) : facts;
+  // 카드 제목(displayTitle)에 칩과 같은 "5박7일"·"126홀"이 있으면 제목에서 빼서 두 번 나오지 않게 한다 (사장님 12/22)
+  const cardTitle = basic && tour.displayTitle ? dropChipWords(tour.displayTitle, infoChips) : tour.displayTitle;
 
   return (
     <Link href={`/tours/${tour.id}${query ? `?${query}` : ""}`} className="block h-full">
@@ -85,7 +87,7 @@ export default function TourCard({
               {titleParts[1]}
             </>
           ) : (
-            basic ? (tour.displayTitle ?? tour.title) : tour.title
+            basic ? (cardTitle ?? tour.title) : tour.title
           )}
         </h3>
         {!featured && infoChips && infoChips.length > 0 && (
@@ -113,4 +115,17 @@ export default function TourCard({
     </div>
     </Link>
   );
+}
+
+/** 제목에서 칩에 이미 보이는 박수("3박4일")·홀수("54홀")를 뺀다. 빼고 나서 너무 짧아지면 원래 제목을 쓴다 */
+function dropChipWords(title: string, chips?: { label: string }[]): string {
+  let out = title;
+  for (const { label } of chips ?? []) {
+    if (!/^\d+박\d+일$|^\d+홀$/.test(label)) continue;
+    const esc = label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    out = out.replace(new RegExp(`(^|[\\s·,/])${esc}(?=$|[\\s·,/)])`, "g"), "$1");
+  }
+  if (out === title) return title;
+  out = out.replace(/\s{2,}/g, " ").replace(/[\s·,/]+$/, "").trim();
+  return out.length >= 6 ? out : title;
 }
