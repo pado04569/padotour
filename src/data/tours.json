@@ -83413,7 +83413,7 @@
     "courses": 3,
     "roundsIncluded": 3,
     "holes": "54홀 (18홀 x 3회)",
-    "period": "2026년 12월 30일 ~ 2027년 2월 25일 (지정일 수·목 출발)",
+    "period": "2027년 1월 7일 ~ 2027년 2월 25일 (지정일 수·목 출발)",
     "subtitle": "제주항공 김해-비엔티안 직항 전세기(수하물 20KG) · 랏사봉 완다 비스타 또는 홀리데이 인 & 스위트 비엔티안 3박 · 롱비엔CC · 레이크뷰CC · 부영CC 18홀 x 3회 · 캐디피·카트비 포함 · 조식·석식 포함 · 전신 마사지 120분",
     "golfCourse": "롱비엔CC · 레이크뷰CC · 부영CC (18홀 x 3회)",
     "golfCourseDesc": "27홀 규모에 야간 조명을 갖춘 롱비엔CC, 넬슨&호워스가 설계한 2016년 개장 레이크뷰CC, 2009년 동남아시안게임 골프 경기장으로 조성된 27홀 부영CC에서 하루 18홀씩 3회 라운딩합니다. 주중 그린피·캐디피·전동카트(2인 1카트)가 포함되며, 캐디팁·클럽 중식·주말 및 공휴일 추가비·싱글카트 이용료는 별도입니다.",
@@ -83485,14 +83485,6 @@
     "seoIntro": "부산 출발 라오스 비엔티안 골프여행으로, 제주항공 직항 전세기를 타고 롱비엔CC · 레이크뷰CC · 부영CC에서 18홀씩 3회 라운딩하는 캐디피·카트비 포함 3박5일 상품입니다.",
     "departurePrices": [
       {
-        "date": "2026-12-30",
-        "price": 1479000
-      },
-      {
-        "date": "2026-12-31",
-        "price": 1479000
-      },
-      {
         "date": "2027-01-07",
         "price": 1699000
       },
@@ -83541,8 +83533,8 @@
         "price": 1549000
       }
     ],
-    "price": "1,479,000원~",
-    "title": "[부산출발] 라오스 비엔티안 골프여행 롱비엔·레이크뷰·부영 3박5일 54홀 제주항공 전세기 캐디피 포함 1,479,000원부터",
+    "price": "1,549,000원~",
+    "title": "[부산출발] 라오스 비엔티안 골프여행 롱비엔·레이크뷰·부영 3박5일 54홀 제주항공 전세기 캐디피 포함 1,549,000원부터",
     "displayTitle": "라오스 비엔티안 고품격 골프여행 3박5일",
     "closedDates": [
       {
@@ -83565,7 +83557,7 @@
     "region": "비엔티안",
     "departure": "busan",
     "badge": "부산출발 신규",
-    "priceUpdatedDate": "2026-11-13",
+    "priceUpdatedDate": "2026-12-22",
     "minPeople": "4인",
     "hotel": "랏사봉 완다 비스타 호텔 또는 홀리데이 인 & 스위트 비엔티안 (2인 1실)",
     "hotelDesc": "고품격 일정은 랏사봉 완다 비스타 호텔 또는 홀리데이 인 & 스위트 비엔티안에서 머뭅니다. 랏사봉 완다 비스타는 2024년 6월 문을 연 높이 138m 호텔로, 개장 당시 라오스 최고층 건물로 소개되었습니다. 홀리데이 인 & 스위트 비엔티안는 시내에 있어 야시장과 메콩 강변까지 걸어서 다닐 수 있습니다. 조식은 호텔에서, 석식은 삼겹살·라오수끼·등갈비 김치찜 등으로 매일 포함됩니다.",
@@ -83575,7 +83567,7 @@
       "쇼핑센터 2곳(침향·노니 / 잡화)을 방문하는 일정입니다.",
       "정해진 일정 외 개별 일정을 진행하시면 1인 $100가 추가됩니다.",
       "라오스는 전자담배 단속이 강화되어 공항·거리에서 적발 시 압수·벌금이 부과될 수 있습니다.",
-      "출발일별 요금은 2026년 11월 13일 요금표(11월 유류할증료·11월 30일까지 발권 조건) 기준입니다. 발권 기한이 지나 예약 때 항공 좌석과 확정 요금을 다시 확인해 안내합니다. 일정은 항공 및 현지 골프장 사정에 의해 변동될 수 있습니다."
+      "1월 9일~2월 21일 토·일 출발 요금은 2026년 12월 21일 요금표(12월 유류할증료) 기준이고, 1월 2일·3일 출발은 2026년 11월 13일 요금표 기준이라 예약 때 항공 좌석과 확정 요금을 다시 확인해 안내합니다. 1월 10일·17일 출발과 그 밖의 날짜는 별도 문의 바랍니다. 일정은 항공 및 현지 골프장 사정에 의해 변동될 수 있습니다."
     ],
     "image": "/images/vientiane-busan/course-lakeview-1.jpg",
     "images": [
@@ -83624,7 +83616,7 @@
     ],
     "includes": [
       "4명부터 우리 일행만 단독 행사",
-      "왕복 항공권(제주항공 전세기), 유류할증료(11월 기준) 및 텍스, 수하물 20KG",
+      "왕복 항공권(제주항공 전세기), 유류할증료(12월 기준) 및 텍스, 수하물 20KG",
       "랏사봉 완다 비스타 호텔 또는 홀리데이 인 & 스위트 비엔티안 (2인 1실)",
       "전 일정 호텔 조식, 석식",
       "18홀 그린피+캐디피+전동카트(2인 1카트) 4회",
@@ -83698,64 +83690,66 @@
       },
       {
         "date": "2027-01-09",
-        "price": 1509000
-      },
-      {
-        "date": "2027-01-10",
-        "price": 1509000
+        "price": 1549000
       },
       {
         "date": "2027-01-16",
-        "price": 1509000
-      },
-      {
-        "date": "2027-01-17",
-        "price": 1509000
+        "price": 1549000
       },
       {
         "date": "2027-01-23",
-        "price": 1599000
+        "price": 1549000
       },
       {
         "date": "2027-01-24",
-        "price": 1599000
+        "price": 1549000
       },
       {
         "date": "2027-01-30",
-        "price": 1509000
+        "price": 1549000
       },
       {
         "date": "2027-01-31",
-        "price": 1509000
+        "price": 1549000
       },
       {
         "date": "2027-02-06",
-        "price": 1649000
+        "price": 1549000
       },
       {
         "date": "2027-02-07",
-        "price": 1629000
+        "price": 1549000
       },
       {
         "date": "2027-02-13",
-        "price": 1629000
+        "price": 1549000
       },
       {
         "date": "2027-02-14",
-        "price": 1629000
+        "price": 1549000
       },
       {
         "date": "2027-02-20",
-        "price": 1629000
+        "price": 1549000
       },
       {
         "date": "2027-02-21",
-        "price": 1629000
+        "price": 1549000
       }
     ],
-    "price": "1,579,000원~",
+    "price": "1,509,000원~",
     "title": "[부산출발] 라오스 비엔티안 골프여행 롱비엔·메콩·부영·레이크뷰 4박6일 72홀 제주항공 전세기 캐디피 포함 1,509,000원부터",
-    "displayTitle": "라오스 비엔티안 고품격 골프여행 4박6일"
+    "displayTitle": "라오스 비엔티안 고품격 골프여행 4박6일",
+    "closedDates": [
+      {
+        "date": "2027-01-10",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-17",
+        "status": "문의"
+      }
+    ]
   },
   {
     "id": "laos-vientiane-value-busan",
@@ -218373,5 +218367,132 @@
     ],
     "priceUpdatedDate": "2026-12-21",
     "displayTitle": "야마구치 우베 초요CC 대한항공 전세기 3박4일"
+  },
+  {
+    "id": "china-guangzhou-courtyard-3color-0119-incheon",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "광저우",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 중국 광저우 포산 골프여행 남해·은해·조경 3색 3박5일 54홀 코트야드 메리어트 1월 19일 출발 1,199,000원",
+    "displayTitle": "광저우 포산 3색 코트야드 메리어트 3박5일 1월 19일",
+    "subtitle": "파라타항공 인천-심천 · 남해CC·은해CC·조경CC 3색 54홀 · 코트야드 바이 메리어트 포산 가오밍(2인 1실) · 일정상 식사 포함 · 1월 19일 출발 · 2인부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 × 3회)",
+    "minPeople": "2인부터 출발",
+    "period": "2027년 1월 19일(화)~1월 23일(토) 1회 출발",
+    "hotel": "코트야드 바이 메리어트 포산 가오밍 (2인 1실)",
+    "hotelDesc": "포산 가오밍구에 있는 메리어트 계열 호텔로, 2인 1실로 3박합니다.",
+    "golfCourse": "남해CC · 은해CC · 조경CC 3색",
+    "golfCourseDesc": "광저우 서쪽 포산·자오칭의 골프장 세 곳을 하루 한 곳씩 18홀 라운딩합니다. 호텔에서 남해CC는 약 15분, 은해CC(은빛바다CC)는 약 25분, 조경CC는 약 50분 거리입니다. 골프장 순서는 현지 사정에 따라 바뀔 수 있습니다.",
+    "productSummary": "파라타항공으로 밤에 인천을 출발해 심천에 내려, 포산 가오밍의 코트야드 바이 메리어트에 3박하며 남해·은해·조경CC 3색 54홀을 라운딩하는 상품입니다.\n일정상 식사와 그린피·전동카트·캐디피가 포함되고 1월 19일 한 날짜만 출발하며 1인 1,199,000원입니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 심천",
+        "desc": "인천국제공항 제1터미널 출발(파라타항공 WE853, 23:10) → 심천 바오안 국제공항 도착(다음 날 02:00) → 입국 수속 및 가이드 미팅 → 호텔 이동(약 80분) → 체크인 및 휴식 [호텔: 코트야드 바이 메리어트 포산 가오밍]"
+      },
+      {
+        "day": "2일차",
+        "label": "남해CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 15분) → 남해CC 18홀 라운딩 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 클럽식 / 석식 현지식]"
+      },
+      {
+        "day": "3일차",
+        "label": "은해CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 25분) → 은해CC(은빛바다CC) 18홀 라운딩 → 석식 후 호텔 휴식 [조식 호텔식 / 중식 클럽식 / 석식 현지식]"
+      },
+      {
+        "day": "4일차",
+        "label": "조경CC 18홀 → 공항",
+        "desc": "호텔 조식 후 골프장 이동(약 50분) → 조경CC 18홀 라운딩 → 석식 후 심천 공항으로 이동 [조식 호텔식 / 중식 클럽식 / 석식 현지식]"
+      },
+      {
+        "day": "5일차",
+        "label": "심천 → 인천",
+        "desc": "심천 바오안 국제공항 출발(WE854, 03:30) → 인천국제공항 도착(08:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "1월 19일 출발 3박5일 1,199,000원",
+      "파라타항공 인천-심천 왕복",
+      "남해CC·은해CC·조경CC 3색 54홀",
+      "코트야드 바이 메리어트 포산 가오밍 3박",
+      "일정상 식사 · 그린피 · 전동카트 · 캐디피 포함"
+    ],
+    "includes": [
+      "왕복 항공권 (파라타항공), 공항세·유류할증료",
+      "코트야드 바이 메리어트 포산 가오밍 3박 (2인 1실)",
+      "일정상 식사 (조식 호텔식·중식 클럽식·석식 현지식)",
+      "그린피 18홀 × 3회 (54홀) · 전동카트 · 캐디피",
+      "여행자보험"
+    ],
+    "excludes": [
+      "공항 미팅·샌딩비 400위안",
+      "캐디팁 18홀 1인 150위안",
+      "싱글룸 1박 70,000원",
+      "싱글 전동카트 18홀 100위안",
+      "9홀 추가 시 조경CC 주중 90,000원·주말 100,000원 / 은해CC 주중 100,000원·주말 120,000원 (1인)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일 요금은 2인 1실 기준 1인 요금입니다.",
+      "객실 예약 취소 시 숙박 시설의 위약금 규정이 적용될 수 있습니다.",
+      "예정된 라운드나 제공 식사를 이용하지 못한 경우 해당 비용은 환불되지 않습니다.",
+      "항공 시간과 골프장 순서는 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-19",
+        "price": 1199000
+      }
+    ],
+    "image": "/images/guangzhou-yinhai-nanhai/yinhai-1.jpg",
+    "images": [
+      "/images/guangzhou-yinhai-nanhai/yinhai-1.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-1.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-2.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-2.jpg",
+      "/images/zhaoqing-resort-golf-club/course-1.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/guangzhou-yinhai-nanhai/yinhai-1.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-2.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-3.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-4.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-5.jpg",
+      "/images/guangzhou-yinhai-nanhai/yinhai-6.jpg",
+      "/images/zhaoqing-resort-golf-club/course-1.jpg",
+      "/images/zhaoqing-resort-golf-club/course-2.jpg",
+      "/images/zhaoqing-resort-golf-club/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-1.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-2.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-3.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-4.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-5.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-6.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-7.jpg",
+      "/images/guangzhou-courtyard-gaoming-busan/hotel-8.jpg"
+    ],
+    "priceUpdatedDate": "2026-12-22",
+    "seoIntro": "인천 출발 광저우 포산 골프여행 3박5일 상품으로, 파라타항공을 타고 코트야드 바이 메리어트 포산 가오밍에 머물며 남해·은해·조경CC 3색 54홀을 라운딩하는 1월 19일 지정일 골프패키지입니다.",
+    "seoKeywords": [
+      "광저우골프",
+      "광저우골프여행",
+      "포산골프",
+      "중국골프여행",
+      "남해CC",
+      "조경CC",
+      "은해CC",
+      "인천출발"
+    ],
+    "price": "1,199,000원~"
   }
 ]
