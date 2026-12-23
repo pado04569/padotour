@@ -221124,5 +221124,789 @@
         "status": "문의"
       }
     ]
+  },
+  {
+    "id": "china-hainan-meilangwan-trinity-3n5d-incheon",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "하이난",
+    "title": "[인천출발] 중국 하이난 골프여행 미량만CC 3박5일 54홀 온천리조트 카트·캐디피 포함 트리니티항공 1,510,000원부터",
+    "subtitle": "트리니티항공 인천-하이커우 (골프백+캐리어 20kg) · 미량만CC 54홀 · 미량만 온천리조트(메이랑완 샹멘 호텔) · 카트비·캐디피·미팅샌딩 포함 · 조식·석식 포함 · 목요일 출발 · 2인 출발",
+    "nights": 3,
+    "days": 5,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 × 3회)",
+    "minPeople": "2인부터 출발",
+    "period": "1/7, 1/14, 1/21, 2/18, 2/25 목요일 출발 (지정일)",
+    "hotel": "미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급 (2인 1실)",
+    "hotelDesc": "미량만CC와 이어진 온천 리조트로 천연온천과 야외수영장이 있습니다. 숙소에서 골프장까지 차로 약 2분이라 동선이 짧고, 라운드 뒤 온천으로 하루를 마무리합니다.",
+    "golfCourse": "미량만CC (18홀)",
+    "golfCourseDesc": "2012년 문을 연 18홀 파72 골프장(CJ 탄 설계)으로 리조트와 이어져 있고 전동카트가 페어웨이에 들어갈 수 있습니다. 둘째 날부터 하루 18홀씩 3회 라운딩하며, 그린피·카트비·캐디피가 포함되어 현지에서는 캐디팁만 냅니다.",
+    "productSummary": "트리니티항공 밤 비행기로 하이난 하이커우에 내려 청마이의 미량만 온천리조트(메이랑완 샹멘 호텔)에 3박 숙박하며 미량만CC에서 하루 18홀씩 54홀을 라운딩하는 목요일 출발 지정일 상품입니다.\n그린피·카트비·캐디피와 미팅샌딩, 조식·석식이 포함되고 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 하이커우",
+        "desc": "인천국제공항 트리니티항공 TW623 22:10 출발 → 하이커우 메이란 국제공항 02:00 도착(다음 날) → 직원 미팅 후 청마이 호텔 이동(약 40분) → 체크인 후 휴식 [호텔: 미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 2분) → 미량만CC 18홀 라운드 → 석식 후 호텔 휴식 [조식·석식 리조트식]"
+      },
+      {
+        "day": "3일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 2분) → 미량만CC 18홀 라운드 → 석식 후 호텔 휴식 [조식·석식 리조트식]"
+      },
+      {
+        "day": "4일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 및 체크아웃 → 미량만CC 18홀 라운드 → 석식 후 공항 이동 [조식·석식 리조트식]"
+      },
+      {
+        "day": "5일차",
+        "label": "하이커우 → 인천",
+        "desc": "하이커우 메이란 국제공항 트리니티항공 TW624 02:50 출발 → 인천국제공항 07:40 도착 후 해산"
+      }
+    ],
+    "highlights": [
+      "트리니티항공 인천-하이커우 직항 · 골프백+캐리어 20kg",
+      "미량만CC 하루 18홀 × 3회 · 54홀",
+      "그린피·카트비·캐디피·미팅샌딩 포함",
+      "미량만 온천리조트 · 조식·석식 포함",
+      "목요일 출발 지정일 · 2인 출발 · 1,510,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공, 유류할증료·세금 포함, 골프백+캐리어 합산 20kg)",
+      "미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급 (2인 1실)",
+      "조식·석식 (리조트식)",
+      "전 일정 그린피 + 카트비 + 캐디피",
+      "공항 미팅·샌딩 (연합 행사)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "캐디팁 (18홀 1인 150위안 · 27홀 250위안)",
+      "싱글카트 18홀 1인 100위안 · 싱글 캐디팁 18홀 200위안",
+      "싱글룸 1박 1인 50,000원 (원단 60,000원 · 구정 70,000원)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금입니다. 블록 좌석이라 모객 인원이 모자라거나 좌석이 빠지면 요금이 바뀔 수 있어 예약 때 확정 요금을 안내합니다.",
+      "항공 발권 후 취소하시면 항공료 100%, 출발 당일 취소하시면 상품가 100%가 취소 수수료로 부과됩니다.",
+      "2인 1카트·2인 1캐디가 기본이며, 골프장 사정에 따라 4인 1카트·4인 1캐디로 배정될 수 있습니다.",
+      "9홀 추가: 사전 신청 1인 10,000원(그린피) / 현지 추가 1인 400위안(그린피+카트비+캐디피).",
+      "미량만CC 2회 이상 라운딩 조건으로 일피랑CC(회당 1인 50,000원 추가)·서해안CC(18홀 80,000원 · 27홀 120,000원 · 36홀 160,000원 추가) 외부 라운딩으로 바꿀 수 있습니다.",
+      "수하물은 골프백 소지자에 한해 골프백+캐리어 합산 20kg까지입니다.",
+      "상기 일정은 항공사와 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-07",
+        "price": 1510000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1510000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1510000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1510000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1510000
+      }
+    ],
+    "price": "1,510,000원~",
+    "image": "/images/hainan-meilangwan-incheon/course-1.jpg",
+    "images": [
+      "/images/hainan-meilangwan-incheon/course-1.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-1.jpg",
+      "/images/hainan-meilangwan-incheon/course-2.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-2.jpg",
+      "/images/hainan-meilangwan-incheon/course-3.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/hainan-meilangwan-incheon/hotel-1.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-2.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-3.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-4.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-5.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-6.jpg"
+    ],
+    "courseImages": [
+      "/images/hainan-meilangwan-incheon/course-1.jpg",
+      "/images/hainan-meilangwan-incheon/course-2.jpg",
+      "/images/hainan-meilangwan-incheon/course-3.jpg",
+      "/images/hainan-meilangwan-incheon/course-4.jpg",
+      "/images/hainan-meilangwan-incheon/course-5.jpg",
+      "/images/hainan-meilangwan-incheon/course-6.jpg",
+      "/images/hainan-meilangwan-incheon/course-7.jpg",
+      "/images/hainan-meilangwan-incheon/course-8.jpg"
+    ],
+    "badge": "인천출발 신규",
+    "departure": "incheon",
+    "priceUpdatedDate": "2026-12-23",
+    "seoIntro": "인천 출발 중국 하이난 골프여행 3박5일 상품으로, 트리니티항공 직항으로 가서 청마이 미량만 온천리조트에 숙박하며 미량만CC에서 54홀을 라운딩하는 카트비·캐디피 포함 골프패키지입니다.",
+    "seoKeywords": [
+      "하이난골프",
+      "하이난골프여행",
+      "미량만CC",
+      "청마이골프",
+      "트리니티항공",
+      "인천출발"
+    ],
+    "displayTitle": "미량만CC 3박5일 골프여행",
+    "closedDates": []
+  },
+  {
+    "id": "china-hainan-meilangwan-trinity-4n6d-incheon",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "하이난",
+    "title": "[인천출발] 중국 하이난 골프여행 미량만CC 4박6일 72홀 온천리조트 카트·캐디피 포함 트리니티항공 1,660,000원부터",
+    "subtitle": "트리니티항공 인천-하이커우 (골프백+캐리어 20kg) · 미량만CC 72홀 · 미량만 온천리조트(메이랑완 샹멘 호텔) · 카트비·캐디피·미팅샌딩 포함 · 조식·석식 포함 · 일요일 출발 · 2인 출발",
+    "nights": 4,
+    "days": 6,
+    "courses": 1,
+    "roundsIncluded": 4,
+    "holes": "72홀 (18홀 × 4회)",
+    "minPeople": "2인부터 출발",
+    "period": "12/27, 1/3, 1/17, 1/24, 2/28 일요일 출발 (지정일)",
+    "hotel": "미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급 (2인 1실)",
+    "hotelDesc": "미량만CC와 이어진 온천 리조트로 천연온천과 야외수영장이 있습니다. 숙소에서 골프장까지 차로 약 2분이라 동선이 짧고, 라운드 뒤 온천으로 하루를 마무리합니다.",
+    "golfCourse": "미량만CC (18홀)",
+    "golfCourseDesc": "2012년 문을 연 18홀 파72 골프장(CJ 탄 설계)으로 리조트와 이어져 있고 전동카트가 페어웨이에 들어갈 수 있습니다. 둘째 날부터 하루 18홀씩 4회 라운딩하며, 그린피·카트비·캐디피가 포함되어 현지에서는 캐디팁만 냅니다.",
+    "productSummary": "트리니티항공 밤 비행기로 하이난 하이커우에 내려 청마이의 미량만 온천리조트(메이랑완 샹멘 호텔)에 4박 숙박하며 미량만CC에서 하루 18홀씩 72홀을 라운딩하는 일요일 출발 지정일 상품입니다.\n그린피·카트비·캐디피와 미팅샌딩, 조식·석식이 포함되고 2인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 하이커우",
+        "desc": "인천국제공항 트리니티항공 TW623 22:10 출발 → 하이커우 메이란 국제공항 02:00 도착(다음 날) → 직원 미팅 후 청마이 호텔 이동(약 40분) → 체크인 후 휴식 [호텔: 미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급]"
+      },
+      {
+        "day": "2일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 2분) → 미량만CC 18홀 라운드 → 석식 후 호텔 휴식 [조식·석식 리조트식]"
+      },
+      {
+        "day": "3일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 2분) → 미량만CC 18홀 라운드 → 석식 후 호텔 휴식 [조식·석식 리조트식]"
+      },
+      {
+        "day": "4일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동(약 2분) → 미량만CC 18홀 라운드 → 석식 후 호텔 휴식 [조식·석식 리조트식]"
+      },
+      {
+        "day": "5일차",
+        "label": "미량만CC 18홀",
+        "desc": "호텔 조식 및 체크아웃 → 미량만CC 18홀 라운드 → 석식 후 공항 이동 [조식·석식 리조트식]"
+      },
+      {
+        "day": "6일차",
+        "label": "하이커우 → 인천",
+        "desc": "하이커우 메이란 국제공항 트리니티항공 TW624 02:50 출발 → 인천국제공항 07:40 도착 후 해산"
+      }
+    ],
+    "highlights": [
+      "트리니티항공 인천-하이커우 직항 · 골프백+캐리어 20kg",
+      "미량만CC 하루 18홀 × 4회 · 72홀",
+      "그린피·카트비·캐디피·미팅샌딩 포함",
+      "미량만 온천리조트 · 조식·석식 포함",
+      "일요일 출발 지정일 · 2인 출발 · 1,660,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공, 유류할증료·세금 포함, 골프백+캐리어 합산 20kg)",
+      "미량만 온천리조트(메이랑완 샹멘 호텔) 또는 동급 (2인 1실)",
+      "조식·석식 (리조트식)",
+      "전 일정 그린피 + 카트비 + 캐디피",
+      "공항 미팅·샌딩 (연합 행사)",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "캐디팁 (18홀 1인 150위안 · 27홀 250위안)",
+      "싱글카트 18홀 1인 100위안 · 싱글 캐디팁 18홀 200위안",
+      "싱글룸 1박 1인 50,000원 (원단 60,000원 · 구정 70,000원)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금입니다. 블록 좌석이라 모객 인원이 모자라거나 좌석이 빠지면 요금이 바뀔 수 있어 예약 때 확정 요금을 안내합니다.",
+      "항공 발권 후 취소하시면 항공료 100%, 출발 당일 취소하시면 상품가 100%가 취소 수수료로 부과됩니다.",
+      "2인 1카트·2인 1캐디가 기본이며, 골프장 사정에 따라 4인 1카트·4인 1캐디로 배정될 수 있습니다.",
+      "9홀 추가: 사전 신청 1인 10,000원(그린피) / 현지 추가 1인 400위안(그린피+카트비+캐디피).",
+      "미량만CC 2회 이상 라운딩 조건으로 일피랑CC(회당 1인 50,000원 추가)·서해안CC(18홀 80,000원 · 27홀 120,000원 · 36홀 160,000원 추가) 외부 라운딩으로 바꿀 수 있습니다.",
+      "수하물은 골프백 소지자에 한해 골프백+캐리어 합산 20kg까지입니다.",
+      "상기 일정은 항공사와 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2026-12-27",
+        "price": 1660000
+      },
+      {
+        "date": "2027-01-03",
+        "price": 1670000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1690000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1690000
+      }
+    ],
+    "price": "1,660,000원~",
+    "image": "/images/hainan-meilangwan-incheon/course-1.jpg",
+    "images": [
+      "/images/hainan-meilangwan-incheon/course-1.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-1.jpg",
+      "/images/hainan-meilangwan-incheon/course-2.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-2.jpg",
+      "/images/hainan-meilangwan-incheon/course-3.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/hainan-meilangwan-incheon/hotel-1.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-2.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-3.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-4.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-5.jpg",
+      "/images/hainan-meilangwan-incheon/hotel-6.jpg"
+    ],
+    "courseImages": [
+      "/images/hainan-meilangwan-incheon/course-1.jpg",
+      "/images/hainan-meilangwan-incheon/course-2.jpg",
+      "/images/hainan-meilangwan-incheon/course-3.jpg",
+      "/images/hainan-meilangwan-incheon/course-4.jpg",
+      "/images/hainan-meilangwan-incheon/course-5.jpg",
+      "/images/hainan-meilangwan-incheon/course-6.jpg",
+      "/images/hainan-meilangwan-incheon/course-7.jpg",
+      "/images/hainan-meilangwan-incheon/course-8.jpg"
+    ],
+    "badge": "인천출발 신규",
+    "departure": "incheon",
+    "priceUpdatedDate": "2026-12-23",
+    "seoIntro": "인천 출발 중국 하이난 골프여행 4박6일 상품으로, 트리니티항공 직항으로 가서 청마이 미량만 온천리조트에 숙박하며 미량만CC에서 72홀을 라운딩하는 카트비·캐디피 포함 골프패키지입니다.",
+    "seoKeywords": [
+      "하이난골프",
+      "하이난골프여행",
+      "미량만CC",
+      "청마이골프",
+      "트리니티항공",
+      "인천출발"
+    ],
+    "displayTitle": "미량만CC 4박6일 골프여행",
+    "closedDates": []
+  },
+  {
+    "id": "laos-vientiane-special-0107-daegu",
+    "country": "라오스",
+    "countryCode": "other",
+    "region": "비엔티안",
+    "departure": "daegu",
+    "badge": "대구출발 특가",
+    "priceUpdatedDate": "2026-12-23",
+    "subtitle": "트리니티항공 대구-비엔티안 직항 전세기 · 5성급 호텔 3박 · 롱비엔CC · 레이크뷰CC · 메콩 또는 부영CC 18홀 × 3회 · 캐디피·카트비 포함 · 석식 3회 · 전신 마사지 60분 · 1/7·1/14 출발 · 4명부터",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 × 3회)",
+    "minPeople": "4인부터 출발 (4명이면 우리 일행만 단독 행사)",
+    "period": "2027년 1월 7일 · 1월 14일 목요일 출발 (3박5일)",
+    "hotel": "무엉탄 럭셔리 비엔티안 또는 더 유은 호텔 (5성급, 2인 1실, 출발 3일 전 확정)",
+    "hotelDesc": "비엔티안 시내의 5성급 호텔(무엉탄 럭셔리 비엔티안 또는 더 유은 호텔)에서 3박하며, 호텔은 출발 3일 전에 확정됩니다. 5명이 함께 가시면 1명의 싱글룸 차지를 받지 않습니다.",
+    "golfCourse": "롱비엔CC · 레이크뷰CC · 메콩 또는 부영CC (18홀 × 3회)",
+    "golfCourseDesc": "롱비엔CC·레이크뷰CC·메콩CC 또는 부영CC에서 하루 18홀씩 3회 라운딩합니다. 그린피·캐디피·카트비(2인 1카트)가 포함되며, 라운드 뒤 오후는 자유 일정입니다. 캐디팁과 클럽하우스 중식은 별도입니다.",
+    "productSummary": "대구에서 트리니티항공 직항 전세기로 라오스 비엔티안에 가서 5성급 호텔에 3박하며 롱비엔CC·레이크뷰CC·메콩 또는 부영CC에서 18홀씩 3회 라운딩하는 1월 7일·14일 출발 특가 일정입니다.\n석식 3회(수끼·무제한 삼겹살·한식)와 전신 마사지 60분이 포함되고, 4명부터 우리 일행만 단독으로 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "대구 → 비엔티안",
+        "desc": "대구국제공항 트리니티항공 직항 TW0135 22:00 출발 → 비엔티안 왓따이 국제공항 01:35 도착(다음 날) → 가이드 미팅 후 5성급 호텔 이동 · 체크인 및 휴식"
+      },
+      {
+        "day": "2일차",
+        "label": "골프 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 롱비엔·레이크뷰·부영·메콩 중 18홀 라운드 → 자유 시간 → 석식(수끼) · 전신 마사지 60분 [조식 호텔식 · 중식 불포함 · 석식 수끼]"
+      },
+      {
+        "day": "3일차",
+        "label": "골프 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 18홀 라운드 → 자유 시간 → 석식(무제한 삼겹살) [조식 호텔식 · 중식 불포함 · 석식 삼겹살]"
+      },
+      {
+        "day": "4일차",
+        "label": "골프 18홀 → 공항",
+        "desc": "호텔 조식 후 체크아웃 · 골프장 이동 → 18홀 라운드 → 열대과일 디저트 → 석식(한식) 후 공항 이동 [조식 호텔식 · 중식 불포함 · 석식 한식]"
+      },
+      {
+        "day": "5일차",
+        "label": "비엔티안 → 대구",
+        "desc": "비엔티안 왓따이 국제공항 TW0136 02:35 출발 → 대구국제공항 09:00 도착 후 해산"
+      }
+    ],
+    "highlights": [
+      "트리니티항공 대구-비엔티안 직항 전세기",
+      "롱비엔CC · 레이크뷰CC · 메콩 또는 부영CC 18홀 × 3회 (54홀)",
+      "캐디피·카트비 포함 · 노쇼핑",
+      "석식 3회 · 전신 마사지 60분 · 열대과일 디저트",
+      "1월 7일·14일 출발 · 4명부터 단독 행사 · 1,299,000원"
+    ],
+    "includes": [
+      "왕복 항공권 (트리니티항공 직항 전세기, 유류할증료·세금 포함)",
+      "비엔티안 5성급 호텔 3박 (무엉탄 럭셔리 또는 더 유은 호텔, 2인 1실)",
+      "전 일정 호텔 조식, 석식 3회 (수끼·무제한 삼겹살·한식)",
+      "18홀 그린피 + 캐디피 + 카트비(2인 1카트) 3회",
+      "공항 미팅 · 전용 차량 · 한국인 가이드",
+      "전신 마사지 60분 · 열대과일 디저트",
+      "노쇼핑",
+      "여행자보험"
+    ],
+    "excludes": [
+      "가이드·기사 경비 1인 $50 (현지 지불)",
+      "캐디팁 (18홀 1인 $15, 롱비엔CC $16)",
+      "클럽하우스 중식",
+      "마사지 팁",
+      "싱글카트 18홀 $15~$25 (5명일 때)",
+      "행사 외 개별 일정 1인 $100 · 선택관광(마사지 2시간 $40 · 시내관광 $20)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "1월 7일·14일 두 번만 출발하는 특가이며, 4명부터 우리 일행만 단독 행사로 진행합니다. 5명이면 1명의 싱글룸 차지를 받지 않습니다(싱글카트 별도).",
+      "전세기 특별 좌석이라 예약 후 취소하시면 항공료 전액이 취소 수수료로 부과됩니다. 여권 사본을 받고 완납 후 수배합니다.",
+      "호텔은 무엉탄 럭셔리 비엔티안 또는 더 유은 호텔 중 출발 3일 전에 확정됩니다.",
+      "골프장 순서와 티업 시간은 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "seoIntro": "대구 출발 라오스 비엔티안 골프여행 1월 특가로, 트리니티항공 직항 전세기를 타고 롱비엔CC·레이크뷰CC·메콩 또는 부영CC에서 18홀씩 3회 라운딩하는 3박5일 상품입니다.",
+    "seoKeywords": [
+      "라오스골프",
+      "비엔티안골프",
+      "라오스골프여행",
+      "대구출발",
+      "레이크뷰CC",
+      "겨울골프"
+    ],
+    "image": "/images/vientiane-busan/course-longvien-1.jpg",
+    "images": [
+      "/images/vientiane-busan/course-longvien-1.jpg",
+      "/images/vientiane-busan/course-lakeview-1.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-1.jpg",
+      "/images/vientiane-busan/course-mekong-1.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-2.jpg",
+      "/images/vientiane-busan/course-lakeview-2.jpg"
+    ],
+    "courseImages": [
+      "/images/vientiane-busan/course-longvien-1.jpg",
+      "/images/vientiane-busan/course-lakeview-1.jpg",
+      "/images/vientiane-busan/course-mekong-1.jpg",
+      "/images/vientiane-busan/course-longvien-2.jpg",
+      "/images/vientiane-busan/course-lakeview-2.jpg",
+      "/images/vientiane-busan/course-booyoung-1.jpg",
+      "/images/vientiane-busan/course-longvien-3.jpg",
+      "/images/vientiane-busan/course-lakeview-3.jpg",
+      "/images/vientiane-busan/course-mekong-2.jpg",
+      "/images/vientiane-busan/course-booyoung-2.jpg",
+      "/images/vientiane-busan/course-booyoung-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/vientiane-busan/hotel-muongthanh-1.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-2.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-3.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-4.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-5.jpg",
+      "/images/vientiane-busan/hotel-muongthanh-6.jpg"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-07",
+        "price": 1299000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1299000
+      }
+    ],
+    "price": "1,299,000원~",
+    "title": "[대구출발] 라오스 비엔티안 골프여행 1월 특가 롱비엔·레이크뷰·메콩 또는 부영 3박5일 54홀 트리니티항공 직항 1,299,000원부터",
+    "displayTitle": "라오스 비엔티안 1월 특가 골프여행",
+    "closedDates": []
+  },
+  {
+    "id": "vietnam-hanoi-bacninh-3color-busan",
+    "country": "베트남",
+    "countryCode": "vietnam",
+    "region": "하노이",
+    "title": "[부산출발] 베트남 하노이 골프여행 박닌 VIP 3색 3박5일 54홀 스톤하이랜드·콘힐·엠버힐스 르 인도차이나 5성 비엣젯 1,049,000원부터",
+    "subtitle": "비엣젯항공 부산-하노이 (수하물 20kg) · 스톤하이랜드CC · 콘힐CC · 엠버힐스CC 3색 54홀 · 5성급 르 인도차이나 호텔(박닌) 또는 동급 · 조식·클럽 중식 · 입국 패스트트랙",
+    "nights": 3,
+    "days": 5,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 × 3회, 골프장 순서 지정 불가)",
+    "minPeople": "2인부터 출발",
+    "period": "2027년 1월 22일 ~ 3월 23일 출발 (출발일별 요금)",
+    "hotel": "5성급 르 인도차이나 호텔 & 스파 (박닌) 또는 동급 (2인 1실)",
+    "hotelDesc": "박닌 시내 중심의 5성급 호텔로 레스토랑과 수영장을 갖추고 있고, 한국 식당·카페·마트가 걸어서 5분 안에 모여 있습니다. 공항에서 약 40분, 각 골프장까지 25~40분 거리입니다. 싱글룸은 1박 1인 50,000원(사전 신청, 현지 추가 시 60,000원)이 추가됩니다.",
+    "golfCourse": "스톤하이랜드CC · 콘힐CC · 엠버힐스CC 3색",
+    "golfCourseDesc": "하노이 동북쪽 박닌 인근 세 골프장을 하루 한 곳씩 라운딩합니다. 스톤하이랜드CC는 2023년 문을 연 코스로 석회암 절벽과 호수 풍경이 인상적이고, 콘힐CC는 2024년 개장한 27홀 챔피언십 코스로 계곡과 호수를 따라 넓은 페어웨이가 이어지며, 엠버힐스CC는 고저차와 전략적인 벙커 배치로 난도가 높은 산악형 코스입니다. 그린피가 포함되며 카트비+캐디피는 출발 전에 따로 냅니다.",
+    "productSummary": "비엣젯항공 오전 비행기로 부산에서 하노이에 내려 박닌의 5성급 르 인도차이나 호텔에 3박하며 스톤하이랜드CC·콘힐CC·엠버힐스CC에서 하루 18홀씩 54홀을 라운딩하는 3색 골프 상품입니다.\n그린피와 조식·클럽 중식, 하노이 입국 패스트트랙이 포함되고 2인부터 출발합니다(노가이드, 카카오톡 안내).",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "부산 → 하노이",
+        "desc": "김해국제공항 비엣젯항공 VJ981 08:10 출발 → 하노이 노이바이 국제공항 10:40 도착(입국 패스트트랙) → 기사 미팅 후 중식(쌀국수) · 간단한 시내 관광 → 박닌 이동 → 호텔 체크인 후 자유 석식·휴식 [호텔: 르 인도차이나 호텔 또는 동급 2인 1실]"
+      },
+      {
+        "day": "2일차",
+        "label": "골프 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 스톤하이랜드·콘힐·엠버힐스 중 18홀 라운드 · 클럽 중식 → 호텔 이동 후 자유 석식 [조식 호텔식 · 중식 클럽식]"
+      },
+      {
+        "day": "3일차",
+        "label": "골프 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 18홀 라운드 · 클럽 중식 → 호텔 이동 후 자유 석식 [조식 호텔식 · 중식 클럽식]"
+      },
+      {
+        "day": "4일차",
+        "label": "골프 18홀 → 공항",
+        "desc": "호텔 조식 및 체크아웃 → 18홀 라운드 · 클럽 중식 → 자유 시간 후 하노이 공항 이동 [조식 호텔식 · 중식 클럽식]"
+      },
+      {
+        "day": "5일차",
+        "label": "하노이 → 부산",
+        "desc": "하노이 노이바이 국제공항 비엣젯항공 VJ982 01:05 출발 → 김해국제공항 07:10 도착 후 해산"
+      }
+    ],
+    "highlights": [
+      "비엣젯항공 부산-하노이, 수하물 20kg",
+      "스톤하이랜드CC · 콘힐CC · 엠버힐스CC 3색 54홀",
+      "5성급 르 인도차이나 호텔(박닌) · 한국 식당 도보 거리",
+      "조식·클럽 중식 · 입국 패스트트랙",
+      "1월 22일~3월 23일 출발 · 2인 출발 · 1,049,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (비엣젯항공, 유류할증료·세금 포함, 위탁수하물 20kg)",
+      "5성급 르 인도차이나 호텔 또는 동급 3박 (2인 1실)",
+      "조식(호텔식)·중식(클럽식, 1일차 쌀국수)",
+      "그린피 (18홀 × 3회)",
+      "전용 차량 및 기사",
+      "하노이 입국 패스트트랙",
+      "여행자보험"
+    ],
+    "excludes": [
+      "미팅·샌딩비 (4인 이상 1인 $60 · 3인 $80 · 2인 $120)",
+      "카트비+캐디피 18홀 1인 $55 (54홀 $165 = 220,000원, 출발 전 지불)",
+      "캐디팁 (18홀 50만 동 또는 $20)",
+      "석식 (호텔 주변 자유 석식)",
+      "싱글룸 1박 50,000원(현지 60,000원) · 싱글카트 18홀 30,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금입니다. 기준 항공료를 넘으면 추가 요금이 생길 수 있고, 베트남항공으로 바꾸면 추가 요금이 있습니다.",
+      "비엣젯항공은 발권 후 취소하면 항공료를 돌려받을 수 없습니다.",
+      "출발 30일 전부터 현지 취소 수수료가 생기며, 현지에서 임의로 라운드를 빼도 환불되지 않습니다.",
+      "가이드가 없는 상품입니다. 1일차 호텔에서 미팅 후 차량 번호·출발 시간은 대표자 카카오톡으로 안내합니다.",
+      "골프장 순서는 지정할 수 없으며 티업 시간은 현지 사정에 따라 바뀔 수 있습니다.",
+      "상기 일정은 항공사와 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-22",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1049000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1049000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1049000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1199000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1149000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1049000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1049000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1049000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1299000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1299000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1299000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1299000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1249000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1199000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1249000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1099000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1099000
+      }
+    ],
+    "price": "1,049,000원~",
+    "image": "/images/bacninh-2color/stone-1.jpg",
+    "images": [
+      "/images/bacninh-2color/stone-1.jpg",
+      "/images/bacninh-2color/hotel-1.jpg",
+      "/images/bacninh-3color-busan/conhill-2.jpg",
+      "/images/bacninh-2color/amber-1.jpg",
+      "/images/bacninh-2color/hotel-2.jpg",
+      "/images/bacninh-3color-busan/conhill-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/bacninh-2color/hotel-1.jpg",
+      "/images/bacninh-2color/hotel-2.jpg",
+      "/images/bacninh-2color/hotel-3.jpg",
+      "/images/bacninh-2color/hotel-4.jpg",
+      "/images/bacninh-2color/hotel-5.jpg",
+      "/images/bacninh-2color/hotel-6.jpg"
+    ],
+    "courseImages": [
+      "/images/bacninh-2color/stone-1.jpg",
+      "/images/bacninh-3color-busan/conhill-2.jpg",
+      "/images/bacninh-2color/amber-1.jpg",
+      "/images/bacninh-2color/stone-2.jpg",
+      "/images/bacninh-3color-busan/conhill-3.jpg",
+      "/images/bacninh-2color/amber-2.jpg",
+      "/images/bacninh-2color/stone-3.jpg",
+      "/images/bacninh-2color/stone-4.jpg",
+      "/images/bacninh-3color-busan/conhill-4.jpg",
+      "/images/bacninh-3color-busan/conhill-1.jpg",
+      "/images/bacninh-2color/amber-3.jpg",
+      "/images/bacninh-2color/amber-4.jpg"
+    ],
+    "badge": "부산출발 신규",
+    "departure": "busan",
+    "priceUpdatedDate": "2026-12-23",
+    "seoIntro": "부산 출발 베트남 하노이 골프여행 3박5일 상품으로, 박닌의 5성급 르 인도차이나 호텔에 숙박하며 스톤하이랜드CC·콘힐CC·엠버힐스CC에서 54홀을 라운딩하는 비엣젯항공 VIP 3색 골프패키지입니다.",
+    "seoKeywords": [
+      "하노이골프",
+      "하노이골프여행",
+      "박닌골프",
+      "스톤하이랜드",
+      "콘힐",
+      "엠버힐스",
+      "부산출발"
+    ],
+    "displayTitle": "박닌 VIP 3색 골프여행",
+    "closedDates": [
+      {
+        "date": "2027-01-02",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-08",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-14",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-15",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-18",
+        "status": "문의"
+      },
+      {
+        "date": "2027-01-19",
+        "status": "문의"
+      }
+    ]
   }
 ]
