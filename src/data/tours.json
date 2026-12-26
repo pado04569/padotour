@@ -222955,5 +222955,155 @@
       "3": "추가요금 없음"
     },
     "closedDates": []
+  },
+  {
+    "id": "china-fuzhou-sheraton-fuqing-3color-mf-incheon",
+    "country": "중국",
+    "countryCode": "china",
+    "region": "푸저우",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2026-12-26",
+    "title": "[인천출발] 중국 푸저우 골프여행 마조·신동양·해협 3색 3박4일 54홀 쉐라톤 푸칭 5성 시내관광 2회 샤먼항공 직항 1,190,000원부터",
+    "subtitle": "샤먼항공 인천-푸저우 직항(수하물 23kg+골프백 1PC) · 마조·신동양·해협 중 18홀씩 · 5성 쉐라톤 푸칭 3박 · 시내관광 2회 · 1월 10회 · 2인부터",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (0/18/18/18홀)\n마조CC · 신동양CC · 해협CC 중",
+    "minPeople": "2인부터",
+    "period": "2027년 1/1·1/2·1/5·1/6·1/7·1/9·1/10·1/12·1/13·1/15 출발 (1월 SPOT 특가)",
+    "hotel": "쉐라톤 푸칭 호텔 (5성, 2인 1실)",
+    "hotelDesc": "푸저우 남쪽 푸칭 시내 중심에 있는 5성급 쉐라톤 호텔로, 걸어서 5분 거리에 대형 쇼핑몰(완다 몰)이 있어 저녁 시간을 보내기 좋습니다. 호텔을 옮기지 않고 3박합니다.",
+    "golfCourse": "마조CC · 신동양CC · 해협CC",
+    "golfCourseDesc": "바다가 보이는 27홀 마조CC, 도심 가까운 27홀 신동양CC, 공항에서 가장 가깝고 페어웨이가 넓은 18홀 해협CC 가운데 하루 18홀씩 3일 라운딩합니다. 골프장 순서는 현지 사정에 따라 정해집니다.",
+    "productSummary": "샤먼항공 직항으로 푸저우에 가서 5성 쉐라톤 푸칭 호텔에 3박하며 마조·신동양·해협CC에서 54홀을 라운딩하고, 야시장·삼방칠항·연태산 공원·아울렛 중 2곳을 둘러보는 1월 특가 상품입니다.\n항공(수하물 23kg+골프백)·호텔·그린피·조식·석식 1회·관광 차량·가이드가 포함되고, 카트비+캐디피와 미팅·샌딩비는 현지에서 냅니다. 2명부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 푸저우",
+        "desc": "인천국제공항 출발(샤먼항공 MF878, 20:35) → 푸저우 국제공항 도착(22:25) → 가이드 미팅 후 호텔 체크인 및 휴식 [석식 불포함] [호텔: 쉐라톤 푸칭]"
+      },
+      {
+        "day": "2일차",
+        "label": "18홀 + 시내관광",
+        "desc": "호텔 조식 후 골프장 이동 → 마조·신동양·해협CC 중 18홀 라운딩 → 야시장·삼방칠항·연태산 공원·아울렛 중 1곳 관광 → 호텔 투숙 [조식 호텔식 / 중식 불포함 / 석식 현지식]"
+      },
+      {
+        "day": "3일차",
+        "label": "18홀 + 시내관광",
+        "desc": "호텔 조식 후 골프장 이동 → 마조·신동양·해협CC 중 18홀 라운딩 → 야시장·삼방칠항·연태산 공원·아울렛 중 1곳 관광 → 호텔 투숙 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "18홀 → 인천",
+        "desc": "호텔 조식 후 골프장 이동 → 마조·신동양·해협CC 중 18홀 라운딩 → 공항 이동 → 푸저우 출발(MF877, 15:30) → 인천 도착(19:00) [조식 호텔식 / 중식·석식 불포함]"
+      }
+    ],
+    "highlights": [
+      "샤먼항공 인천-푸저우 직항 · 수하물 23kg + 골프백 1PC",
+      "5성 쉐라톤 푸칭 3박 · 완다 몰 도보 5분",
+      "마조·신동양·해협 3색 54홀",
+      "시내관광 2회 포함 (야시장·삼방칠항·연태산 공원·아울렛 중)",
+      "1월 10회 출발 1,190,000원부터 · 2인부터"
+    ],
+    "includes": [
+      "왕복 항공권 (샤먼항공, 수하물 23kg + 골프백 1PC)",
+      "쉐라톤 푸칭 호텔 3박 (2인 1실)",
+      "전 일정 18홀 그린피 (3회)",
+      "조식 3회 · 석식 1회 (현지식)",
+      "관광 2회 이동 차량비",
+      "가이드",
+      "여행자보험"
+    ],
+    "excludes": [
+      "공항 미팅·샌딩비 (1인 400위안, 현지 지불)",
+      "카트비+캐디피 (18홀당 1인 300위안, 2인 1캐디, 현지 지불)",
+      "캐디팁 (18홀당 1인 150위안)",
+      "일정표에 없는 식사",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "1월 SPOT 특가로 항공 좌석·객실이 한정돼 선착순 마감되며, 예약 때 좌석과 확정 요금을 안내합니다.",
+      "출발일 기준 비수기 15일 이내, 현지 공휴일 31일 이내 취소 시 전액 취소료가 붙습니다. 항공은 별도 수수료가 붙고 환불이 안 될 수 있습니다.",
+      "관광 명소 방문은 서비스로 제공되는 일정이라 현지 사정으로 바뀔 수 있으며, 빠지더라도 따로 환불되지 않습니다.",
+      "여권 유효기간이 출발일 기준 6개월 이상 남아 있어야 하며, 긴급 여권으로는 무비자 입국이 안 됩니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-01",
+        "price": 1290000
+      },
+      {
+        "date": "2027-01-02",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1350000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1190000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1230000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1350000
+      }
+    ],
+    "price": "1,190,000원~",
+    "image": "/images/china-fuzhou-sheraton-fuqing/course-1.jpg",
+    "images": [
+      "/images/china-fuzhou-sheraton-fuqing/course-1.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/hotel-1.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/course-2.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/hotel-2.jpg",
+      "/images/xiamen-quanzhou-mazu-incheon/course-1.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/china-fuzhou-sheraton-fuqing/course-1.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/course-2.jpg",
+      "/images/xiamen-quanzhou-mazu-incheon/course-1.jpg",
+      "/images/xiamen-quanzhou-mazu-incheon/course-2.jpg",
+      "/images/china-fuzhou-haixia/course-1.jpg",
+      "/images/china-fuzhou-haixia/course-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/china-fuzhou-sheraton-fuqing/hotel-1.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/hotel-2.jpg",
+      "/images/china-fuzhou-sheraton-fuqing/hotel-3.jpg"
+    ],
+    "seoIntro": "인천 출발 중국 푸저우 골프여행 3박4일 상품으로, 샤먼항공 직항을 타고 5성 쉐라톤 푸칭 호텔에 머물며 마조·신동양·해협CC에서 54홀을 라운딩하고 시내관광 2회를 즐기는 골프패키지입니다.",
+    "seoKeywords": [
+      "푸저우골프",
+      "푸저우골프여행",
+      "마조CC",
+      "쉐라톤푸칭",
+      "샤먼항공",
+      "인천출발"
+    ],
+    "displayTitle": "푸저우 마조·신동양·해협 3색 쉐라톤 푸칭 3박4일",
+    "closedDates": []
   }
 ]
