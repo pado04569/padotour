@@ -5,7 +5,7 @@ import { getRedis } from "@/lib/redis";
 import { stayText } from "@/lib/stay";
 import { isValidPhone } from "@/lib/inquiryForm";
 import { getPartnerInfo, partnerText } from "@/lib/partnerMap";
-import { departurePriceText } from "@/lib/inquiryPrice";
+import { departurePriceText, dateRequired } from "@/lib/inquiryPrice";
 import { INQUIRY_QUEUE_KEY } from "@/lib/inquiryQueue";
 
 // 전화번호로 예약문의 내역을 조회할 수 있도록 저장한다 (사장님 요청 2026-09-23).
@@ -250,6 +250,11 @@ export async function POST(req: NextRequest) {
   if (!phone || !people || !departureDate) {
     await notifyRejected("필수 항목 누락(출발일·인원·연락처)", rejected);
     return NextResponse.json({ error: "필수 항목 누락" }, { status: 400 });
+  }
+  // 출발일을 고를 수 있는 상품인데 날짜 없이("미정") 들어오면 접수하지 않는다 (사장님 2026-12-29)
+  if (await dateRequired(tourId, departureDate)) {
+    await notifyRejected("출발일 미선택(미정)", rejected);
+    return NextResponse.json({ error: "출발일을 선택해 주세요" }, { status: 400 });
   }
   // 연락할 수 없는 번호는 접수하지 않는다 — 오타 번호로 "접수 완료"가 뜨면 손님도 우리도 모른 채 문의가 사라진다 (2026-10-09)
   if (!isValidPhone(String(phone))) {

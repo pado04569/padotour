@@ -47,6 +47,7 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
   const [showPrivacy, setShowPrivacy] = useState(false);
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const needDateRef = useRef(false);
   useEffect(() => onTourDate((s) => { setSel(s); setSent(false); }), []);
   // 목록에서 검색한 인원(?people=)을 이어받는다. 최소 출발 인원보다 적으면 조용히 바꾸지 않고 이유를 알려 준다 (사장님 A안 10/25, 챗GPT 감사 10/27)
   useEffect(() => {
@@ -57,7 +58,7 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
     if (short && minPeople != null) { setPeople(String(minPeople)); setPeopleNotice(short); }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // 달력 요약칸의 '예약문의'를 누르면 바로 입력 창 (사장님 지시 10/25)
-  useEffect(() => onInquiryOpen(() => { setModal(true); if (!openedOnce.current) { openedOnce.current = true; track("inquiry_open", { item_name: tourTitle, method: "panel" }); } }), []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => onInquiryOpen(() => { if (needDateRef.current) { goCalendar(); return; } setModal(true); if (!openedOnce.current) { openedOnce.current = true; track("inquiry_open", { item_name: tourTitle, method: "panel" }); } }), []); // eslint-disable-line react-hooks/exhaustive-deps
 
   // 휴대폰 고정 바가 카카오 채팅 버튼을 가리지 않게 — 바 높이만큼 올린다 (지시서 6)
   useEffect(() => {
@@ -95,7 +96,10 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
   const openedOnce = useRef(false);
   const startedOnce = useRef(false);
   const submittingRef = useRef(false);
+  const needDate = hasCalendar && !sel;
+  needDateRef.current = needDate; // 출발일을 고를 수 있는데 아직 안 골랐으면 문의 창 대신 달력으로 (사장님 2026-12-29)
   const openModal = () => {
+    if (needDate) { goCalendar(); return; }
     setModal(true);
     if (!openedOnce.current) {
       openedOnce.current = true;
@@ -111,7 +115,7 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    if (!isValidPhone(phone) || !agreed || submittingRef.current) return;
+    if (needDate || !isValidPhone(phone) || !agreed || submittingRef.current) return;
     submittingRef.current = true;
     setSending(true);
     try {
@@ -280,10 +284,15 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
               <form onSubmit={handleSubmit} className="space-y-5 sm:space-y-3.5">
                 <div className="rounded-xl bg-slate-50 border border-slate-200 px-4 py-3.5 text-[15px] text-slate-700 space-y-1 break-keep">
                   <p className="font-bold text-slate-900 line-clamp-2">{tourTitle}</p>
-                  <p>{sel ? `${fmtDate(sel.date)} 출발 · ${selNights}박 ${selDays}일${returnDate ? ` · ${returnDate} 귀국` : ""}` : "출발일 미정 (상담 때 함께 정해요)"}</p>
+                  <p>{sel ? `${fmtDate(sel.date)} 출발 · ${selNights}박 ${selDays}일${returnDate ? ` · ${returnDate} 귀국` : ""}` : (hasCalendar ? "출발일을 먼저 선택해 주세요" : "출발일 미정 (상담 때 함께 정해요)")}</p>
                   {sel && <p className="font-bold text-slate-700">선택일 1인 요금 <b className="text-red-600">{fmtWon(sel.price)}</b></p>}
                   {peopleBlock}
                 </div>
+                {needDate && (
+                  <p className="text-[14px] font-bold text-red-600 break-keep">출발일을 먼저 선택해 주세요.{" "}
+                    <button type="button" onClick={() => { setModal(false); goCalendar(); }} className="underline">달력에서 고르기</button>
+                  </p>
+                )}
                 <div>
                   <label className="text-[14px] font-bold text-gray-600 mb-1 block">인원수</label>
                   {peopleSelect}
@@ -321,7 +330,7 @@ export default function InquiryDock({ tourId, tourTitle, nights, days, peopleCon
                 </div>
                 <button
                   type="submit"
-                  disabled={sending || !isValidPhone(phone) || !agreed}
+                  disabled={sending || needDate || !isValidPhone(phone) || !agreed}
                   className="w-full min-h-14 bg-blue-600 hover:bg-blue-700 disabled:bg-gray-300 text-white font-black rounded-xl text-[17px] transition-colors"
                 >
                   <span className="inline-flex items-center gap-1.5"><IconClipboard className="w-5 h-5" />{sending ? "전송 중..." : "문의 접수하기"}</span>

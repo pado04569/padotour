@@ -22,3 +22,15 @@ export async function departurePriceText(tourId: unknown, departureDate: unknown
     return "";
   }
 }
+
+// 출발일 없이("미정") 들어온 문의를 막는다 — 사장님 2026-12-29. 달력에 출발일이 있는 상품만 해당(날짜를 고를 수 없는 상품은 그대로 받는다).
+export async function dateRequired(tourId: unknown, departureDate: unknown): Promise<boolean> {
+  try {
+    if (typeof departureDate === "string" && /^\d{4}-\d{2}-\d{2}/.test(departureDate)) return false;
+    if (typeof tourId !== "string") return false;
+    const tours = (await import("@/data/tours.json")).default as unknown as { id: string; departurePrices?: Entry[] }[];
+    return Boolean(tours.find((t) => t.id === tourId)?.departurePrices?.length);
+  } catch {
+    return false;
+  }
+}
