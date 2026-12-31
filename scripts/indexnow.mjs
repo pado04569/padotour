@@ -59,8 +59,11 @@ function fromDiff(before, after) {
   // 상품 화면 틀이 바뀌면 상품 페이지 전부
   const tourTemplate = files.some((f) => /^src\/(app\/tours\/\[id\]|lib\/(tripFacts|tourFaq)|components\/)/.test(f));
   // (출발일이 모두 지난 상품은 화면에 없으니 뺀다 — src/data/tours.ts isTourActive 와 같은 기준)
-  const today = new Date().toISOString().slice(0, 10);
-  const active = (t) => !t.departurePrices?.length || t.departurePrices.some((dp) => dp.date >= today);
+  const today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10); // 한국 날짜 (tours.ts 와 같게)
+  const active = (t) =>
+    t.departurePrices?.length
+      ? t.departurePrices.some((dp) => dp.date >= today)
+      : !(t.closedDates?.length && t.closedDates.every((c) => c.status === "마감")); // 달력이 비어도 마감만 남았으면 끝난 상품
   if (tourTemplate) toursNow.filter(active).forEach((t) => urls.add(`/tours/${t.id}`));
 
   if (files.includes("src/data/tours.json")) {

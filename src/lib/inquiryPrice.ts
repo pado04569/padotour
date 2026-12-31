@@ -34,3 +34,22 @@ export async function dateRequired(tourId: unknown, departureDate: unknown): Pro
     return false;
   }
 }
+
+// 판매가 끝난 상품으로 들어온 문의를 막는다 — 판매 중지 전에 열어 둔 옛 화면에서 제출하는 경우 (사장님 2026-12-31).
+// 끝난 상품 기준은 src/data/tours.ts isTourActive 와 같다: 달력이 비면 마감만 남았을 때, 달력이 있으면 남은 출발일이 없을 때.
+// 모르는 상품 ID는 막지 않는다(상품 ID 없는 문의 등).
+export async function tourEnded(tourId: unknown): Promise<boolean> {
+  try {
+    if (typeof tourId !== "string") return false;
+    type T = { id: string; departurePrices?: Entry[]; closedDates?: { date: string; status: string }[] };
+    const tours = (await import("@/data/tours.json")).default as unknown as T[];
+    const tour = tours.find((t) => t.id === tourId);
+    if (!tour) return false;
+    const today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    const dp = tour.departurePrices ?? [];
+    if (dp.length === 0) return Boolean(tour.closedDates?.length && tour.closedDates.every((c) => c.status === "마감"));
+    return !dp.some((p) => p.date >= today);
+  } catch {
+    return false;
+  }
+}
