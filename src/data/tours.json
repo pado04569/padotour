@@ -228629,5 +228629,1244 @@
     ],
     "displayTitle": "퀘스트호텔 3색 골프여행",
     "closedDates": []
+  },
+  {
+    "id": "japan-hiroshima-setouchi-kamogawaso-incheon-7c-2n3d",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "히로시마",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-01",
+    "title": "[인천출발] 일본 히로시마 골프여행 세토우치CC 카모가와소 온천 2박3일 54홀 3식 포함 제주항공 직항 1,340,000원부터",
+    "subtitle": "제주항공 인천-히로시마 직항 · 카모가와소 온천 료칸식 호텔(2인 1실) · 세토우치CC 18홀×3 · 평일 9홀 서비스 · 조식·중식·가이세키 석식 포함",
+    "nights": 2,
+    "days": 3,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3)\n세토우치CC 전 일정 · 2일차 평일은 9홀 서비스 추가",
+    "minPeople": "2인부터 출발 (2인 1실 기준)",
+    "period": "2027년 1월 4일 ~ 3월 31일 출발 (출발일별 요금)",
+    "hotel": "카모가와소 온천 료칸식 호텔 (서양식 트윈 2인 1실)",
+    "hotelDesc": "세토우치CC 근처의 온천 료칸식 호텔로, 서양식 트윈룸에 2인 1실로 묵습니다. 천연 온천 대욕장이 있어 라운드 뒤 온천욕을 즐길 수 있고, 석식은 가이세키 정식으로 제공됩니다.",
+    "golfCourse": "세토우치CC (세토우치 골프리조트, 18홀 6,253야드)",
+    "golfCourseDesc": "세토 내해를 배경으로 한 18홀 6,253야드 코스로, 히로시마 공항에서 차로 약 45분 거리입니다. 오전 도착 첫날부터 마지막 날까지 매일 18홀을 라운딩하며, 둘째 날이 평일이면 9홀 서비스가 더해집니다.",
+    "productSummary": "제주항공 직항으로 히로시마에 가서 카모가와소 온천 료칸식 호텔에 2박하며 세토우치CC에서 매일 18홀씩 총 54홀을 라운딩하는 상품입니다.\n그린피·카트비와 조식·클럽 중식·가이세키 석식, 송영이 포함되고 평일에는 9홀 서비스가 더해집니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 히로시마 · 세토우치 18홀",
+        "desc": "인천국제공항 출발(제주항공 7C1615 07:45) → 히로시마 국제공항 도착(09:30) → 기사 미팅 후 골프장 이동 → 세토우치CC 18홀 라운드 → 호텔 체크인·온천 [중식 클럽식 / 석식 가이세키] [호텔: 카모가와소]"
+      },
+      {
+        "day": "2일차",
+        "label": "세토우치CC 18홀 (+평일 9홀 서비스)",
+        "desc": "호텔 조식 후 골프장 이동 → 세토우치CC 18홀 라운드 + 9홀 서비스(주중 평일) → 호텔 온천·휴식 [조식 호텔식 / 중식 클럽식 / 석식 가이세키]"
+      },
+      {
+        "day": "3일차",
+        "label": "세토우치CC 18홀 → 인천",
+        "desc": "호텔 조식 후 체크아웃 → 세토우치CC 18홀 라운드 → 히로시마 국제공항 이동 → 히로시마 출발(제주항공 7C1618 16:15) → 인천국제공항 도착(18:05) 후 해산 [조식 호텔식 / 중식 클럽식]"
+      }
+    ],
+    "highlights": [
+      "제주항공 인천-히로시마 직항",
+      "카모가와소 온천 료칸식 호텔 2인 1실",
+      "18홀 3회 54홀 · 평일 9홀 서비스",
+      "조식·클럽 중식·가이세키 석식 포함",
+      "1~3월 출발일별 1,340,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (제주항공, 유류할증료·TAX 포함)",
+      "카모가와소 온천 료칸식 호텔 2박 (서양식 트윈 2인 1실)",
+      "조식 · 클럽 중식 · 석식(가이세키 정식)",
+      "그린피 + 카트비",
+      "공항·호텔·골프장 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "클럽 중식 지정 메뉴 외 추가분 (현장 개별 정산)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금이며, 그룹 좌석이 소진되면 실시간 항공 요금이 반영되어 요금이 바뀔 수 있습니다.",
+      "설 연휴 일부 출발은 요금표에 없어 따로 문의해 주세요.",
+      "일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-04",
+        "price": 1490000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1440000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1740000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1540000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1740000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1490000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1390000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1740000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1440000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1490000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1340000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1490000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1340000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1340000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-05",
+        "price": 1840000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1740000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1440000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1440000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1490000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1540000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1490000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1490000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1390000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1540000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1490000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1490000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1490000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1690000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1690000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1490000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-24",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-25",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-26",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-28",
+        "price": 1490000
+      },
+      {
+        "date": "2027-03-29",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-30",
+        "price": 1390000
+      },
+      {
+        "date": "2027-03-31",
+        "price": 1390000
+      }
+    ],
+    "price": "1,340,000원~",
+    "image": "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+    "images": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-3.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-3.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-4.jpg",
+      "/images/tours/japan-hiroshima-setouchi-villa-3n4d-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-villa-3n4d-incheon/course-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-3.jpg"
+    ],
+    "seoIntro": "인천 출발 일본 히로시마 골프여행 2박3일 상품으로, 제주항공 직항으로 가서 카모가와소 온천 료칸식 호텔에 머물며 세토우치CC에서 54홀을 라운딩하고 가이세키 석식이 포함된 온천 골프패키지입니다.",
+    "seoKeywords": [
+      "히로시마골프",
+      "히로시마골프여행",
+      "세토우치골프",
+      "온천골프",
+      "일본골프여행",
+      "인천출발"
+    ],
+    "displayTitle": "세토우치 카모가와소 온천 골프여행 2박3일",
+    "closedDates": [
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "id": "japan-hiroshima-setouchi-kamogawaso-incheon-ke-3n4d",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "히로시마",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-01",
+    "title": "[인천출발] 일본 히로시마 골프여행 세토우치CC 카모가와소 온천 3박4일 45홀 3식 포함 대한항공 직항 1,540,000원부터",
+    "subtitle": "대한항공 인천-히로시마 직항 · 카모가와소 온천 료칸식 호텔(2인 1실) · 세토우치CC 첫날 9홀 + 18홀×2 · 평일 9홀 서비스 · 조식·중식·가이세키 석식 포함",
+    "nights": 3,
+    "days": 4,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "45홀 (첫날 9홀 + 18홀 x 2)\n세토우치CC 전 일정 · 2·3일차 평일은 9홀 서비스 추가",
+    "minPeople": "2인부터 출발 (2인 1실 기준)",
+    "period": "2027년 1월 4일 ~ 3월 31일 출발 (출발일별 요금)",
+    "hotel": "카모가와소 온천 료칸식 호텔 (서양식 트윈 2인 1실)",
+    "hotelDesc": "세토우치CC 근처의 온천 료칸식 호텔로, 서양식 트윈룸에 2인 1실로 묵습니다. 천연 온천 대욕장이 있어 라운드 뒤 온천욕을 즐길 수 있고, 석식은 가이세키 정식으로 제공됩니다.",
+    "golfCourse": "세토우치CC (세토우치 골프리조트, 18홀 6,253야드)",
+    "golfCourseDesc": "세토 내해를 배경으로 한 18홀 6,253야드 코스로, 히로시마 공항에서 차로 약 45분 거리입니다. 첫날은 도착 후 9홀을, 둘째·셋째 날은 18홀을 라운딩하며 평일에는 9홀 서비스가 더해집니다.",
+    "productSummary": "대한항공 직항으로 히로시마에 가서 카모가와소 온천 료칸식 호텔에 3박하며 세토우치CC에서 첫날 9홀과 18홀 두 번, 총 45홀을 라운딩하는 상품입니다.\n그린피·카트비와 조식·클럽 중식·가이세키 석식, 송영이 포함되고 평일에는 9홀 서비스가 더해집니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 히로시마 · 세토우치 9홀",
+        "desc": "인천국제공항 출발(대한항공 KE2183 10:35) → 히로시마 국제공항 도착(12:15) → 기사 미팅 후 골프장 이동 → 세토우치CC 9홀 라운드(일몰 전까지) → 호텔 체크인·온천 [중식 불포함 / 석식 가이세키] [호텔: 카모가와소]"
+      },
+      {
+        "day": "2일차",
+        "label": "세토우치CC 18홀 (+평일 9홀 서비스)",
+        "desc": "호텔 조식 후 골프장 이동 → 세토우치CC 18홀 라운드 + 9홀 서비스(주중 평일) → 호텔 온천·휴식 [조식 호텔식 / 중식 클럽식 / 석식 가이세키]"
+      },
+      {
+        "day": "3일차",
+        "label": "세토우치CC 18홀 (+평일 9홀 서비스)",
+        "desc": "호텔 조식 후 골프장 이동 → 세토우치CC 18홀 라운드 + 9홀 서비스(주중 평일) → 호텔 온천·휴식 [조식 호텔식 / 중식 클럽식 / 석식 가이세키]"
+      },
+      {
+        "day": "4일차",
+        "label": "히로시마 → 인천",
+        "desc": "호텔 조식 후 체크아웃 → 히로시마 국제공항 이동 → 히로시마 출발(대한항공 KE2184 13:25) → 인천국제공항 도착(15:25) 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-히로시마 직항",
+      "카모가와소 온천 료칸식 호텔 2인 1실",
+      "첫날 9홀 + 18홀 2회 · 평일 9홀 서비스",
+      "조식·클럽 중식·가이세키 석식 포함",
+      "1~3월 출발일별 1,540,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (대한항공, 유류할증료·TAX 포함)",
+      "카모가와소 온천 료칸식 호텔 3박 (서양식 트윈 2인 1실)",
+      "조식 · 클럽 중식 · 석식(가이세키 정식) (1일차 중식 제외)",
+      "그린피 + 카트비",
+      "공항·호텔·골프장 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "1일차 중식",
+      "클럽 중식 지정 메뉴 외 추가분 (현장 개별 정산)",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금이며, 그룹 좌석이 소진되면 실시간 항공 요금이 반영되어 요금이 바뀔 수 있습니다.",
+      "설 연휴 일부 출발은 요금표에 없어 따로 문의해 주세요.",
+      "일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-04",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-05",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-06",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-07",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-08",
+        "price": 1890000
+      },
+      {
+        "date": "2027-01-09",
+        "price": 1890000
+      },
+      {
+        "date": "2027-01-10",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-11",
+        "price": 1740000
+      },
+      {
+        "date": "2027-01-12",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-13",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-14",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-15",
+        "price": 1840000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-17",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-18",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-20",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-21",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-22",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-24",
+        "price": 1690000
+      },
+      {
+        "date": "2027-01-25",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1590000
+      },
+      {
+        "date": "2027-01-27",
+        "price": 1640000
+      },
+      {
+        "date": "2027-01-28",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-29",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1790000
+      },
+      {
+        "date": "2027-01-31",
+        "price": 1690000
+      },
+      {
+        "date": "2027-02-01",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-07",
+        "price": 1940000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1890000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1840000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1840000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1890000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1840000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1690000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1590000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1840000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1740000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1740000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1640000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1790000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1790000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1540000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1790000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1840000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1840000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-24",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-25",
+        "price": 1790000
+      },
+      {
+        "date": "2027-03-26",
+        "price": 1790000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1740000
+      },
+      {
+        "date": "2027-03-28",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-29",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-30",
+        "price": 1590000
+      },
+      {
+        "date": "2027-03-31",
+        "price": 1640000
+      }
+    ],
+    "price": "1,540,000원~",
+    "image": "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+    "images": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-3.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-3.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/course-4.jpg",
+      "/images/tours/japan-hiroshima-setouchi-villa-3n4d-incheon/course-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-villa-3n4d-incheon/course-2.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-1.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-2.jpg",
+      "/images/tours/japan-hiroshima-setouchi-kamogawaso-incheon/hotel-3.jpg"
+    ],
+    "seoIntro": "인천 출발 일본 히로시마 골프여행 3박4일 상품으로, 대한항공 직항으로 가서 카모가와소 온천 료칸식 호텔에 머물며 세토우치CC에서 45홀을 라운딩하고 가이세키 석식이 포함된 온천 골프패키지입니다.",
+    "seoKeywords": [
+      "히로시마골프",
+      "히로시마골프여행",
+      "세토우치골프",
+      "온천골프",
+      "일본골프여행",
+      "인천출발"
+    ],
+    "displayTitle": "세토우치 카모가와소 온천 골프여행 3박4일",
+    "closedDates": [
+      {
+        "date": "2027-02-05",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "id": "japan-miyazaki-aiwa-ke-3n4d-incheon",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "미야자키",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 일본 미야자키 골프여행 아이와 리조트 골프텔 3박4일 45홀 3식 포함 대한항공 직항 1,300,000원부터",
+    "displayTitle": "미야자키 아이와 골프텔 3박4일",
+    "subtitle": "대한항공 인천-미야자키 직항 · 아이와 미야자키 리조트 (골프텔, 2인 1실) · 아이와CC 9홀 + 18홀 × 2 · 조식·중식·석식 포함",
+    "nights": 3,
+    "days": 4,
+    "courses": 1,
+    "roundsIncluded": 3,
+    "holes": "45홀 (첫날 9홀 + 18홀 x 2)\n아이와 미야자키 골프클럽 전 일정",
+    "minPeople": "2인부터 출발",
+    "peopleSurcharge": {
+      "2": "2인 플레이 18홀당 3,300엔 추가",
+      "3": "3인 플레이 18홀당 1,100엔 추가"
+    },
+    "period": "2027년 2월 1일 ~ 3월 27일 출발 (출발일별 요금)",
+    "hotel": "아이와 미야자키 리조트 (골프텔, 2인 1실)",
+    "hotelDesc": "아이와 미야자키 골프클럽과 호텔이 함께 있는 리조트형 골프텔에 2인 1실로 묵습니다. 호텔에서 골프장까지 걸어서 이동하고, 라운딩 후에는 호텔 대욕장에서 쉴 수 있습니다. 조식·석식은 호텔식, 중식은 클럽식입니다(첫날 중식 제외).",
+    "golfCourse": "아이와 미야자키 골프클럽",
+    "golfCourseDesc": "아이와 미야자키 골프클럽은 호텔과 붙어 있는 리조트형 골프장으로, 넓고 평탄한 코스에서 편안하게 라운딩할 수 있습니다. 첫날 도착 후 9홀, 둘째·셋째 날 18홀씩 칩니다. 노캐디 셀프 플레이이며 골프장 순서와 티업 시간은 지정할 수 없습니다.",
+    "productSummary": "대한항공 직항 오전 비행기로 미야자키에 가서 아이와 미야자키 리조트에 3박하며 첫날 9홀과 18홀 두 번, 총 45홀을 라운딩하는 상품입니다.\n그린피·카트비와 조식·중식·석식, 송영이 포함되며 출발일마다 요금이 다릅니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 미야자키 · 아이와 9홀",
+        "desc": "인천국제공항 출발(대한항공 KE2163 09:20) → 미야자키 국제공항 도착(11:00) → 기사 미팅 후 리조트 이동 → 아이와 미야자키 골프클럽 9홀 라운드 → 체크인 후 휴식(대욕장) [중식 불포함 / 석식 호텔식] [숙소: 아이와 미야자키 리조트]"
+      },
+      {
+        "day": "2일차",
+        "label": "아이와 미야자키 골프클럽 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 18홀 라운드 → 석식 후 휴식(대욕장) [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "3일차",
+        "label": "아이와 미야자키 골프클럽 18홀",
+        "desc": "호텔 조식 후 골프장으로 걸어서 이동 → 아이와 미야자키 골프클럽 18홀 라운드 → 석식 후 휴식(대욕장) [조식 호텔식 / 중식 클럽식 / 석식 호텔식]"
+      },
+      {
+        "day": "4일차",
+        "label": "미야자키 → 인천",
+        "desc": "호텔 조식 후 체크아웃 → 미야자키 국제공항 이동 → 미야자키 출발(대한항공 KE2164 12:10) → 인천국제공항 도착(13:55) 후 해산 [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-미야자키 직항",
+      "아이와 미야자키 리조트 골프텔 2인 1실",
+      "첫날 9홀 + 18홀 2회 (45홀)",
+      "조식·중식·석식 포함 · 송영 포함",
+      "2~3월 출발일별 1,300,000원부터"
+    ],
+    "includes": [
+      "왕복 항공권 (대한항공, 유류할증료·TAX 포함)",
+      "아이와 미야자키 리조트 3박 (2인 1실)",
+      "조식 3회 · 중식 2회(클럽식) · 석식 3회",
+      "그린피 + 카트비 (45홀, 4인 1카트 기준)",
+      "공항-리조트 송영",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디피 (노캐디 셀프 플레이)",
+      "2인 플레이 18홀당 3,300엔 · 3인 플레이 18홀당 1,100엔 추가",
+      "싱글룸 1박 5,500엔",
+      "락커피 등 개인경비"
+    ],
+    "cancelPolicy": [
+      "출발일별 요금이며, 항공 좌석 사정에 따라 예약 때 요금이 바뀔 수 있습니다.",
+      "2/5~2/7 설 연휴 출발은 요금표에 없어 따로 문의해 주세요.",
+      "골프장 순서와 티업 시간은 지정할 수 없고 요청만 가능합니다.",
+      "본인 사정으로 라운딩을 포기하면 환불되지 않습니다."
+    ],
+    "seoIntro": "인천 출발 미야자키 골프여행 3박4일 상품으로, 대한항공 직항으로 가서 아이와 미야자키 리조트에 머물며 아이와CC에서 45홀을 라운딩하고 전 일정 식사가 포함된 골프패키지입니다.",
+    "seoKeywords": [
+      "미야자키골프",
+      "미야자키골프여행",
+      "아이와미야자키골프클럽",
+      "미야자키골프텔",
+      "인천출발",
+      "대한항공"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-02-01",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1350000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1300000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-24",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-25",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-26",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1350000
+      }
+    ],
+    "price": "1,300,000원~",
+    "priceUpdatedDate": "2027-01-01",
+    "image": "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+    "images": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/course-5.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-1.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-2.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-3.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-4.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-5.jpg",
+      "/images/tours/japan-miyazaki-aiwa-charter-busan/hotel-6.jpg"
+    ],
+    "closedDates": [
+      {
+        "date": "2027-02-05",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-07",
+        "status": "문의"
+      }
+    ]
   }
 ]
