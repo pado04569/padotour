@@ -231809,5 +231809,134 @@
       "베트남골프여행",
       "인천출발"
     ]
+  },
+  {
+    "id": "japan-okinawa-monterey-3color-ke-incheon",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "오키나와",
+    "title": "[인천출발] 일본 오키나와 골프여행 나하 시내 몬토레 호텔 3색 3박4일 54홀 오키나와CC·오션캐슬·로얄 대한항공 직항 3월 3회 출발 1,640,000원부터",
+    "subtitle": "대한항공 인천-나하 직항(오전 출발) · 호텔 몬토레 라 스루 나하(국제거리) · 오키나와CC·오션캐슬CC·오키나와 로얄GC 중 54홀 · 4인부터 · 3월 1·8·9일 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 3,
+    "roundsIncluded": 3,
+    "holes": "54홀 (18홀 x 3회)\n첫날 도착 후 18홀(일몰 플레이) + 2·3일차 18홀씩 · 오키나와CC·오션캐슬CC·오키나와 로얄GC 중 배정",
+    "minPeople": "4인부터 (4인 출발 1인 1,640,000원 · 8인 출발 1인 1,490,000원)",
+    "period": "2027년 3월 1일(월) · 3월 8일(월) · 3월 9일(화) 출발",
+    "hotel": "호텔 몬토레 라 스루 나하 (스탠다드 트윈 19㎡, 2인 1실)",
+    "hotelDesc": "나하 국제거리 근처의 시내 호텔로, 나하공항에서 모노레일로 갈아타지 않고 갈 수 있습니다. 스탠다드 트윈룸(19㎡)에 2인 1실로 묵고, 조식은 호텔에서 먹습니다. 저녁은 국제거리 주변 식당에서 자유롭게 드시면 됩니다.",
+    "golfCourse": "오키나와CC · 오션캐슬CC · 오키나와 로얄GC (3곳 중 배정)",
+    "golfCourseDesc": "오키나와 중부의 세 골프장 중에서 하루 한 곳씩 18홀을 셀프+카트로 라운딩합니다. 오키나와CC는 1965년에 문을 연 오래된 코스이고, 오션캐슬CC는 고지대에서 바다를 내려다보는 코스, 오키나와 로얄GC는 우루마시 고원의 넓은 구릉 코스입니다. 호텔에서 골프장까지 차로 30~60분 걸리며, 골프장 배정과 순서는 현지에서 정합니다.",
+    "productSummary": "대한항공 오전 비행기로 나하에 도착해 그날 바로 18홀을 치고, 나하 시내 몬토레 호텔에 3박하며 오키나와CC·오션캐슬·오키나와 로얄 중 3곳에서 54홀을 라운딩하는 3월 한정 상품입니다.\n4인 출발 1인 1,640,000원, 8인 출발 1인 1,490,000원이며 그린피·카트비·락카비와 조식, 송영이 포함됩니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 오키나와 · 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE2147 08:30) → 나하국제공항 도착(11:00) → 기사 미팅 후 골프장 이동(약 30~60분) → 오키나와CC·오션캐슬CC·오키나와 로얄GC 중 한 곳 18홀(셀프+카트, 일몰 플레이) → 호텔 이동 후 체크인, 자유 석식 [중식·석식 불포함] [호텔: 호텔 몬토레 라 스루 나하]"
+      },
+      {
+        "day": "2일차",
+        "label": "3색 골프 18홀",
+        "desc": "호텔 조식 후 기사 미팅, 골프장 이동(약 30~60분) → 전날과 다른 골프장 18홀(셀프+카트) → 호텔 복귀 후 자유 석식 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "3색 골프 18홀",
+        "desc": "호텔 조식 후 기사 미팅, 골프장 이동(약 30~60분) → 남은 골프장 18홀(셀프+카트) → 호텔 복귀 후 자유 석식 [조식 호텔식 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "오키나와 → 인천",
+        "desc": "호텔 조식 후 체크아웃 → 기사 미팅 후 공항 이동(약 20분) → 나하국제공항 출발(대한항공 KE2148 12:00) → 인천국제공항 도착(14:20) [조식 호텔식]"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-나하 직항 오전 출발 · 첫날 18홀",
+      "나하 국제거리 몬토레 호텔 2인 1실",
+      "오키나와CC·오션캐슬·로얄 중 3곳 54홀",
+      "3월 1·8·9일 3회 출발 · 4인부터",
+      "4인 1,640,000원 · 8인 1,490,000원"
+    ],
+    "includes": [
+      "왕복 항공료 (대한항공)",
+      "호텔 몬토레 라 스루 나하 3박 (2인 1실)",
+      "조식 3회",
+      "그린피·카트비·락카비 (3회)",
+      "공항-호텔-골프장 송영차량",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식",
+      "석식",
+      "캐디피 (셀프 라운드)",
+      "오키나와 숙박세 (현지 지불)",
+      "가이드 없음"
+    ],
+    "cancelPolicy": [
+      "4인 출발 기준 1인 1,640,000원이며, 8인이 함께 출발하면 1인 1,490,000원입니다. 2인은 조인 플레이 조건으로만 가능해 따로 문의해 주세요.",
+      "항공은 실시간 요금 45만원 기준이며, 좌석 사정으로 이보다 오르면 차액이 추가됩니다.",
+      "첫날 라운드는 일몰 플레이로 진행되어 날씨·일몰 시각에 따라 18홀을 다 못 칠 수 있습니다.",
+      "골프장 배정과 순서는 현지에서 정하며 지정할 수 없습니다.",
+      "송영차량은 공항-골프장-호텔 이동에만 이용하며 다른 일행과 함께 탈 수 있습니다.",
+      "상기 일정은 항공 및 현지 사정에 의해 변동될 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-03-01",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1640000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1640000
+      }
+    ],
+    "price": "1,640,000원~",
+    "image": "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-1.jpg",
+    "images": [
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-1.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-2.jpg",
+      "/images/okinawa-torifito-3color/royal-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-2.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-3.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-4.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-5.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/hotel-6.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-2.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-1.jpg",
+      "/images/okinawa-torifito-3color/royal-1.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-3.jpg",
+      "/images/tours/japan-okinawa-monterey-3color-ke-incheon/okinawacc-4.jpg",
+      "/images/okinawa-torifito-3color/oceancastle-2.jpg",
+      "/images/okinawa-torifito-3color/royal-3.jpg"
+    ],
+    "badge": "인천출발 신규",
+    "departure": "incheon",
+    "priceUpdatedDate": "2027-01-01",
+    "seoIntro": "인천 출발 오키나와 골프여행 3박4일 상품으로, 대한항공 오전 직항으로 가서 나하 시내 몬토레 호텔에 머물며 오키나와CC·오션캐슬CC·오키나와 로얄GC 중 3곳에서 54홀을 라운딩하는 3월 한정 골프패키지입니다.",
+    "seoKeywords": [
+      "오키나와골프",
+      "오키나와골프여행",
+      "오키나와3색골프",
+      "오키나와CC",
+      "오션캐슬CC",
+      "나하시내호텔",
+      "인천출발"
+    ],
+    "displayTitle": "오키나와 나하 시내 몬토레 3색 골프여행",
+    "closedDates": []
   }
 ]
