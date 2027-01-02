@@ -231928,5 +231928,1320 @@
     ],
     "displayTitle": "오키나와 나하 시내 몬토레 3색 골프여행",
     "closedDates": []
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "햄튼바이힐튼호텔 (4성 · 2인 1실)",
+    "hotelDesc": "4성급 햄튼바이힐튼호텔에 2인 1실로 묵습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "사양도CC · 해빈국제CC",
+    "golfCourseDesc": "사양도CC는 18홀 코스로, 그린의 높낮이가 있어 도전적인 코스입니다. 해빈국제CC는 염성에 있는 골프장입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 2,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "햄튼바이힐튼호텔 (4성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "싱글룸 1박 1인 50,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+    "images": [
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-5.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-8.jpg"
+    ],
+    "hotelImages": [
+      "/images/yancheng-sheyang-hilton-incheon/hotel-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-4.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-5.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-6.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "사양도CC",
+      "해빈국제CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hampton-sheyang-haibin-3n4d-incheon",
+    "nights": 3,
+    "days": 4,
+    "roundsIncluded": 3,
+    "title": "[인천출발] 중국 염성 골프여행 햄튼바이힐튼 사양도·해빈 3박4일 72홀 캐디팁 별도 올포함 대한항공 직항 999,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 햄튼바이힐튼호텔(4성) · 사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀 · 매주 토요일 출발",
+    "holes": "72홀\n사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀",
+    "period": "2027년 1월 9일 ~ 3월 27일 매주 토요일 출발 (2/6·2/27 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 햄튼바이힐튼호텔에 3박하며 사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀 순서로 총 72홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 토요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 사양도CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 사양도CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 햄튼바이힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "사양도CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 사양도CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 72홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 토요일 999,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-09",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 999000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 999000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 999000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 999000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1029000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1029000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1029000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1029000
+      }
+    ],
+    "price": "999,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 3박4일 상품으로, 대한항공 직항을 타고 햄튼바이힐튼호텔에 머물며 사양도CC·해빈국제CC에서 72홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 햄튼바이힐튼 사양도·해빈 캐디팁 별도 올포함 3박4일",
+    "closedDates": [
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-27",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "햄튼바이힐튼호텔 (4성 · 2인 1실)",
+    "hotelDesc": "4성급 햄튼바이힐튼호텔에 2인 1실로 묵습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "사양도CC · 해빈국제CC",
+    "golfCourseDesc": "사양도CC는 18홀 코스로, 그린의 높낮이가 있어 도전적인 코스입니다. 해빈국제CC는 염성에 있는 골프장입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 2,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "햄튼바이힐튼호텔 (4성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "싱글룸 1박 1인 50,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+    "images": [
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-3.jpg"
+    ],
+    "courseImages": [
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-5.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-8.jpg"
+    ],
+    "hotelImages": [
+      "/images/yancheng-sheyang-hilton-incheon/hotel-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-4.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-5.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/hotel-6.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "사양도CC",
+      "해빈국제CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hampton-sheyang-haibin-4n5d-incheon",
+    "nights": 4,
+    "days": 5,
+    "roundsIncluded": 4,
+    "title": "[인천출발] 중국 염성 골프여행 햄튼바이힐튼 사양도·해빈 4박5일 99홀 캐디팁 별도 올포함 대한항공 직항 1,129,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 햄튼바이힐튼호텔(4성) · 사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀 → 해빈국제CC 27홀 · 매주 화요일 출발",
+    "holes": "99홀\n사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀 → 해빈국제CC 27홀",
+    "period": "2027년 1월 12일 ~ 3월 23일 매주 화요일 출발 (2/9 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 햄튼바이힐튼호텔에 4박하며 사양도CC 18홀 → 해빈국제CC 27홀 → 사양도CC 27홀 → 해빈국제CC 27홀 순서로 총 99홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 화요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 사양도CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 사양도CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 햄튼바이힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "사양도CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 사양도CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 99홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 화요일 1,129,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-12",
+        "price": 1129000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1129000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1129000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1129000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1129000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1129000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1199000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1199000
+      }
+    ],
+    "price": "1,129,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 4박5일 상품으로, 대한항공 직항을 타고 햄튼바이힐튼호텔에 머물며 사양도CC·해빈국제CC에서 99홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 햄튼바이힐튼 사양도·해빈 캐디팁 별도 올포함 4박5일",
+    "closedDates": [
+      {
+        "date": "2027-02-09",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+    "hotelDesc": "염성 시내의 5성급 힐튼호텔에 2인 1실로 묵습니다. 호텔에는 레스토랑, 실내 수영장, 피트니스 센터, 바가 있습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "해빈국제CC · 드래곤레이크CC",
+    "golfCourseDesc": "해빈국제CC는 염성에 있는 골프장입니다. 드래곤레이크CC는 습지 공원 안에 자리해 자연 그대로의 풍경을 즐기며 라운딩하는 코스입니다. 물을 끼고 도는 홀이 많아 난이도가 있는 편입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 2,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "드래곤레이크CC 캐디팁은 예약 때 안내",
+      "싱글룸 1박 1인 60,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+    "images": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "해빈국제CC",
+      "드래곤레이크CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hilton-dragonlake-focus-3n4d-incheon",
+    "nights": 3,
+    "days": 4,
+    "roundsIncluded": 3,
+    "title": "[인천출발] 중국 염성 골프여행 힐튼 해빈·드래곤레이크 3박4일 63홀 캐디팁 별도 올포함 대한항공 직항 1,139,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 힐튼호텔(5성) · 해빈국제CC 18홀 → 드래곤레이크CC 18홀 → 드래곤레이크CC 27홀 · 매주 토요일 출발",
+    "holes": "63홀\n해빈국제CC 18홀 → 드래곤레이크CC 18홀 → 드래곤레이크CC 27홀",
+    "period": "2027년 1월 9일 ~ 3월 27일 매주 토요일 출발 (2/6·2/27 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 힐튼호텔에 3박하며 해빈국제CC 18홀 → 드래곤레이크CC 18홀 → 드래곤레이크CC 27홀 순서로 총 63홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 토요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 해빈국제CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 해빈국제CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "드래곤레이크CC 18홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 18홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "드래곤레이크CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 63홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 토요일 1,139,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-09",
+        "price": 1139000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1139000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1139000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1139000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1139000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1139000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1169000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1169000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1169000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1169000
+      }
+    ],
+    "price": "1,139,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 3박4일 상품으로, 대한항공 직항을 타고 힐튼호텔에 머물며 해빈국제CC·드래곤레이크CC에서 63홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 힐튼 해빈·드래곤레이크 캐디팁 별도 올포함 3박4일 63홀",
+    "closedDates": [
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-27",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+    "hotelDesc": "염성 시내의 5성급 힐튼호텔에 2인 1실로 묵습니다. 호텔에는 레스토랑, 실내 수영장, 피트니스 센터, 바가 있습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "해빈국제CC · 드래곤레이크CC",
+    "golfCourseDesc": "해빈국제CC는 염성에 있는 골프장입니다. 드래곤레이크CC는 습지 공원 안에 자리해 자연 그대로의 풍경을 즐기며 라운딩하는 코스입니다. 물을 끼고 도는 홀이 많아 난이도가 있는 편입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 2,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "드래곤레이크CC 캐디팁은 예약 때 안내",
+      "싱글룸 1박 1인 60,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+    "images": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "해빈국제CC",
+      "드래곤레이크CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hilton-dragonlake-focus-4n5d-incheon",
+    "nights": 4,
+    "days": 5,
+    "roundsIncluded": 4,
+    "title": "[인천출발] 중국 염성 골프여행 힐튼 해빈·드래곤레이크 4박5일 99홀 캐디팁 별도 올포함 대한항공 직항 1,369,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 힐튼호텔(5성) · 해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 → 드래곤레이크CC 27홀 · 매주 화요일 출발",
+    "holes": "99홀\n해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 → 드래곤레이크CC 27홀",
+    "period": "2027년 1월 12일 ~ 3월 23일 매주 화요일 출발 (2/9 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 힐튼호텔에 4박하며 해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 → 드래곤레이크CC 27홀 순서로 총 99홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 화요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 해빈국제CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 해빈국제CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "드래곤레이크CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "드래곤레이크CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 99홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 화요일 1,369,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-12",
+        "price": 1369000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1369000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1369000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1369000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1369000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1369000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1429000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1429000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1429000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1429000
+      }
+    ],
+    "price": "1,369,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 4박5일 상품으로, 대한항공 직항을 타고 힐튼호텔에 머물며 해빈국제CC·드래곤레이크CC에서 99홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 힐튼 해빈·드래곤레이크 캐디팁 별도 올포함 4박5일 99홀",
+    "closedDates": [
+      {
+        "date": "2027-02-09",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+    "hotelDesc": "염성 시내의 5성급 힐튼호텔에 2인 1실로 묵습니다. 호텔에는 레스토랑, 실내 수영장, 피트니스 센터, 바가 있습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "해빈국제CC · 드래곤레이크CC",
+    "golfCourseDesc": "해빈국제CC는 염성에 있는 골프장입니다. 드래곤레이크CC는 습지 공원 안에 자리해 자연 그대로의 풍경을 즐기며 라운딩하는 코스입니다. 물을 끼고 도는 홀이 많아 난이도가 있는 편입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 2,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "드래곤레이크CC 캐디팁은 예약 때 안내",
+      "싱글룸 1박 1인 60,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+    "images": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "해빈국제CC",
+      "드래곤레이크CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hilton-haibin-dragonlake-3n4d-incheon",
+    "nights": 3,
+    "days": 4,
+    "roundsIncluded": 3,
+    "title": "[인천출발] 중국 염성 골프여행 힐튼 해빈·드래곤레이크 3박4일 72홀 캐디팁 별도 올포함 대한항공 직항 1,119,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 힐튼호텔(5성) · 해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 · 매주 토요일 출발",
+    "holes": "72홀\n해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀",
+    "period": "2027년 1월 9일 ~ 3월 27일 매주 토요일 출발 (2/6·2/27 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 힐튼호텔에 3박하며 해빈국제CC 18홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 순서로 총 72홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 토요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 해빈국제CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 해빈국제CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "드래곤레이크CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 72홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 토요일 1,119,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-09",
+        "price": 1119000
+      },
+      {
+        "date": "2027-01-16",
+        "price": 1119000
+      },
+      {
+        "date": "2027-01-23",
+        "price": 1119000
+      },
+      {
+        "date": "2027-01-30",
+        "price": 1119000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1119000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1119000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1159000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1159000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1159000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1159000
+      }
+    ],
+    "price": "1,119,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 3박4일 상품으로, 대한항공 직항을 타고 힐튼호텔에 머물며 해빈국제CC·드래곤레이크CC에서 72홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 힐튼 해빈·드래곤레이크 캐디팁 별도 올포함 3박4일 72홀",
+    "closedDates": [
+      {
+        "date": "2027-02-06",
+        "status": "문의"
+      },
+      {
+        "date": "2027-02-27",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "country": "중국",
+    "countryCode": "china",
+    "region": "염성",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "priceUpdatedDate": "2027-01-02",
+    "minPeople": "4인부터 출발 (2~3인 출발 시 추가요금 발생)",
+    "hotel": "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+    "hotelDesc": "염성 시내의 5성급 힐튼호텔에 2인 1실로 묵습니다. 호텔에는 레스토랑, 실내 수영장, 피트니스 센터, 바가 있습니다. 조식·중식·석식이 모두 포함됩니다.",
+    "golfCourse": "해빈국제CC · 사양도CC · 드래곤레이크CC",
+    "golfCourseDesc": "해빈국제CC는 염성에 있는 골프장입니다. 사양도CC는 18홀 코스로, 그린의 높낮이가 있어 도전적인 코스입니다. 드래곤레이크CC는 습지 공원 안에 자리해 자연 그대로의 풍경을 즐기며 라운딩하는 코스입니다. 물을 끼고 도는 홀이 많아 난이도가 있는 편입니다. 그린피·카트비·캐디피가 모두 포함됩니다.",
+    "courses": 3,
+    "includes": [
+      "대한항공 왕복 항공권",
+      "염성 시내 힐튼호텔 (5성 · 2인 1실)",
+      "전 일정 식사 (조식·중식·석식)",
+      "그린피 + 카트비 + 캐디피 + 락커비",
+      "미팅·샌딩",
+      "여행자보험"
+    ],
+    "excludes": [
+      "캐디팁 (해빈국제CC·사양도CC 기준 1인 18홀 100위안 · 27홀 150위안 · 36홀 200위안, 현지 상황에 따라 변동 가능)",
+      "드래곤레이크CC 캐디팁은 예약 때 안내",
+      "싱글룸 1박 1인 60,000원",
+      "개인경비"
+    ],
+    "cancelPolicy": [
+      "2027년 1월 발권 기준 요금입니다.",
+      "4인 이상 그룹 블럭 요금이며, 2~3인 최종 출발 시 추가요금이 발생합니다. 최종 2인 발권 시 개별 항공요금이 적용되어 추가요금이 발생할 수 있습니다.",
+      "현지 사정에 따라 2인 1카트 또는 4인 1카트, 캐디는 2:1 또는 4:1로 배정될 수 있습니다.",
+      "취소하시면 항공사 취소 위약금과 현지 위약금이 각각 발생합니다.",
+      "상기 일정은 항공 및 현지 사정에 따라 바뀔 수 있습니다."
+    ],
+    "image": "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+    "images": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/dragonlake-6.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-1.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-2.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-3.jpg",
+      "/images/yancheng-sheyang-hilton-incheon/course-4.jpg"
+    ],
+    "hotelImages": [
+      "/images/tours/yancheng-hilton-dragonlake/hotel-1.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-2.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-3.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-4.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-5.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-6.jpg",
+      "/images/tours/yancheng-hilton-dragonlake/hotel-7.jpg"
+    ],
+    "seoKeywords": [
+      "염성골프",
+      "염성골프여행",
+      "해빈국제CC",
+      "사양도CC",
+      "드래곤레이크CC",
+      "중국골프여행",
+      "올포함골프",
+      "인천출발"
+    ],
+    "id": "china-yancheng-hilton-haibin-dragonlake-4n5d-incheon",
+    "nights": 4,
+    "days": 5,
+    "roundsIncluded": 4,
+    "title": "[인천출발] 중국 염성 골프여행 힐튼 해빈·사양도·드래곤레이크 4박5일 99홀 캐디팁 별도 올포함 대한항공 직항 1,339,000원부터",
+    "subtitle": "대한항공 인천-염성 직항 · 힐튼호텔(5성) · 해빈국제CC 18홀 → 사양도CC 27홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 · 매주 화요일 출발",
+    "holes": "99홀\n해빈국제CC 18홀 → 사양도CC 27홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀",
+    "period": "2027년 1월 12일 ~ 3월 23일 매주 화요일 출발 (2/9 출발은 문의)",
+    "productSummary": "대한항공으로 염성에 가서 힐튼호텔에 4박하며 해빈국제CC 18홀 → 사양도CC 27홀 → 해빈국제CC 27홀 → 드래곤레이크CC 27홀 순서로 총 99홀을 라운딩하는 상품입니다.\n도착일부터 라운딩하고, 그린피·카트비·캐디피와 전 일정 식사가 포함되며 매주 화요일 4인부터 출발합니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 염성 · 해빈국제CC 18홀",
+        "desc": "인천국제공항 출발(대한항공 KE121 09:35) → 염성공항 도착(10:20) → 미팅 후 골프장 이동 → 해빈국제CC 18홀 라운딩 → 석식 후 호텔 휴식 [호텔: 힐튼호텔]"
+      },
+      {
+        "day": "2일차",
+        "label": "사양도CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 사양도CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "3일차",
+        "label": "해빈국제CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 해빈국제CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "드래곤레이크CC 27홀",
+        "desc": "호텔 조식 후 골프장 이동 → 드래곤레이크CC 27홀 라운딩 → 석식 후 호텔 휴식 [조식·중식·석식 포함]"
+      },
+      {
+        "day": "5일차",
+        "label": "염성 → 인천",
+        "desc": "호텔 조식 후 공항 이동 → 염성공항 출발(대한항공 KE122 11:20) → 인천국제공항 도착(14:05) 후 해산"
+      }
+    ],
+    "highlights": [
+      "대한항공 인천-염성 직항",
+      "도착일부터 라운딩 · 총 99홀",
+      "카트비·캐디피·전 일정 식사 포함",
+      "매주 화요일 1,339,000원부터 · 4인부터"
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-01-12",
+        "price": 1339000
+      },
+      {
+        "date": "2027-01-19",
+        "price": 1339000
+      },
+      {
+        "date": "2027-01-26",
+        "price": 1339000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1339000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1339000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1339000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1379000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1379000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1379000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1379000
+      }
+    ],
+    "price": "1,339,000원~",
+    "seoIntro": "인천 출발 염성 골프여행 4박5일 상품으로, 대한항공 직항을 타고 힐튼호텔에 머물며 해빈국제CC·사양도CC·드래곤레이크CC에서 99홀을 라운딩하는 골프패키지로, 캐디팁을 빼고 모두 포함입니다.",
+    "displayTitle": "염성 힐튼 해빈·사양도·드래곤레이크 캐디팁 별도 올포함 4박5일 99홀",
+    "closedDates": [
+      {
+        "date": "2027-02-09",
+        "status": "문의"
+      }
+    ]
+  },
+  {
+    "id": "japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon",
+    "country": "일본",
+    "countryCode": "japan",
+    "region": "가고시마",
+    "departure": "incheon",
+    "badge": "인천출발 신규",
+    "title": "[인천출발] 일본 가고시마 골프여행 썬로얄호텔 치란·난코쿠 3박4일 45홀 제주항공 직항 1,350,000원부터",
+    "displayTitle": "가고시마 썬로얄호텔 치란·난코쿠CC 골프여행 3박4일 45홀",
+    "subtitle": "제주항공 인천-가고시마 직항 · 썬로얄 호텔 3박 · 치란CC·난코쿠CC 45홀(18+18+9) · 조식 포함 · 2인부터 출발",
+    "nights": 3,
+    "days": 4,
+    "courses": 2,
+    "roundsIncluded": 3,
+    "holes": "45홀 (18홀 + 18홀 + 9홀)",
+    "minPeople": "2인 (3인 출발 1인 60,000원, 2인 출발 1인 100,000원 추가)",
+    "peopleSurcharge": {
+      "2": "1인 100,000원 추가",
+      "3": "1인 60,000원 추가"
+    },
+    "period": "2027년 2월 1일 ~ 3월 27일 (날짜별 요금은 달력 참고)",
+    "hotel": "가고시마 썬로얄 호텔 (2인 1실)",
+    "hotelDesc": "가고시마 썬로얄 호텔에서 2인 1실로 3박합니다. 조식은 뷔페이며, 티오프 시간에 따라 클럽 조식으로 대체될 수 있습니다. 저녁은 호텔 밖에서 자유롭게 즐기시면 됩니다.",
+    "golfCourse": "치란CC · 난코쿠CC",
+    "golfCourseDesc": "치란CC와 난코쿠CC를 이용합니다. 3박4일 일정은 치란 2회, 난코쿠 1회로 배정되며 티오프 시간은 미리 지정할 수 없습니다. 4인 카트 셀프 플레이이며, 호텔에서 치란은 약 50분, 난코쿠는 약 20분 걸립니다.",
+    "productSummary": "제주항공 인천-가고시마 직항으로 떠나 썬로얄 호텔에 3박하며, 치란CC·난코쿠CC에서 45홀(18홀+18홀+9홀) 라운딩하는 상품입니다.\n왕복 항공, 호텔 조식, 그린피·카트비·락커, 송영, 여행자보험이 포함되며 2인부터 출발할 수 있습니다.",
+    "schedule": [
+      {
+        "day": "1일차",
+        "label": "인천 → 가고시마",
+        "desc": "인천국제공항 출발(7C1823, 12:40) → 가고시마 국제공항 도착(14:15) → 기사 미팅 후 호텔 이동(약 45분) → 체크인, 자유 석식 [숙소: 가고시마 썬로얄 호텔]"
+      },
+      {
+        "day": "2~3일차",
+        "label": "치란CC 또는 난코쿠CC 18홀",
+        "desc": "호텔 조식 → 골프장 이동(치란 약 50분, 난코쿠 약 20분) → 18홀 라운딩(셀프+카트 플레이) → 호텔 휴식, 자유 석식 [조식 호텔 / 중식·석식 불포함]"
+      },
+      {
+        "day": "4일차",
+        "label": "9홀 → 인천",
+        "desc": "호텔 조식 후 체크아웃 → 치란CC 또는 난코쿠CC 9홀 라운딩 → 공항 이동(치란 약 60분, 난코쿠 약 45분) → 가고시마 국제공항 출발(7C1824, 15:15) → 인천국제공항 도착(17:05) [조식 호텔]"
+      }
+    ],
+    "highlights": [
+      "제주항공 인천-가고시마 직항",
+      "썬로얄 호텔 2인 1실 3박",
+      "치란CC·난코쿠CC 45홀 (18홀+18홀+9홀)",
+      "여행자보험 포함",
+      "2인부터 출발"
+    ],
+    "includes": [
+      "왕복 항공권 및 유류세·TAX (제주항공)",
+      "가고시마 썬로얄 호텔 3박 (2인 1실)",
+      "호텔 조식",
+      "45홀 그린피 · 카트비(4인 카트) · 락커",
+      "송영 차량",
+      "여행자보험"
+    ],
+    "excludes": [
+      "중식·석식",
+      "3인 출발 1인 60,000원, 2인 출발 1인 100,000원 추가",
+      "싱글룸 사용 시 1인 1박 1,000엔 추가",
+      "2인 플레이 시 18홀당 1인 추가 (치란 1,500엔, 난코쿠 3,300엔)",
+      "3인 플레이 시 18홀당 1인 추가 (치란 500엔, 난코쿠 1,100엔)",
+      "치란CC에서 난코쿠CC로 변경 시 18홀(9홀)당 1인 2,500엔 추가",
+      "개인 경비"
+    ],
+    "cancelPolicy": [
+      "출발일에 따라 요금이 다르니 달력에서 날짜별 요금을 확인해 주세요.",
+      "여권 유효기간은 출국일 기준 6개월 이상 남아 있어야 합니다.",
+      "일정 변경은 불가하며, 이용하지 않은 숙박·식사·라운딩은 환불되지 않습니다.",
+      "송영 차량은 공항·호텔·골프장 이동에만 이용하며 다른 팀과 함께 탈 수 있습니다.",
+      "조식은 뷔페이며 티오프 시간에 따라 클럽 조식으로 바뀔 수 있습니다.",
+      "골프장이 공식적으로 문을 닫은 경우가 아닌 개인 사정의 라운딩 포기는 환불되지 않습니다.",
+      "항공편과 요금은 항공 사정에 따라 바뀔 수 있습니다."
+    ],
+    "departurePrices": [
+      {
+        "date": "2027-02-01",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-02",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-03",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-04",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-08",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-09",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-10",
+        "price": 1500000
+      },
+      {
+        "date": "2027-02-11",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-12",
+        "price": 1550000
+      },
+      {
+        "date": "2027-02-13",
+        "price": 1500000
+      },
+      {
+        "date": "2027-02-14",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-15",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-16",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-17",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-18",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-19",
+        "price": 1550000
+      },
+      {
+        "date": "2027-02-20",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-21",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-22",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-23",
+        "price": 1400000
+      },
+      {
+        "date": "2027-02-24",
+        "price": 1450000
+      },
+      {
+        "date": "2027-02-25",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-26",
+        "price": 1600000
+      },
+      {
+        "date": "2027-02-27",
+        "price": 1550000
+      },
+      {
+        "date": "2027-02-28",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-01",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-02",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-03",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-04",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-05",
+        "price": 1500000
+      },
+      {
+        "date": "2027-03-06",
+        "price": 1450000
+      },
+      {
+        "date": "2027-03-07",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-08",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-09",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-10",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-11",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-12",
+        "price": 1500000
+      },
+      {
+        "date": "2027-03-13",
+        "price": 1450000
+      },
+      {
+        "date": "2027-03-14",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-15",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-16",
+        "price": 1350000
+      },
+      {
+        "date": "2027-03-17",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-18",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-19",
+        "price": 1600000
+      },
+      {
+        "date": "2027-03-20",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-21",
+        "price": 1450000
+      },
+      {
+        "date": "2027-03-22",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-23",
+        "price": 1400000
+      },
+      {
+        "date": "2027-03-24",
+        "price": 1450000
+      },
+      {
+        "date": "2027-03-25",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-26",
+        "price": 1550000
+      },
+      {
+        "date": "2027-03-27",
+        "price": 1500000
+      }
+    ],
+    "closedDates": [],
+    "price": "1,350,000원~",
+    "priceUpdatedDate": "2027-01-02",
+    "image": "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-2.jpg",
+    "images": [
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-2.jpg",
+      "/images/kagoshima-sunroyal-busan/hotel-1.jpg",
+      "/images/japan-kagoshima-tenmonkan/course-6.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/hotel-1.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-1.jpg",
+      "/images/kagoshima-sunroyal-busan/hotel-5.jpg"
+    ],
+    "courseImages": [
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-2.jpg",
+      "/images/japan-kagoshima-tenmonkan/course-6.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-1.jpg",
+      "/images/japan-kagoshima-tenmonkan/course-2.jpg",
+      "/images/japan-kagoshima-tenmonkan/course-5.jpg",
+      "/images/japan-kagoshima-tenmonkan/course-1.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/course-3.jpg"
+    ],
+    "hotelImages": [
+      "/images/kagoshima-sunroyal-busan/hotel-1.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/hotel-1.jpg",
+      "/images/kagoshima-sunroyal-busan/hotel-2.jpg",
+      "/images/kagoshima-sunroyal-busan/hotel-5.jpg",
+      "/images/tours/japan-kagoshima-sunroyal-chiran-nankoku-7c-3n4d-incheon/hotel-2.jpg"
+    ],
+    "seoIntro": "인천 출발 가고시마 골프여행 3박4일 상품으로, 제주항공 직항으로 가서 썬로얄 호텔에 머물며 치란CC·난코쿠CC에서 45홀을 라운딩하는 골프패키지입니다.",
+    "seoKeywords": [
+      "가고시마골프",
+      "가고시마골프여행",
+      "썬로얄호텔",
+      "치란CC",
+      "난코쿠CC",
+      "인천출발",
+      "제주항공"
+    ]
   }
 ]
